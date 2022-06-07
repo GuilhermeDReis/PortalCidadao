@@ -1,0 +1,18 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="ProtestoProtestanteCDL" table="SIATUBLU.Protesto_Protestante" lazy="false">
+    <id name="Id" column="ID_PROTESTO_PROTESTANTE" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_PROTESTO_PROTESTANTE</param>
+      </generator>
+    </id>
+    <property name="CodigoCartorio" column="CODIGO_CARTORIO" type="System.String" />
+    <property name="CodigoCedente" column="CODIGO_CEDENTE" type="System.String" />
+    <property name="RazaoSocial" column="RAZAO_SOCIAL" type="System.String" />
+    <property name="Cnpj" column="CNPJ" type="System.String" />
+    <property name="Endereco" column="ENDERECO" type="System.String" />
+    <property name="Cep" column="CEP" type="System.String" />
+    <property name="Cidade" column="CIDADE" type="System.String" />
+    <property name="Estado" column="ESTADO" type="System.String" />
+
+  </class>
+</hibernate-mapping>

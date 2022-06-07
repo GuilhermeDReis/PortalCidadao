@@ -1,0 +1,61 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Page.Master" AutoEventWireup="true" CodeBehind="DividasTributarias.master.cs"
+    Inherits="FEESC.Web.App.DividasTributarias" %>
+
+<%@ Register Src="UserControl/Siatu/Selecao/UcSelecaoTributo.ascx" TagName="UcSelecaoTributo"
+    TagPrefix="uc1" %>
+<%@ Register Assembly="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentBody" runat="server">
+    <style type="text/css">
+        .divConteudo2
+        {
+            padding: 0px 5px 0px 5px;
+            width: auto;
+            min-width: 300px;
+            overflow: auto;
+        }
+        .conteudoFilha
+        {
+            padding: 5px 5px 0px 5px;
+            width: auto;
+            min-width: 300px;
+            overflow: auto;
+        }
+    </style>
+    <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+        <ContentTemplate>
+            <div class="divConteudo2">
+                <br />
+                <asp:Label ID="lbMensagem" runat="server" Text="Emissão de Carnês/Guias" Font-Size="18px"></asp:Label>
+                <br />
+                <br />
+                <dx:ASPxCallback ID="ASPxCallback2" runat="server" ClientInstanceName="Callback">
+                    <ClientSideEvents CallbackComplete="function(s, e) { LoadingPanel.Hide(); }" />
+                </dx:ASPxCallback>
+                <div id="Mensagem" runat="server" visible="false">
+                    <b>1-</b>Selecione o <b>tributo</b> na lista abaixo;<br>
+                    <b>2-</b>Depois selecione um <b>lançamento/carnê/guia</b>;<br>
+                    <b>3-</b>Na sequência, selecione o <b>tipo de documento</b> para emissão:<br>
+                    <b>Carnê:</b> possibilita emitir apenas uma parcela por vez;<br>
+                    <b>Guia Recolhimento:</b> possibilita unir várias parcelas gerando apenas um boleto.<br>
+                    <b>Guia:</b> emissão de guias para taxas, Nota Fiscal Avulsa de ISSQN ou tributos de dívida ativa.<br>
+                    <b>4-</b>Selecione e clique no botão <b>Emitir</b>;<br>
+                    <b>5-</b>Confirme a emissão.<br>
+                </div>
+                <br />
+                <uc1:UcSelecaoTributo ID="UcSelecaoTributo1" runat="server" />
+                <br />
+                <div class="conteudoFilha">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+            <dx:ASPxLoadingPanel ID="LoadingPanel" runat="server" Text="Aguarde..." ClientInstanceName="LoadingPanel"
+                Modal="True" CssFilePath="~/App_Themes/Office2003Blue/{0}/styles.css" CssPostfix="Office2003Blue">
+                <Image Url="~/App_Themes/Office2010Blue/Web/Loading.gif">
+                </Image>
+            </dx:ASPxLoadingPanel>
+        </ContentTemplate>
+    </asp:UpdatePanel>
+</asp:Content>

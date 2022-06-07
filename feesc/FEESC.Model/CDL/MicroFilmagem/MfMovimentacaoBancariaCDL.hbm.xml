@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.MicroFilmagem" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="MfMovimentacaoBancariaCDL" table="FEESC.MF_MOVIMENTACAO_BANCARIA" lazy="false">
+    <id name="Id" column="ID_MF_MOVIMENTACAO_BANCARIA" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">no_sequence</param>
+      </generator>
+    </id>
+    <property name="Data" column="DATA" type="System.DateTime" />
+    <property name="Fotograma" column="FOTOGRAMA" type="System.Int32" />
+    <property name="Filme" column="FILME" type="System.Int32" />
+  </class>
+</hibernate-mapping>

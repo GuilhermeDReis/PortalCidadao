@@ -1,0 +1,14 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfFuncionalidadeCDL" table="FEESC.WF_FUNCIONALIDADE" lazy="false">
+	  <id name="Id" column="ID_FUNCIONALIDADE">
+		  <generator class="native">
+			  <param name="sequence">FEESC.SQ_WFFUNC</param>
+		  </generator>
+	  </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <many-to-one class="WfProjetoCDL" name="Projeto" column="ID_PROJETO" />
+    <property name="LinkMediaWiki" column="LINK_PROCESSO_MEDIAWIKI" type="System.String" />
+    <many-to-one class="FEESC.Model.CDL.Ocorrencia.OcOcorrenciaCDL" name="Ocorrencia" column="ID_OC_FEESC" />
+    <many-to-one class="WfSprintCDL" name="Sprint" column="ID_SPRINT" />
+  </class>
+</hibernate-mapping>

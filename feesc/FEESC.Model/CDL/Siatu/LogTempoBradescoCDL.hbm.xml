@@ -1,0 +1,10 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="LogTempoBradescoCDL" table="siatublu.LOG_TEMPO_BRADESCO" lazy="false" mutable="false">
+    <id name="Id" column="ID_LOG_TEMPO_BRADESCO">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_LOG_TEMPO_BRADESCO</param>
+      </generator>
+    </id>
+    <property name="Data" column="DATA_LOG" />
+  </class>
+</hibernate-mapping>

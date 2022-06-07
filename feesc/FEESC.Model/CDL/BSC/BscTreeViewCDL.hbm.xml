@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscTreeViewCDL" table="FEESC.BSC_TREEVIEW_BSC" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_TREEVIEW_BSC</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="No" column="NO" type="System.Int32" />
+    <property name="IdTabela" column="ID_TABELA" type="System.Int32" />
+    <property name="IdPai" column="ID_PAI" type="System.Int32" />
+  </class>
+</hibernate-mapping>

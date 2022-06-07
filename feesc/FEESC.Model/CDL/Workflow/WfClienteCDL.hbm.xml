@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfClienteCDL" table="FEESC.WF_CLIENTE" lazy="false">
+	  <id name="Id" column="ID_CLIENTE">
+		  <generator class="native">
+			  <param name="sequence">FEESC.SQ_WFCLIE</param>
+		  </generator>
+	  </id>	  
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="Sigla" column="SIGLA" type="System.String" />
+  </class>
+</hibernate-mapping>

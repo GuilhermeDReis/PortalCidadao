@@ -1,0 +1,986 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{693D10FD-DDCA-491E-91A8-07A30C6BAD49}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FEESC.View</RootNamespace>
+    <AssemblyName>FEESC.View</AssemblyName>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort>44300</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CodigoDeBarras">
+      <HintPath>..\..\releases_oficiais\CodigoDeBarras.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.CodeParser.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGauges.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxScheduler.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxThemes.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Office.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Xpo.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v15.2.Design, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Design, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Extensions, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Service, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Web, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="FEESC.Componentes">
+      <HintPath>..\..\releases_oficiais\FEESC.Componentes.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.BLL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL.XmlSerializers">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.BLL.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Cartografia">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.Cartografia.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CDL">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.CDL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CooliteTool">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.CooliteTool.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DAL">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DynamicFactory">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.DynamicFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Web">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Model.XmlSerializers">
+      <HintPath>..\..\releases_oficiais\FEESC.Model.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.PadroesProjeto, Version=1.8.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\releases_oficiais\FEESC.PadroesProjeto.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate">
+      <HintPath>..\..\releases_oficiais\NHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate.ByteCode.LinFu">
+      <HintPath>..\..\releases_oficiais\NHibernate.ByteCode.LinFu.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UCrypt.vb">
+      <HintPath>..\..\releases_oficiais\UCrypt.vb.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BSC\Selecao\UcLookupMetrica.ascx" />
+    <Content Include="BSC\Selecao\UcLookupPerspectiva.ascx" />
+    <Content Include="BSC\Selecao\UcLookupResponsavel.ascx" />
+    <Content Include="BSC\Selecao\UcLookupSetor.ascx" />
+    <Content Include="BSC\Selecao\UcLookupSituacao.ascx" />
+    <Content Include="BSC\Selecao\UcLookupTipoFrequencia.ascx" />
+    <Content Include="BSC\Selecao\UcLookupUnidadeMedida.ascx" />
+    <Content Include="BSC\Selecao\UcSelecaoFrequenciaIndicador.ascx" />
+    <Content Include="BSC\Selecao\UcSelecaoIndicadores.ascx" />
+    <Content Include="Cartografia\Avaliacao\UcHistoricoAvaliacaoInterferencia.ascx" />
+    <Content Include="Cartografia\Display\DisplayCategoriaLote.ascx" />
+    <Content Include="Cartografia\Display\DisplayOcorrenciaAnalise.ascx" />
+    <Content Include="Cartografia\Integração\UcOpcaoIntegracaoSecretariasConstruir.ascx" />
+    <Content Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoConsultaEstabelecer.ascx" />
+    <Content Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoSefaz.ascx" />
+    <Content Include="Cartografia\Selecao\DPV\UcSelecaoGabaritoRua.ascx" />
+    <Content Include="Cartografia\Selecao\Historico\UcHistoricoAvaliacaoSEFAZ.ascx" />
+    <Content Include="Cartografia\Selecao\Historico\UcSelecaoOcorrenciaAvaliacaoInter.ascx" />
+    <Content Include="Cartografia\Selecao\Interferencia\UcSelecaoInterferenciaConsulta.ascx" />
+    <Content Include="Cartografia\Selecao\SelecaoGabaritoRua.ascx" />
+    <Content Include="Cartografia\Selecao\SelecaoZonaCategoria.ascx" />
+    <Content Include="Cartografia\Selecao\SelecaoConsulta.ascx" />
+    <Content Include="Cartografia\Selecao\SelecaoConsultaInterferencia.ascx" />
+    <Content Include="Cartografia\Selecao\UcSelecaoZoneamento.ascx" />
+    <Content Include="Faema\Cadastro\Fiscalizacao\Questionario.ascx" />
+    <Content Include="Faema\ImovelProcessos.ascx" />
+    <Content Include="Faema\OcorrenciasProcesso.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\DocumentosFisicosProcesso.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\FormFactory.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\FormFactory.jpg" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\SelecionaConsema.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\TipoLicenciamento.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcCadastroTipoEmpreendimento.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcLicencaOnline.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroConsulta.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroLicenca.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcSolicitacaoNovaERegularizacao.ascx" />
+    <Content Include="Faema\Selecao\LicenciamentoAmbiental\UcTipoSolicitacaoProcesso.ascx" />
+    <Content Include="Faema\Selecao\SelecaoConsema.ascx" />
+    <Content Include="Faema\Selecao\UcNovasSolicitacoes.ascx" />
+    <Content Include="Faema\Selecao\UcSelecaoQuestao.ascx" />
+    <Content Include="Faema\Selecao\UploadArquivosFaema.ascx" />
+    <Content Include="Generico\Display\UcAlerta.ascx" />
+    <Content Include="Generico\Display\UcPopupAviso.ascx" />
+    <Content Include="Generico\Display\UcPopupMensagem.ascx" />
+    <Content Include="Generico\Download\UcReportToPDF.ascx" />
+    <Content Include="Generico\Formularios\FormFactory.ascx" />
+    <Content Include="Generico\Formularios\FormFactory.jpg" />
+    <Content Include="Generico\Imagem\GridImagens.ascx" />
+    <Content Include="Generico\Imagem\PopupEnvioArquivos.ascx" />
+    <Content Include="Generico\Menu\Menu.ascx" />
+    <Content Include="IFe\Selecao\UcSelecaoCnaeXListaServicos.ascx" />
+    <Content Include="Siatu\Display\UcCampoArquivo.ascx" />
+    <Content Include="Siatu\Display\UcRowDeRuas.ascx" />
+    <Content Include="Siatu\EmissaoTaxa\ConsultaViabilidade\UcEmiteTaxaConsultaViabilidade.ascx" />
+    <Content Include="Cartografia\Selecao\Consultas\UcInformarNumeroConsulta.ascx" />
+    <Content Include="Siatu\Pesquisa\UcPesquisaImovelSIATU.ascx" />
+    <Content Include="Siatu\Pesquisa\UcPesquisaPessoaFAEMA.ascx" />
+    <Content Include="Siatu\Pesquisa\UcPesquisaPessoa.ascx" />
+    <Content Include="Siatu\Pesquisa\UcSelecaoPessoa.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoImovel.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoImovelUnidade.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoLancamentoTaxaDiversas.ascx" />
+    <Content Include="Siatu\Selecao\SelecaoArquivos.ascx" />
+    <Content Include="IFe\Display\ListadeMensagens.ascx" />
+    <Content Include="IFe\Upload\InfDeclaracaoDIF.ascx" />
+    <Content Include="IFe\UcSelecaoPessoa.ascx" />
+    <Content Include="Siatu\Selecao\UcEndereco.ascx" />
+    <Content Include="Siatu\Selecao\UcLookupImovel.ascx" />
+    <Content Include="Siatu\Selecao\UcLookupProcesso.ascx" />
+    <Content Include="Siatu\Selecao\UcPessoa.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoLancamentoCarneIPTU.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoLancamentoCarneISS.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoLancamentosDA.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoParcela.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoParcelamentosDA.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoParcelaRefis.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoParcRefisAberto.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoPessoa.ascx" />
+    <Content Include="Siatu\Selecao\UcSelecaoTributo.ascx" />
+    <Content Include="Visa\Selecao\UcLookupAto.ascx" />
+    <Content Include="Visa\Selecao\UcLookupPostoSaude.ascx" />
+    <Content Include="Visa\Selecao\UcLookupPostoSaudeColaborador.ascx" />
+    <Content Include="Visa\Selecao\UcLookupReceitaTipo.ascx" />
+    <Content Include="Visa\Selecao\UcLookupSelecaoAlvara.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoAlvaraSanitario.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoAto.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoAtos.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoClasseProduto.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoImovelAlvara.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoLiberacaoReceitaTipo.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoPostoSaudeColaborador.ascx" />
+    <Content Include="Visa\Selecao\UcSelecaoReceitaTipo.ascx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BSC\Selecao\UcLookupMetrica.ascx.cs">
+      <DependentUpon>UcLookupMetrica.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupMetrica.ascx.designer.cs">
+      <DependentUpon>UcLookupMetrica.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupPerspectiva.ascx.cs">
+      <DependentUpon>UcLookupPerspectiva.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupPerspectiva.ascx.designer.cs">
+      <DependentUpon>UcLookupPerspectiva.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupResponsavel.ascx.cs">
+      <DependentUpon>UcLookupResponsavel.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupResponsavel.ascx.designer.cs">
+      <DependentUpon>UcLookupResponsavel.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupSetor.ascx.cs">
+      <DependentUpon>UcLookupSetor.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupSetor.ascx.designer.cs">
+      <DependentUpon>UcLookupSetor.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupSituacao.ascx.cs">
+      <DependentUpon>UcLookupSituacao.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupSituacao.ascx.designer.cs">
+      <DependentUpon>UcLookupSituacao.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupTipoFrequencia.ascx.cs">
+      <DependentUpon>UcLookupTipoFrequencia.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupTipoFrequencia.ascx.designer.cs">
+      <DependentUpon>UcLookupTipoFrequencia.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupUnidadeMedida.ascx.cs">
+      <DependentUpon>UcLookupUnidadeMedida.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcLookupUnidadeMedida.ascx.designer.cs">
+      <DependentUpon>UcLookupUnidadeMedida.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcSelecaoFrequenciaIndicador.ascx.cs">
+      <DependentUpon>UcSelecaoFrequenciaIndicador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcSelecaoFrequenciaIndicador.ascx.designer.cs">
+      <DependentUpon>UcSelecaoFrequenciaIndicador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcSelecaoIndicadores.ascx.cs">
+      <DependentUpon>UcSelecaoIndicadores.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BSC\Selecao\UcSelecaoIndicadores.ascx.designer.cs">
+      <DependentUpon>UcSelecaoIndicadores.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Avaliacao\UcHistoricoAvaliacaoInterferencia.ascx.cs">
+      <DependentUpon>UcHistoricoAvaliacaoInterferencia.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Avaliacao\UcHistoricoAvaliacaoInterferencia.ascx.designer.cs">
+      <DependentUpon>UcHistoricoAvaliacaoInterferencia.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Display\DisplayCategoriaLote.ascx.cs">
+      <DependentUpon>DisplayCategoriaLote.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Display\DisplayCategoriaLote.ascx.designer.cs">
+      <DependentUpon>DisplayCategoriaLote.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Display\DisplayOcorrenciaAnalise.ascx.cs">
+      <DependentUpon>DisplayOcorrenciaAnalise.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Display\DisplayOcorrenciaAnalise.ascx.designer.cs">
+      <DependentUpon>DisplayOcorrenciaAnalise.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Integração\UcOpcaoIntegracaoSecretariasConstruir.ascx.cs">
+      <DependentUpon>UcOpcaoIntegracaoSecretariasConstruir.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Integração\UcOpcaoIntegracaoSecretariasConstruir.ascx.designer.cs">
+      <DependentUpon>UcOpcaoIntegracaoSecretariasConstruir.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoConsultaEstabelecer.ascx.cs">
+      <DependentUpon>UcSelecaoConsultaEstabelecer.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoConsultaEstabelecer.ascx.designer.cs">
+      <DependentUpon>UcSelecaoConsultaEstabelecer.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoSefaz.ascx.cs">
+      <DependentUpon>UcSelecaoSefaz.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoSefaz.ascx.designer.cs">
+      <DependentUpon>UcSelecaoSefaz.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\DPV\UcSelecaoGabaritoRua.ascx.cs">
+      <DependentUpon>UcSelecaoGabaritoRua.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\DPV\UcSelecaoGabaritoRua.ascx.designer.cs">
+      <DependentUpon>UcSelecaoGabaritoRua.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Historico\UcHistoricoAvaliacaoSEFAZ.ascx.cs">
+      <DependentUpon>UcHistoricoAvaliacaoSEFAZ.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Historico\UcHistoricoAvaliacaoSEFAZ.ascx.designer.cs">
+      <DependentUpon>UcHistoricoAvaliacaoSEFAZ.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Historico\UcSelecaoOcorrenciaAvaliacaoInter.ascx.cs">
+      <DependentUpon>UcSelecaoOcorrenciaAvaliacaoInter.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Historico\UcSelecaoOcorrenciaAvaliacaoInter.ascx.designer.cs">
+      <DependentUpon>UcSelecaoOcorrenciaAvaliacaoInter.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Interferencia\UcSelecaoInterferenciaConsulta.ascx.cs">
+      <DependentUpon>UcSelecaoInterferenciaConsulta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Interferencia\UcSelecaoInterferenciaConsulta.ascx.designer.cs">
+      <DependentUpon>UcSelecaoInterferenciaConsulta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoGabaritoRua.ascx.cs">
+      <DependentUpon>SelecaoGabaritoRua.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoGabaritoRua.ascx.designer.cs">
+      <DependentUpon>SelecaoGabaritoRua.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoZonaCategoria.ascx.cs">
+      <DependentUpon>SelecaoZonaCategoria.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoZonaCategoria.ascx.designer.cs">
+      <DependentUpon>SelecaoZonaCategoria.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoConsulta.ascx.cs">
+      <DependentUpon>SelecaoConsulta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoConsulta.ascx.designer.cs">
+      <DependentUpon>SelecaoConsulta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoConsultaInterferencia.ascx.cs">
+      <DependentUpon>SelecaoConsultaInterferencia.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\SelecaoConsultaInterferencia.ascx.designer.cs">
+      <DependentUpon>SelecaoConsultaInterferencia.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\UcSelecaoZoneamento.ascx.cs">
+      <DependentUpon>UcSelecaoZoneamento.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\UcSelecaoZoneamento.ascx.designer.cs">
+      <DependentUpon>UcSelecaoZoneamento.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Cadastro\Fiscalizacao\Questionario.ascx.cs">
+      <DependentUpon>Questionario.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Cadastro\Fiscalizacao\Questionario.ascx.designer.cs">
+      <DependentUpon>Questionario.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\ImovelProcessos.ascx.cs">
+      <DependentUpon>ImovelProcessos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\ImovelProcessos.ascx.designer.cs">
+      <DependentUpon>ImovelProcessos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\OcorrenciasProcesso.ascx.cs">
+      <DependentUpon>OcorrenciasProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\OcorrenciasProcesso.ascx.designer.cs">
+      <DependentUpon>OcorrenciasProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\DocumentosFisicosProcesso.ascx.cs">
+      <DependentUpon>DocumentosFisicosProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\DocumentosFisicosProcesso.ascx.designer.cs">
+      <DependentUpon>DocumentosFisicosProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\FormFactory.ascx.cs">
+      <DependentUpon>FormFactory.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\FormFactory.ascx.designer.cs">
+      <DependentUpon>FormFactory.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\SelecionaConsema.ascx.cs">
+      <DependentUpon>SelecionaConsema.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\SelecionaConsema.ascx.designer.cs">
+      <DependentUpon>SelecionaConsema.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\TipoLicenciamento.ascx.cs">
+      <DependentUpon>TipoLicenciamento.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\TipoLicenciamento.ascx.designer.cs">
+      <DependentUpon>TipoLicenciamento.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcCadastroTipoEmpreendimento.ascx.cs">
+      <DependentUpon>UcCadastroTipoEmpreendimento.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcCadastroTipoEmpreendimento.ascx.designer.cs">
+      <DependentUpon>UcCadastroTipoEmpreendimento.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcLicencaOnline.ascx.cs">
+      <DependentUpon>UcLicencaOnline.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcLicencaOnline.ascx.designer.cs">
+      <DependentUpon>UcLicencaOnline.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroConsulta.ascx.cs">
+      <DependentUpon>UcNumeroConsulta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroConsulta.ascx.designer.cs">
+      <DependentUpon>UcNumeroConsulta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroLicenca.ascx.cs">
+      <DependentUpon>UcNumeroLicenca.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcNumeroLicenca.ascx.designer.cs">
+      <DependentUpon>UcNumeroLicenca.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcSolicitacaoNovaERegularizacao.ascx.cs">
+      <DependentUpon>UcSolicitacaoNovaERegularizacao.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcSolicitacaoNovaERegularizacao.ascx.designer.cs">
+      <DependentUpon>UcSolicitacaoNovaERegularizacao.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcTipoSolicitacaoProcesso.ascx.cs">
+      <DependentUpon>UcTipoSolicitacaoProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\LicenciamentoAmbiental\UcTipoSolicitacaoProcesso.ascx.designer.cs">
+      <DependentUpon>UcTipoSolicitacaoProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\SelecaoConsema.ascx.cs">
+      <DependentUpon>SelecaoConsema.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\SelecaoConsema.ascx.designer.cs">
+      <DependentUpon>SelecaoConsema.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\UcNovasSolicitacoes.ascx.cs">
+      <DependentUpon>UcNovasSolicitacoes.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\UcNovasSolicitacoes.ascx.designer.cs">
+      <DependentUpon>UcNovasSolicitacoes.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\UcSelecaoQuestao.ascx.cs">
+      <DependentUpon>UcSelecaoQuestao.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\UcSelecaoQuestao.ascx.designer.cs">
+      <DependentUpon>UcSelecaoQuestao.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Faema\Selecao\UploadArquivosFaema.ascx.cs">
+      <DependentUpon>UploadArquivosFaema.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faema\Selecao\UploadArquivosFaema.ascx.designer.cs">
+      <DependentUpon>UploadArquivosFaema.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Display\UcAlerta.ascx.cs">
+      <DependentUpon>UcAlerta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Display\UcAlerta.ascx.designer.cs">
+      <DependentUpon>UcAlerta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Display\UcPopupAviso.ascx.cs">
+      <DependentUpon>UcPopupAviso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Display\UcPopupAviso.ascx.designer.cs">
+      <DependentUpon>UcPopupAviso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Display\UcPopupMensagem.ascx.cs">
+      <DependentUpon>UcPopupMensagem.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Display\UcPopupMensagem.ascx.designer.cs">
+      <DependentUpon>UcPopupMensagem.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Download\UcReportToPDF.ascx.cs">
+      <DependentUpon>UcReportToPDF.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Download\UcReportToPDF.ascx.designer.cs">
+      <DependentUpon>UcReportToPDF.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Formularios\FormFactory.ascx.cs">
+      <DependentUpon>FormFactory.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Formularios\FormFactory.ascx.designer.cs">
+      <DependentUpon>FormFactory.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Imagem\GridImagens.ascx.cs">
+      <DependentUpon>GridImagens.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Imagem\GridImagens.ascx.designer.cs">
+      <DependentUpon>GridImagens.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Imagem\PopupEnvioArquivos.ascx.cs">
+      <DependentUpon>PopupEnvioArquivos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Imagem\PopupEnvioArquivos.ascx.designer.cs">
+      <DependentUpon>PopupEnvioArquivos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Generico\Menu\Menu.ascx.cs">
+      <DependentUpon>Menu.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generico\Menu\Menu.ascx.designer.cs">
+      <DependentUpon>Menu.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="IFe\Display\ListadeMensagens.ascx.cs">
+      <DependentUpon>ListadeMensagens.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFe\Display\ListadeMensagens.ascx.designer.cs">
+      <DependentUpon>ListadeMensagens.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="IFe\Upload\InfDeclaracaoDIF.ascx.cs">
+      <DependentUpon>InfDeclaracaoDIF.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFe\Upload\InfDeclaracaoDIF.ascx.designer.cs">
+      <DependentUpon>InfDeclaracaoDIF.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="IFe\Selecao\UcSelecaoCnaeXListaServicos.ascx.cs">
+      <DependentUpon>UcSelecaoCnaeXListaServicos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFe\Selecao\UcSelecaoCnaeXListaServicos.ascx.designer.cs">
+      <DependentUpon>UcSelecaoCnaeXListaServicos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Display\UcCampoArquivo.ascx.cs">
+      <DependentUpon>UcCampoArquivo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Display\UcCampoArquivo.ascx.designer.cs">
+      <DependentUpon>UcCampoArquivo.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Display\UcRowDeRuas.ascx.cs">
+      <DependentUpon>UcRowDeRuas.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Display\UcRowDeRuas.ascx.designer.cs">
+      <DependentUpon>UcRowDeRuas.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\EmissaoTaxa\ConsultaViabilidade\UcEmiteTaxaConsultaViabilidade.ascx.cs">
+      <DependentUpon>UcEmiteTaxaConsultaViabilidade.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\EmissaoTaxa\ConsultaViabilidade\UcEmiteTaxaConsultaViabilidade.ascx.designer.cs">
+      <DependentUpon>UcEmiteTaxaConsultaViabilidade.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\UcInformarNumeroConsulta.ascx.cs">
+      <DependentUpon>UcInformarNumeroConsulta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Selecao\Consultas\UcInformarNumeroConsulta.ascx.designer.cs">
+      <DependentUpon>UcInformarNumeroConsulta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaImovelSIATU.ascx.cs">
+      <DependentUpon>UcPesquisaImovelSIATU.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaImovelSIATU.ascx.designer.cs">
+      <DependentUpon>UcPesquisaImovelSIATU.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaPessoaFAEMA.ascx.cs">
+      <DependentUpon>UcPesquisaPessoaFAEMA.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaPessoaFAEMA.ascx.designer.cs">
+      <DependentUpon>UcPesquisaPessoaFAEMA.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaPessoa.ascx.cs">
+      <DependentUpon>UcPesquisaPessoa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcPesquisaPessoa.ascx.designer.cs">
+      <DependentUpon>UcPesquisaPessoa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcSelecaoPessoa.ascx.cs">
+      <DependentUpon>UcSelecaoPessoa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Pesquisa\UcSelecaoPessoa.ascx.designer.cs">
+      <DependentUpon>UcSelecaoPessoa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoImovel.ascx.cs">
+      <DependentUpon>UcSelecaoImovel.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoImovel.ascx.designer.cs">
+      <DependentUpon>UcSelecaoImovel.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoImovelUnidade.ascx.cs">
+      <DependentUpon>UcSelecaoImovelUnidade.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoImovelUnidade.ascx.designer.cs">
+      <DependentUpon>UcSelecaoImovelUnidade.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoTaxaDiversas.ascx.cs">
+      <DependentUpon>UcSelecaoLancamentoTaxaDiversas.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoTaxaDiversas.ascx.designer.cs">
+      <DependentUpon>UcSelecaoLancamentoTaxaDiversas.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\SelecaoArquivos.ascx.cs">
+      <DependentUpon>SelecaoArquivos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\SelecaoArquivos.ascx.designer.cs">
+      <DependentUpon>SelecaoArquivos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="IFe\UcSelecaoPessoa.ascx.cs">
+      <DependentUpon>UcSelecaoPessoa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFe\UcSelecaoPessoa.ascx.designer.cs">
+      <DependentUpon>UcSelecaoPessoa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcLookupProcesso.ascx.cs">
+      <DependentUpon>UcLookupProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcLookupProcesso.ascx.designer.cs">
+      <DependentUpon>UcLookupProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoCarneIPTU.ascx.cs">
+      <DependentUpon>UcSelecaoLancamentoCarneIPTU.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoCarneIPTU.ascx.designer.cs">
+      <DependentUpon>UcSelecaoLancamentoCarneIPTU.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoCarneISS.ascx.cs">
+      <DependentUpon>UcSelecaoLancamentoCarneISS.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentoCarneISS.ascx.designer.cs">
+      <DependentUpon>UcSelecaoLancamentoCarneISS.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentosDA.ascx.cs">
+      <DependentUpon>UcSelecaoLancamentosDA.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoLancamentosDA.ascx.designer.cs">
+      <DependentUpon>UcSelecaoLancamentosDA.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcela.ascx.cs">
+      <DependentUpon>UcSelecaoParcela.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcela.ascx.designer.cs">
+      <DependentUpon>UcSelecaoParcela.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcelamentosDA.ascx.cs">
+      <DependentUpon>UcSelecaoParcelamentosDA.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcelamentosDA.ascx.designer.cs">
+      <DependentUpon>UcSelecaoParcelamentosDA.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcelaRefis.ascx.cs">
+      <DependentUpon>UcSelecaoParcelaRefis.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcelaRefis.ascx.designer.cs">
+      <DependentUpon>UcSelecaoParcelaRefis.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcRefisAberto.ascx.cs">
+      <DependentUpon>UcSelecaoParcRefisAberto.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoParcRefisAberto.ascx.designer.cs">
+      <DependentUpon>UcSelecaoParcRefisAberto.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoTributo.ascx.cs">
+      <DependentUpon>UcSelecaoTributo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcSelecaoTributo.ascx.designer.cs">
+      <DependentUpon>UcSelecaoTributo.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcEndereco.ascx.cs">
+      <DependentUpon>UcEndereco.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcEndereco.ascx.designer.cs">
+      <DependentUpon>UcEndereco.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupAto.ascx.cs">
+      <DependentUpon>UcLookupAto.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupAto.ascx.designer.cs">
+      <DependentUpon>UcLookupAto.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupPostoSaude.ascx.cs">
+      <DependentUpon>UcLookupPostoSaude.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupPostoSaude.ascx.designer.cs">
+      <DependentUpon>UcLookupPostoSaude.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupPostoSaudeColaborador.ascx.cs">
+      <DependentUpon>UcLookupPostoSaudeColaborador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupPostoSaudeColaborador.ascx.designer.cs">
+      <DependentUpon>UcLookupPostoSaudeColaborador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupReceitaTipo.ascx.cs">
+      <DependentUpon>UcLookupReceitaTipo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupReceitaTipo.ascx.designer.cs">
+      <DependentUpon>UcLookupReceitaTipo.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupSelecaoAlvara.ascx.cs">
+      <DependentUpon>UcLookupSelecaoAlvara.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcLookupSelecaoAlvara.ascx.designer.cs">
+      <DependentUpon>UcLookupSelecaoAlvara.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAlvaraSanitario.ascx.cs">
+      <DependentUpon>UcSelecaoAlvaraSanitario.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAlvaraSanitario.ascx.designer.cs">
+      <DependentUpon>UcSelecaoAlvaraSanitario.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAto.ascx.cs">
+      <DependentUpon>UcSelecaoAto.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAto.ascx.designer.cs">
+      <DependentUpon>UcSelecaoAto.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcLookupImovel.ascx.cs">
+      <DependentUpon>UcLookupImovel.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcLookupImovel.ascx.designer.cs">
+      <DependentUpon>UcLookupImovel.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcPessoa.ascx.cs">
+      <DependentUpon>UcPessoa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Siatu\Selecao\UcPessoa.ascx.designer.cs">
+      <DependentUpon>UcPessoa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAtos.ascx.cs">
+      <DependentUpon>UcSelecaoAtos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoAtos.ascx.designer.cs">
+      <DependentUpon>UcSelecaoAtos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoClasseProduto.ascx.cs">
+      <DependentUpon>UcSelecaoClasseProduto.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoClasseProduto.ascx.designer.cs">
+      <DependentUpon>UcSelecaoClasseProduto.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoImovelAlvara.ascx.cs">
+      <DependentUpon>UcSelecaoImovelAlvara.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoImovelAlvara.ascx.designer.cs">
+      <DependentUpon>UcSelecaoImovelAlvara.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoLiberacaoReceitaTipo.ascx.cs">
+      <DependentUpon>UcSelecaoLiberacaoReceitaTipo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoLiberacaoReceitaTipo.ascx.designer.cs">
+      <DependentUpon>UcSelecaoLiberacaoReceitaTipo.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoPostoSaudeColaborador.ascx.cs">
+      <DependentUpon>UcSelecaoPostoSaudeColaborador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoPostoSaudeColaborador.ascx.designer.cs">
+      <DependentUpon>UcSelecaoPostoSaudeColaborador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoReceitaTipo.ascx.cs">
+      <DependentUpon>UcSelecaoReceitaTipo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Visa\Selecao\UcSelecaoReceitaTipo.ascx.designer.cs">
+      <DependentUpon>UcSelecaoReceitaTipo.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Bombeiro\Display\" />
+    <Folder Include="Bombeiro\Selecao\" />
+    <Folder Include="BSC\Display\" />
+    <Folder Include="Cartografia\Formulario\" />
+    <Folder Include="Cartografia\Selecao\REGIN\" />
+    <Folder Include="ConPub\Display\" />
+    <Folder Include="ConPub\Selecao\" />
+    <Folder Include="EFE\Display\" />
+    <Folder Include="EFE\Selecao\" />
+    <Folder Include="Erp\Display\" />
+    <Folder Include="Erp\Selecao\" />
+    <Folder Include="Faema\Display\" />
+    <Folder Include="Fluxo\Display\" />
+    <Folder Include="Fluxo\Selecao\" />
+    <Folder Include="GestaoProcesso\Display\" />
+    <Folder Include="GestaoProcesso\Selecao\" />
+    <Folder Include="Image\" />
+    <Folder Include="Integracao\Display\" />
+    <Folder Include="Integracao\Selecao\" />
+    <Folder Include="NotaBlu\Display\" />
+    <Folder Include="NotaBlu\Selecao\" />
+    <Folder Include="Portal\Display\" />
+    <Folder Include="Portal\Selecao\" />
+    <Folder Include="SiatuWeb\Display\" />
+    <Folder Include="SiatuWeb\Selecao\" />
+    <Folder Include="Sim\Display\" />
+    <Folder Include="Sim\Selecao\" />
+    <Folder Include="SRL\Display\" />
+    <Folder Include="SRL\Selecao\" />
+    <Folder Include="Visa\Display\" />
+    <Folder Include="Workflow\Display\" />
+    <Folder Include="Workflow\Selecao\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FEESC.Model\FEESC.Model.csproj">
+      <Project>{1145fa3e-db07-4d5c-8f30-75e917cc98ae}</Project>
+      <Name>FEESC.Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>54058</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,78 @@
+<dataController name="VI_ALVARA_LICENCA" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.VI_ALVARA_LICENCA, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.VI_ALVARA_LICENCA, FEESC.Web.App">
+
+
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   TIPO, TIPO_PROCESSO, NUM_PROCESSO, DATA_PETICAO, DATA_VALIDADE, 
+         STATUS, ID_PESSOA,ID_PROCESSO,PLACA
+    FROM FEESC.VI_ALVARA_LICENCA
+    where ((DATA_VALIDADE is null) or (DATA_VALIDADE<trunc(sysdate)))
+    ORDER BY DATA_VALIDADE DESC
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PROCESSO" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="TIPO" label="Descrição" type="String" allowNulls="false" />
+    <field name="TIPO_PROCESSO" label="Tipo Processo" type="String" allowNulls="false" />
+    <field name="NUM_PROCESSO" label="Processo" type="String" allowNulls="false" />
+    <field name="DATA_PETICAO" label="Data Petição" type="DateTime" allowNulls="false" />
+    <field name="DATA_VALIDADE" label="Data Validade" type="DateTime" allowNulls="false" />
+    <field name="STATUS" label="Situação" type="String" allowNulls="false" />
+    <field name="PLACA" label="Placa" type="String" allowNulls="false" />
+    <field name="ID_PESSOA" label="id pessoa" type="Int32" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Alvará Sanitário/Licença Transporte">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_PROCESSO" hidden="true" />
+        <dataField fieldName="NUM_PROCESSO" />
+        <dataField fieldName="STATUS" />
+        <dataField fieldName="TIPO" />
+        <dataField fieldName="TIPO_PROCESSO" />
+        <dataField fieldName="DATA_PETICAO" />
+        <dataField fieldName="DATA_VALIDADE" />
+        <dataField fieldName="PLACA" />
+        <dataField fieldName="ID_PESSOA"  hidden="true"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Alvará Sanitário/Licença Transporte">
+      <headerText><![CDATA[Lançamentos]]></headerText>
+      <categories>
+        <category headerText="Alvará Sanitário/Licença Transporte">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PROCESSO" hidden="true" />
+            <dataField fieldName="NUM_PROCESSO" />
+            <dataField fieldName="STATUS" />
+            <dataField fieldName="TIPO" />
+            <dataField fieldName="TIPO_PROCESSO" />
+            <dataField fieldName="DATA_PETICAO" />
+            <dataField fieldName="DATA_VALIDADE" />
+            <dataField fieldName="PLACA" />
+            <dataField fieldName="ID_PESSOA"  hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

@@ -1,0 +1,55 @@
+<dataController name="BAIRRO" conflictDetection="overwriteChanges" label="Bairro" xmlns="urn:schemas-codeontime-com:data-aquarium" >
+	<commands>
+		<command id="select" type="Text">
+			<text>
+				<![CDATA[
+select
+ B.ID_BAIRRO
+, B.DESCRICAO
+, B.CODIGO
+, B.ATIVO
+from SIATUBLU.BAIRRO B
+
+order by B.DESCRICAO
+]]>
+			</text>
+		</command>
+	</commands>
+	<fields>
+		<field name="ID_BAIRRO" label="Bairro" type="Int32" allowNulls="false" isPrimaryKey="true" />
+		<field name="DESCRICAO" label="Descrição" type="String" allowNulls="false" />
+		<field name="CODIGO" label="Código" type="Int32" allowNulls="false" />
+		<field name="ATIVO" label="Ativo" type="String" allowNulls="false" />
+	</fields>
+	<views>
+		<view id="grid" type="Grid" commandId="select" label="Lista de Bairro">
+			<headerText><![CDATA[Essa é a lista de registros de Bairro]]></headerText>
+			<dataFields>
+				<dataField fieldName="DESCRICAO" />
+				<dataField fieldName="CODIGO" />
+				<dataField fieldName="ATIVO" />
+			</dataFields>
+		</view>
+		<view id="form" type="Form" commandId="select" label="Formulário de Bairro">
+			<headerText><![CDATA[Esse é o cadastro de Bairro]]></headerText>
+			<categories>
+				<category headerText="Bairro">
+					<description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+					<dataFields>
+						<dataField fieldName="DESCRICAO" />
+						<dataField fieldName="CODIGO" />
+						<dataField fieldName="ATIVO" />
+					</dataFields>
+				</category>
+			</categories>
+		</view>
+	</views>
+	<actions>
+		<actionGroup scope="Grid" headerText="Ações Grid">
+			<action commandName="Select" headerText="Selecionar" commandArgument="form" />
+		</actionGroup>
+		<actionGroup scope="Form" headerText="Ações Grid">
+			<action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+		</actionGroup>
+	</actions>
+</dataController>

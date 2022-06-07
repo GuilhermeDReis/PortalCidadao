@@ -1,0 +1,72 @@
+<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2" namespace="FEESC.Model.CDL.PoliciaMilitar" assembly="FEESC.Model">
+
+
+  <class lazy="false" table="SIATUBLU.PM_PSIU_AUTO_CONSTATACAO" name="PmPsiuAutoConstatacaoCDL">
+
+
+    <id name="Id" type="System.Int32" column="ID">
+
+
+      <generator class="native">
+
+        <param name="sequence">SIATUBLU.SQ_PM_PSIU_AUTO_CONSTATACAO</param>
+
+      </generator>
+
+    </id>
+
+    <many-to-one name="Pessoa" column="ID_PESSOA" class="FEESC.Model.CDL.Siatu.PessoaCDL"/>
+
+    <many-to-one name="Endereco" column="ID_ENDERECO" class="FEESC.Model.CDL.Siatu.EnderecoCDL"/>
+
+    <property name="Data" type="System.DateTime" column="DATA"/>
+
+    <property name="Placa" type="System.String" column="PLACA"/>
+
+    <property name="Renavam" type="System.String" column="RENAVAM"/>
+
+    <property name="NomeAgente" type="System.String" column="NOME_AGENTE"/>
+
+    <property name="MatriculaAgente" type="System.String" column="MATRICULA_AGENTE"/>
+
+    <property name="Observacao" type="System.String" column="OBSERVACAO"/>
+
+    <many-to-one name="Multa" column="ID_MULTA" class="FEESC.Model.CDL.Siatu.MultaCDL"/>
+
+    <property name="Numero" type="System.String" column="NUMERO"/>
+
+    <property name="Ativo" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" column="ATIVO"/>
+
+    <property name="NomeTestemunha1" type="System.String" column="NOME_TESTEMUNHA_1"/>
+
+    <property name="CpfTestemunha1" type="System.String" column="CPF_TESTEMUNHA_1"/>
+
+    <property name="NomeTestemunha2" type="System.String" column="NOME_TESTEMUNHA_2"/>
+
+    <property name="CpfTestemunha2" type="System.String" column="CPF_TESTEMUNHA_2"/>
+
+    <property name="DataImpressaoNotificacao" type="System.DateTime" column="DATA_IMPRESSAO_NOTIFICACAO"/>
+
+    <property name="DataJulgamentoNotificacao" type="System.DateTime" column="DATA_JULGAMENTO_NOTIFICACAO"/>
+
+    <property name="DataRetornoAR" type="System.DateTime" column="DATA_RETORNO_AR"/>
+
+    <property name="DataJulgamentoAuto" type="System.DateTime" column="DATA_JULGAMENTO_AUTO"/>
+
+    <property name="NumeroOcorrenciaCopom" type="System.String" column="NUMERO_OCORRENCIA_COPOM"/>
+
+    <property name="MarcaVeiculo" type="System.String" column="MARCA_VEICULO"/>
+
+    <property name="ModeloVeiculo" type="System.String" column="MODELO_VEICULO"/>
+
+    <property name="RealizadaMedicaoLocal" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" column="REALIZADA_MEDICAO_LOCAL"/>
+
+    <property name="DispositivoMedicao" type="System.String" column="DISPOSITIVO_MEDICAO"/>
+
+    <property name="NivelMedido" type="System.String" column="NIVEL_MEDIDO"/>
+
+    <property name="OrgaoAutuador" type="PersistentEnumOrgaoAutuador" column="ORGAO_AUTUADOR"/>
+
+  </class>
+
+</hibernate-mapping>

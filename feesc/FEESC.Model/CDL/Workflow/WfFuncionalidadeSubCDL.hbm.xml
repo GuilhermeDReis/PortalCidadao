@@ -1,0 +1,20 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfFuncionalidadeSubCDL" table="FEESC.WF_FUNCIONALIDADE_SUB" lazy="false">
+	  <id name="Id" column="ID_FUNCIONALIDADE_SUB" type="System.Int32">
+		  <generator class="native">
+			  <param name="sequence">FEESC.SQ_WFFUSU</param>
+		  </generator>
+	  </id>	  
+    <many-to-one class="WfStatusCDL" name="Status" column="ID_STATUS" />
+    <many-to-one class="WfFuncionalidadeCDL" name="Funcionalidade" column="ID_FUNCIONALIDADE" />
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <!--<many-to-one class="FEESC.Model.CDL.Ocorrencia.OcOcorrenciaCDL" name="Ocorrencia" column="ID_OCORRENCIA" />-->
+    <property name="QtdeFpa" column="QTDE_FPA" type="System.Double" />
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Tipo" column="TIPO" type="System.String" />
+    <property name="ArTr" column="AR_TR" type="System.Int32" />
+    <property name="Td" column="TD" type="System.Int32" />
+    <property name="Importancia" column="IMPORTANCIA" type="System.Int32" />
+    <many-to-one class="FEESC.Model.CDL.Ocorrencia.OcOcorrenciaCDL" name="Ocorrencia" column="ID_OC_FEESC" />
+  </class>
+</hibernate-mapping>

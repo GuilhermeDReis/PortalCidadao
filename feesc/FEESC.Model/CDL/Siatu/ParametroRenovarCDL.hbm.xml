@@ -1,0 +1,23 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="ParametroRenovarCDL" table="SIATUBLU.PARAMETRO_RENOVAR" lazy="false">
+    <id name="Id" column="ID_PARAMETRO_RENOVAR" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_PARAMETRO_RENOVAR</param>
+      </generator>
+    </id>
+    <property name="Exercicio" column="EXERCICIO" type="System.Int32" />
+    <property name="Tipo" column="TIPO" />
+    <property name="DiaVencimentoPrimeiraParcela" column="DIAVENCPRIMEIRAPARC" type="System.Int32"/>
+    <property name="DiaVencimentoDemaisParcela" column="DIAVENCDEMAISPARC" type="System.Int32" />
+    <property name="VencimentoSegundaParcelaAPartirPrimeira" column="VENCSEGUNPARCAPARTIRPRIMEIRA" type="System.Int32" />
+    <property name="ValorMinimoPf" column="VALOR_MINIMO_PF" type="System.Double" />
+    <property name="ValorMinimoPj" column="VALOR_MINIMO_PJ" type="System.Double" />
+    <property name="QuantidadeParcelas" column="QUANTIDADE_PARCELAS" type="System.Int32" />
+    <property name="DescontoMulta01" column="DESCONTO_MULTA01"  />
+    <property name="DescontoMulta06" column="DESCONTO_MULTA06"  />
+    <property name="DescontoMulta12" column="DESCONTO_MULTA12"  />
+    <property name="PercentualJurosParcela" column="PERCENTUAL_JUROS_PARCELA"  />
+    <property name="PercentualHonorarios" column="PERCENTUAL_HONORARIOS"  />
+    <property name="LimiteVencimento" column="LIMITE_DIAS_VENCIMENTO"  />
+  </class>
+</hibernate-mapping>

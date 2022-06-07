@@ -1,0 +1,15 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscViAcaoProjetoIniciativaCDL" table="FEESC.VI_ACAO_PROJETO_INICIATIVA" lazy="false">
+    <id name="Id" column="ID">
+      <generator class="assigned"/>
+    </id>
+    <property name="Idiniciativa" column="ID_INICIATIVA" type="System.Int32" />
+    <property name="Idresponsavel" column="ID_RESPONSAVEL" type="System.Int32" />
+    <property name="Idsituacaoprojeto" column="ID_SITUACAO_PROJETO" type="System.Int32" />
+    <property name="Acao_projeto" column="ACAO_PROJETO" type="System.String" />
+    <property name="Responsavel" column="RESPONSAVEL" type="System.String" />
+    <property name="Setor" column="SETOR" type="System.String" />
+    <property name="Situacao" column="SITUACAO" type="System.String" />
+    <property name="Iniciativa" column="INICIATIVA" type="System.String" />
+  </class>
+</hibernate-mapping>

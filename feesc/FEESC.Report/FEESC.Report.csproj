@@ -1,0 +1,2718 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{61394F31-F14C-4201-A029-5632347293E6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FEESC.Report</RootNamespace>
+    <AssemblyName>FEESC.Report</AssemblyName>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Aquarium, Version=1.0.5821.18197, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\releases_oficiais\Aquarium.dll</HintPath>
+    </Reference>
+    <Reference Include="CodigoDeBarras">
+      <HintPath>..\..\releases_oficiais\CodigoDeBarras.dll</HintPath>
+    </Reference>
+    <Reference Include="Coolite.Ext.Web">
+      <HintPath>..\..\releases_oficiais\Coolite.Ext.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="Coolite.Utilities">
+      <HintPath>..\..\releases_oficiais\Coolite.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Office.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Program Files (x86)\DevExpress 15.2\Components\Bin\Framework\DevExpress.RichEdit.v15.2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Xpo.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2.Wizard, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v15.2.Design, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v15.2.UI, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.CodeParser.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Design, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Extensions, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Service, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Web, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraRichEdit.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="FEESC.Componentes">
+      <HintPath>..\..\releases_oficiais\FEESC.Componentes.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.BLL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL.XmlSerializers">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.BLL.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Cartografia">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.Cartografia.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CDL, Version=1.6.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.CDL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CooliteTool">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.CooliteTool.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DAL">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DynamicFactory">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.DynamicFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Web">
+      <HintPath>..\..\releases_oficiais\FEESC.Framework.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Model.XmlSerializers">
+      <HintPath>..\..\releases_oficiais\FEESC.Model.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.PadroesProjeto">
+      <HintPath>..\..\releases_oficiais\FEESC.PadroesProjeto.dll</HintPath>
+    </Reference>
+    <Reference Include="Iesi.Collections">
+      <HintPath>..\..\releases_oficiais\Iesi.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\releases_oficiais\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="LinFu.DynamicProxy">
+      <HintPath>..\..\releases_oficiais\LinFu.DynamicProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\..\releases_oficiais\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\framework\releases_oficiais\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate, Version=3.0.0.4000, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\releases_oficiais\NHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate.ByteCode.LinFu, Version=3.0.0.4000, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\releases_oficiais\NHibernate.ByteCode.LinFu.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.Services">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BICIM\CertidaoDeBaixaDeInscMunicipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BICIM\CertidaoDeBaixaDeInscMunicipal.Designer.cs">
+      <DependentUpon>CertidaoDeBaixaDeInscMunicipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BICIM\RelatorioComprovacaoBicim.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BICIM\RelatorioComprovacaoBicim.Designer.cs">
+      <DependentUpon>RelatorioComprovacaoBicim.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BICIM\SubRelatorioSocios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BICIM\SubRelatorioSocios.Designer.cs">
+      <DependentUpon>SubRelatorioSocios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirImovel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirImovel.Designer.cs">
+      <DependentUpon>ConstruirImovel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirLotes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirLotes.Designer.cs">
+      <DependentUpon>ConstruirLotes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonaInterferencia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonaInterferencia.Designer.cs">
+      <DependentUpon>ConstruirZonaInterferencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonasInterferencia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonasInterferencia.Designer.cs">
+      <DependentUpon>ConstruirZonasInterferencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\CondicionantesAmbientais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\CondicionantesAmbientais.Designer.cs">
+      <DependentUpon>CondicionantesAmbientais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemaSelecionadosConsema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemaSelecionadosConsema.Designer.cs">
+      <DependentUpon>ConstruirConsemaSelecionadosConsema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemasSelecionados.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemasSelecionados.Designer.cs">
+      <DependentUpon>ConstruirConsemasSelecionados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustria.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustria.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaAdequacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaAdequacao.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaAdequacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaCampos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaCampos.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaCampos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoMaster.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoMaster.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaInfoMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInformativo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInformativo.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaInformativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoZona.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoZona.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaInfoZona.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaPortePotSonoro.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaPortePotSonoro.Designer.cs">
+      <DependentUpon>ConstruirFaemaIndustriaPortePotSonoro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencaRequeridaLicenca.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencaRequeridaLicenca.Designer.cs">
+      <DependentUpon>ConstruirFaemaLicencaRequeridaLicenca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencasRequeridas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencasRequeridas.Designer.cs">
+      <DependentUpon>ConstruirFaemaLicencasRequeridas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsema.Designer.cs">
+      <DependentUpon>ConstruirQuestoesConsema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsemaQuestao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsemaQuestao.Designer.cs">
+      <DependentUpon>ConstruirQuestoesConsemaQuestao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Imagem\ConstruirFotoLote.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Imagem\ConstruirFotoLote.Designer.cs">
+      <DependentUpon>ConstruirFotoLote.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Observacoes\ConstruirObsGerais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Observacoes\ConstruirObsGerais.Designer.cs">
+      <DependentUpon>ConstruirObsGerais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesAmbientaisConstruir.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesAmbientaisConstruir.Designer.cs">
+      <DependentUpon>QuestoesAmbientaisConstruir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruir.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruir.Designer.cs">
+      <DependentUpon>QuestoesPreliminaresConstruir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruirPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruirPrincipal.Designer.cs">
+      <DependentUpon>QuestoesPreliminaresConstruirPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\FotosPatrimonio.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\FotosPatrimonio.Designer.cs">
+      <DependentUpon>FotosPatrimonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\InterferenciaPatrimonioCultural.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\InterferenciaPatrimonioCultural.Designer.cs">
+      <DependentUpon>InterferenciaPatrimonioCultural.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\Patrimonio.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\PatrimonioCultural\Patrimonio.Designer.cs">
+      <DependentUpon>Patrimonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Principal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\Principal.Designer.cs">
+      <DependentUpon>Principal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\1ConstruirUsoSeplan.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\1ConstruirUsoSeplan.Designer.cs">
+      <DependentUpon>1ConstruirUsoSeplan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\2ConstruirUsosSelecionados.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\2ConstruirUsosSelecionados.Designer.cs">
+      <DependentUpon>2ConstruirUsosSelecionados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\3ConstruirZoneamento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\3ConstruirZoneamento.Designer.cs">
+      <DependentUpon>3ConstruirZoneamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\4ConstruirSeplanCPA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SEPLAN\4ConstruirSeplanCPA.Designer.cs">
+      <DependentUpon>4ConstruirSeplanCPA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimAtosOrientacoes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimAtosOrientacoes.Designer.cs">
+      <DependentUpon>SimAtosOrientacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimAtosSelecionados.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimAtosSelecionados.Designer.cs">
+      <DependentUpon>SimAtosSelecionados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimExigencias.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimExigencias.Designer.cs">
+      <DependentUpon>SimExigencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\SIM\SimPrincipal.Designer.cs">
+      <DependentUpon>SimPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\1ConstruirTrechosLogradouros.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\1ConstruirTrechosLogradouros.Designer.cs">
+      <DependentUpon>1ConstruirTrechosLogradouros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\2ConstruirIndicesUrbanisticos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\2ConstruirIndicesUrbanisticos.Designer.cs">
+      <DependentUpon>2ConstruirIndicesUrbanisticos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\3ConstruirLotes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\3ConstruirLotes.Designer.cs">
+      <DependentUpon>3ConstruirLotes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\5GabaritoRua.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\TrechosLograouros\5GabaritoRua.Designer.cs">
+      <DependentUpon>5GabaritoRua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaAtosOrientacoes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaAtosOrientacoes.Designer.cs">
+      <DependentUpon>VisaAtosOrientacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaAtosSelecionados.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaAtosSelecionados.Designer.cs">
+      <DependentUpon>VisaAtosSelecionados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaExigencias.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaExigencias.Designer.cs">
+      <DependentUpon>VisaExigencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Construir\VISA\VisaPrincipal.Designer.cs">
+      <DependentUpon>VisaPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Desmembrar\DesmembrarPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Desmembrar\DesmembrarPrincipal.Designer.cs">
+      <DependentUpon>DesmembrarPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraFuncionamento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraFuncionamento.Designer.cs">
+      <DependentUpon>AlvaraFuncionamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraLocalizacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraLocalizacao.Designer.cs">
+      <DependentUpon>AlvaraLocalizacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Endereco\subEndereco.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Endereco\subEndereco.Designer.cs">
+      <DependentUpon>subEndereco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCondicionantesAmbientais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCondicionantesAmbientais.Designer.cs">
+      <DependentUpon>subCondicionantesAmbientais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subConsemas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subConsemas.Designer.cs">
+      <DependentUpon>subConsemas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCriteriosIndustriais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCriteriosIndustriais.Designer.cs">
+      <DependentUpon>subCriteriosIndustriais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subFaema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subFaema.Designer.cs">
+      <DependentUpon>subFaema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subIndustria.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subIndustria.Designer.cs">
+      <DependentUpon>subIndustria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subObservacoesGeraisFaema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subObservacoesGeraisFaema.Designer.cs">
+      <DependentUpon>subObservacoesGeraisFaema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPorteSonoro.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPorteSonoro.Designer.cs">
+      <DependentUpon>subPorteSonoro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPotencialPoluidor.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPotencialPoluidor.Designer.cs">
+      <DependentUpon>subPotencialPoluidor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subDadosImovel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subDadosImovel.Designer.cs">
+      <DependentUpon>subDadosImovel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subImovel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subImovel.Designer.cs">
+      <DependentUpon>subImovel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subMapa.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subMapa.Designer.cs">
+      <DependentUpon>subMapa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Principal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Principal.Designer.cs">
+      <DependentUpon>Principal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subContador.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subContador.Designer.cs">
+      <DependentUpon>subContador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRegin.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRegin.Designer.cs">
+      <DependentUpon>subRegin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRequerente.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRequerente.Designer.cs">
+      <DependentUpon>subRequerente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subSociosResponsavel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subSociosResponsavel.Designer.cs">
+      <DependentUpon>subSociosResponsavel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subAtividadesAuxiliares.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subAtividadesAuxiliares.Designer.cs">
+      <DependentUpon>subAtividadesAuxiliares.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesAltoRisco.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesAltoRisco.Designer.cs">
+      <DependentUpon>subCnaesAltoRisco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesSecundarios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesSecundarios.Designer.cs">
+      <DependentUpon>subCnaesSecundarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subObservacoesCnaeSefaz.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subObservacoesCnaeSefaz.Designer.cs">
+      <DependentUpon>subObservacoesCnaeSefaz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subSefaz.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subSefaz.Designer.cs">
+      <DependentUpon>subSefaz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subAtividades.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subAtividades.Designer.cs">
+      <DependentUpon>subAtividades.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCnaesLayers.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCnaesLayers.Designer.cs">
+      <DependentUpon>subCnaesLayers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCriterios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCriterios.Designer.cs">
+      <DependentUpon>subCriterios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subEstudos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subEstudos.Designer.cs">
+      <DependentUpon>subEstudos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subGeologia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subGeologia.Designer.cs">
+      <DependentUpon>subGeologia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesCnaeSeplan.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesCnaeSeplan.Designer.cs">
+      <DependentUpon>subObservacoesCnaeSeplan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesGerais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesGerais.Designer.cs">
+      <DependentUpon>subObservacoesGerais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subSeplan.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subSeplan.Designer.cs">
+      <DependentUpon>subSeplan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subZonasInterferencias.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subZonasInterferencias.Designer.cs">
+      <DependentUpon>subZonasInterferencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subAtosSIM.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subAtosSIM.Designer.cs">
+      <DependentUpon>subAtosSIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObservacoesSIM.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObservacoesSIM.Designer.cs">
+      <DependentUpon>subObservacoesSIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsExigenciasSIM.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsExigenciasSIM.Designer.cs">
+      <DependentUpon>subObsExigenciasSIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsOrientacoesSIM.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsOrientacoesSIM.Designer.cs">
+      <DependentUpon>subObsOrientacoesSIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subSIM.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subSIM.Designer.cs">
+      <DependentUpon>subSIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\subConclusao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\subConclusao.Designer.cs">
+      <DependentUpon>subConclusao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subAtoSanitarios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subAtoSanitarios.Designer.cs">
+      <DependentUpon>subAtoSanitarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacaoExigencias.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacaoExigencias.Designer.cs">
+      <DependentUpon>subObservacaoExigencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoes.Designer.cs">
+      <DependentUpon>subObservacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoesOrientacoes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoesOrientacoes.Designer.cs">
+      <DependentUpon>subObservacoesOrientacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subVisa.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subVisa.Designer.cs">
+      <DependentUpon>subVisa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Lotear\LotearPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\Lotear\LotearPrincipal.Designer.cs">
+      <DependentUpon>LotearPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\FAEMA\SubConsema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\FAEMA\SubConsema.Designer.cs">
+      <DependentUpon>SubConsema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\FAEMA\SubFaemaQuestionarioLicenca.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\FAEMA\SubFaemaQuestionarioLicenca.Designer.cs">
+      <DependentUpon>SubFaemaQuestionarioLicenca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\ImagemMapa\SubImagemMapa.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\ImagemMapa\SubImagemMapa.Designer.cs">
+      <DependentUpon>SubImagemMapa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Interferencia\SubConsultaInterferencia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Interferencia\SubConsultaInterferencia.Designer.cs">
+      <DependentUpon>SubConsultaInterferencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\PrincipalLogradouro.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\PrincipalLogradouro.Designer.cs">
+      <DependentUpon>PrincipalLogradouro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\IndicesUrbanisticos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\IndicesUrbanisticos.Designer.cs">
+      <DependentUpon>IndicesUrbanisticos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\LogradouroPorLotes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\LogradouroPorLotes.Designer.cs">
+      <DependentUpon>LogradouroPorLotes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\GabaritoRua.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Logradouro\GabaritoRua.Designer.cs">
+      <DependentUpon>GabaritoRua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Lote\SubLote.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Lote\SubLote.Designer.cs">
+      <DependentUpon>SubLote.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\ObservacaoGeral\SubObservacaoGeral.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\ObservacaoGeral\SubObservacaoGeral.Designer.cs">
+      <DependentUpon>SubObservacaoGeral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesAmbientais.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesAmbientais.Designer.cs">
+      <DependentUpon>QuestoesAmbientais.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminares.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminares.Designer.cs">
+      <DependentUpon>QuestoesPreliminares.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminaresPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminaresPrincipal.Designer.cs">
+      <DependentUpon>QuestoesPreliminaresPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Requerente\SubDadosRequerente.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\Requerente\SubDadosRequerente.Designer.cs">
+      <DependentUpon>SubDadosRequerente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\SEPLAN\CategoriaLote\SubCategoriaLote.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cartografia\Consultas\SubReports\SEPLAN\CategoriaLote\SubCategoriaLote.Designer.cs">
+      <DependentUpon>SubCategoriaLote.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\AnaliseProcesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\AnaliseProcesso.Designer.cs">
+      <DependentUpon>AnaliseProcesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\FichaVistoria.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\FichaVistoria.Designer.cs">
+      <DependentUpon>FichaVistoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDadosPessoaFichaVistoria.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDadosPessoaFichaVistoria.Designer.cs">
+      <DependentUpon>SubDadosPessoaFichaVistoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDocAnalisados.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDocAnalisados.Designer.cs">
+      <DependentUpon>SubDocAnalisados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubParecerAnalise.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubParecerAnalise.Designer.cs">
+      <DependentUpon>SubParecerAnalise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubSolicitCompl_ParAna.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubSolicitCompl_ParAna.Designer.cs">
+      <DependentUpon>SubSolicitCompl_ParAna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Documentacao\ComprovanteEntregaDocumentacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Documentacao\ComprovanteEntregaDocumentacao.Designer.cs">
+      <DependentUpon>ComprovanteEntregaDocumentacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Documentacao\RelacaoDocumentosProcesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Documentacao\RelacaoDocumentosProcesso.Designer.cs">
+      <DependentUpon>RelacaoDocumentosProcesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\LicencaDILA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\LicencaDILA.Designer.cs">
+      <DependentUpon>LicencaDILA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\ParecerAmbiental.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\ParecerAmbiental.Designer.cs">
+      <DependentUpon>ParecerAmbiental.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srAssinaturas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srAssinaturas.Designer.cs">
+      <DependentUpon>srAssinaturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srDespachoParecer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srDespachoParecer.Designer.cs">
+      <DependentUpon>srDespachoParecer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srDocumentosProcesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\srDocumentosProcesso.Designer.cs">
+      <DependentUpon>srDocumentosProcesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\subParecerAmbiental.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Licencas\subParecerAmbiental.Designer.cs">
+      <DependentUpon>subParecerAmbiental.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Questionario.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Questionario.Designer.cs">
+      <DependentUpon>Questionario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\QuestQuestao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\QuestQuestao.Designer.cs">
+      <DependentUpon>QuestQuestao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDadosPessoa.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Analise_Processo\SubDadosPessoa.Designer.cs">
+      <DependentUpon>SubDadosPessoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMA.Designer.cs">
+      <DependentUpon>RequerimentoFAEMA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAAua.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAAua.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAAua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramento.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAEnquadramento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMARequerenteEmpreendimento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMARequerenteEmpreendimento.Designer.cs">
+      <DependentUpon>RequerimentoFAEMARequerenteEmpreendimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramentoConsema.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramentoConsema.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAEnquadramentoConsema.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAIsencao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAIsencao.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAIsencao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAParamentroLicenciamento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAParamentroLicenciamento.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAParamentroLicenciamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAParametroTecnico.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\RequerimentoFAEMAParametroTecnico.Designer.cs">
+      <DependentUpon>RequerimentoFAEMAParametroTecnico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoPocesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoPocesso.Designer.cs">
+      <DependentUpon>ResumoPocesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAtos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAtos.Designer.cs">
+      <DependentUpon>ResumoProcessoAtos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAuC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAuC.Designer.cs">
+      <DependentUpon>ResumoProcessoAuC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAverbacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoAverbacao.Designer.cs">
+      <DependentUpon>ResumoProcessoAverbacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoConsemas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoConsemas.Designer.cs">
+      <DependentUpon>ResumoProcessoConsemas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoDocumentos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoDocumentos.Designer.cs">
+      <DependentUpon>ResumoProcessoDocumentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoOcorrencias.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoOcorrencias.Designer.cs">
+      <DependentUpon>ResumoProcessoOcorrencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoReposicaoFlorestal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoReposicaoFlorestal.Designer.cs">
+      <DependentUpon>ResumoProcessoReposicaoFlorestal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoRestituicaoPgto.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoRestituicaoPgto.Designer.cs">
+      <DependentUpon>ResumoProcessoRestituicaoPgto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoTerraplanagem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FAEMA\Requerimento\ResumoProcessoTerraplanagem.Designer.cs">
+      <DependentUpon>ResumoProcessoTerraplanagem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Genérico\arAvisoDeRecebimento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Genérico\arAvisoDeRecebimento.Designer.cs">
+      <DependentUpon>arAvisoDeRecebimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Genérico\RemetenteAr.cs" />
+    <Compile Include="ITBI\BoletoITBI.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\BoletoITBI.Designer.cs">
+      <DependentUpon>BoletoITBI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\BoletoITBIAdquirente.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\BoletoITBIAdquirente.Designer.cs">
+      <DependentUpon>BoletoITBIAdquirente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\BoletoITBITransmitente.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\BoletoITBITransmitente.Designer.cs">
+      <DependentUpon>BoletoITBITransmitente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\DadosUnidade.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\DadosUnidade.Designer.cs">
+      <DependentUpon>DadosUnidade.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\DeclaracaoDeUsoFuturo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\DeclaracaoDeUsoFuturo.Designer.cs">
+      <DependentUpon>DeclaracaoDeUsoFuturo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\DocArrecadacaoMunicipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\DocArrecadacaoMunicipal.Designer.cs">
+      <DependentUpon>DocArrecadacaoMunicipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\ReqApuracaoDeclaracaoCompImoveis.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\ReqApuracaoDeclaracaoCompImoveis.Designer.cs">
+      <DependentUpon>ReqApuracaoDeclaracaoCompImoveis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\ReqApuracaoDeclaracaoFatoGerador.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\ReqApuracaoDeclaracaoFatoGerador.Designer.cs">
+      <DependentUpon>ReqApuracaoDeclaracaoFatoGerador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\RequerimentoDeReavaliacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\RequerimentoDeReavaliacao.Designer.cs">
+      <DependentUpon>RequerimentoDeReavaliacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\SubReportsDam\ItbiAdquirentes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\SubReportsDam\ItbiAdquirentes.Designer.cs">
+      <DependentUpon>ItbiAdquirentes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\SubReportsDam\ItbiTransmitentes.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\SubReportsDam\ItbiTransmitentes.Designer.cs">
+      <DependentUpon>ItbiTransmitentes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITBI\TermoDeParcelamentoItbi.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ITBI\TermoDeParcelamentoItbi.Designer.cs">
+      <DependentUpon>TermoDeParcelamentoItbi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PoliciaMilitar\AdvertenciaPSIU.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PoliciaMilitar\AdvertenciaPSIU.Designer.cs">
+      <DependentUpon>AdvertenciaPSIU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PoliciaMilitar\AutoDeInfracaoPSIU.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PoliciaMilitar\AutoDeInfracaoPSIU.designer.cs">
+      <DependentUpon>AutoDeInfracaoPSIU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PoliciaMilitar\NotificacaoDeImposicao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PoliciaMilitar\NotificacaoDeImposicao.Designer.cs">
+      <DependentUpon>NotificacaoDeImposicao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Alvara\AlvaraLocalizFuncNovo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Alvara\AlvaraLocalizFuncNovo.Designer.cs">
+      <DependentUpon>AlvaraLocalizFuncNovo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Alvara\AlvaraLocalizFunc.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Alvara\AlvaraLocalizFunc.Designer.cs">
+      <DependentUpon>AlvaraLocalizFunc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\Boleto.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\Boleto.Designer.cs">
+      <DependentUpon>Boleto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\Boleto2016.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\Boleto2016.Designer.cs">
+      <DependentUpon>Boleto2016.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoBicim.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoBicim.Designer.cs">
+      <DependentUpon>BoletoBicim.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoContribuicaoBatalhao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoContribuicaoBatalhao.Designer.cs">
+      <DependentUpon>BoletoContribuicaoBatalhao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoFAEMA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoFAEMA.Designer.cs">
+      <DependentUpon>BoletoFAEMA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoHabitacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoHabitacao.Designer.cs">
+      <DependentUpon>BoletoHabitacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoNovo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\BoletoNovo.Designer.cs">
+      <DependentUpon>BoletoNovo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\CarneProcon.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\CarneProcon.Designer.cs">
+      <DependentUpon>CarneProcon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ContribuicaoBatalhao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ContribuicaoBatalhao.Designer.cs">
+      <DependentUpon>ContribuicaoBatalhao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\AnexoTermoDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\AnexoTermoDA.Designer.cs">
+      <DependentUpon>AnexoTermoDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\GuiaRecolhimentoDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\GuiaRecolhimentoDA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\SimulacaoParcDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\SimulacaoParcDA.Designer.cs">
+      <DependentUpon>SimulacaoParcDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\TermoConfissaoDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\TermoConfissaoDA.Designer.cs">
+      <DependentUpon>TermoConfissaoDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\TermoEAnexo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DividasAtivas\TermoEAnexo.Designer.cs">
+      <DependentUpon>TermoEAnexo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoHabitacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoHabitacao.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoHabitacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoFAEMA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoFAEMA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoFAEMA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoGuia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoGuia.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoGuia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimento.Designer.cs">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoISSHomolog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoISSHomolog.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoISSHomolog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacaoParcelas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacaoParcelas.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasHabitacaoParcelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacao.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasHabitacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasFAEMA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMAParcelas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMAParcelas.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasFAEMAParcelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuia.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasGuia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuiaContribBatalhao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuiaContribBatalhao.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasGuiaContribBatalhao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcelaGuia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcelaGuia.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasParcelaGuia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\CarneHabitacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\CarneHabitacao.Designer.cs">
+      <DependentUpon>CarneHabitacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiasAtualizadas\ExtratoLancamentoDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiasAtualizadas\ExtratoLancamentoDA.Designer.cs">
+      <DependentUpon>ExtratoLancamentoDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiasAtualizadas\GuiaRecolhimentoDA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiasAtualizadas\GuiaRecolhimentoDA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoDA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\IBoletoFEESC.cs" />
+    <Compile Include="Siatu\Boleto\ISSHomologado\AnexoTermoDividaISSHomolog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ISSHomologado\AnexoTermoDividaISSHomolog.Designer.cs">
+      <DependentUpon>AnexoTermoDividaISSHomolog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ISSHomologado\GuiaRecolhimentoISSHomologado.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ISSHomologado\GuiaRecolhimentoISSHomologado.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoISSHomologado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ISSHomologado\TermoConfissaoDividaISSHomolog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\ISSHomologado\TermoConfissaoDividaISSHomolog.Designer.cs">
+      <DependentUpon>TermoConfissaoDividaISSHomolog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelas.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasCadastro.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasCadastro.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasCadastro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasContribuinte.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasContribuinte.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasContribuinte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcela.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcela.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasParcela.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\PeriodoRefParcRefisIssHomolog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\PeriodoRefParcRefisIssHomolog.Designer.cs">
+      <DependentUpon>PeriodoRefParcRefisIssHomolog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DemonstrativoParcelas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\DemonstrativoParcelas.Designer.cs">
+      <DependentUpon>DemonstrativoParcelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\InformacoesBoleto.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\InformacoesBoleto.Designer.cs">
+      <DependentUpon>InformacoesBoleto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\PeriodoRefParcRefis.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\PeriodoRefParcRefis.Designer.cs">
+      <DependentUpon>PeriodoRefParcRefis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\SimulacaoParc.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\SimulacaoParc.Designer.cs">
+      <DependentUpon>SimulacaoParc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\SimulacaoParcISSHomolog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\SimulacaoParcISSHomolog.Designer.cs">
+      <DependentUpon>SimulacaoParcISSHomolog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Boleto\TermoConfissaoDARefis2013.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Boleto\TermoConfissaoDARefis2013.Designer.cs">
+      <DependentUpon>TermoConfissaoDARefis2013.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\CND\WebCNDITBIRenovar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\CND\WebCNDITBIRenovar.Designer.cs">
+      <DependentUpon>WebCNDITBIRenovar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\CND\WebCND.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\CND\WebCND.Designer.cs">
+      <DependentUpon>WebCND.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Imovel\ProprietariosImovel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Imovel\ProprietariosImovel.Designer.cs">
+      <DependentUpon>ProprietariosImovel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\ListagemRuas\ListagemRuasPrincipal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\ListagemRuas\ListagemRuasPrincipal.Designer.cs">
+      <DependentUpon>ListagemRuasPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\ParametrosGuiaPadraoMaxicredito.cs" />
+    <Compile Include="Siatu\Renovar\2019\GuiaRecolhimento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Renovar\2019\GuiaRecolhimento.Designer.cs">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Renovar\BoletoRenovar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Renovar\BoletoRenovar.Designer.cs">
+      <DependentUpon>BoletoRenovar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Renovar\2017\GuiaRecolhimento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Renovar\2017\GuiaRecolhimento.Designer.cs">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Renovar\ExtratoLancamentoRenovar2019.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Renovar\ExtratoLancamentoRenovar2019.Designer.cs">
+      <DependentUpon>ExtratoLancamentoRenovar2019.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Siatu\Renovar\ExtratoLancamento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Siatu\Renovar\ExtratoLancamento.Designer.cs">
+      <DependentUpon>ExtratoLancamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Utils\CartografiaUtils.cs" />
+    <Compile Include="Visa\Afe\AutFunAtos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Afe\AutFunAtos.Designer.cs">
+      <DependentUpon>AutFunAtos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Afe\AutFunEquipe.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Afe\AutFunEquipe.Designer.cs">
+      <DependentUpon>AutFunEquipe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Afe\AutFunRespTec.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Afe\AutFunRespTec.Designer.cs">
+      <DependentUpon>AutFunRespTec.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Afe\AutorizacaoFuncionamento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Afe\AutorizacaoFuncionamento.Designer.cs">
+      <DependentUpon>AutorizacaoFuncionamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\AlvaraSanitario.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\AlvaraSanitario.Designer.cs">
+      <DependentUpon>AlvaraSanitario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaDeAlvara.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaDeAlvara.Designer.cs">
+      <DependentUpon>BaixaDeAlvara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaLicencaTransporte.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaLicencaTransporte.Designer.cs">
+      <DependentUpon>BaixaLicencaTransporte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaRt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaRt.Designer.cs">
+      <DependentUpon>BaixaRt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaRtAntigo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\BaixaRtAntigo.Designer.cs">
+      <DependentUpon>BaixaRtAntigo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\CapaProcesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\CapaProcesso.Designer.cs">
+      <DependentUpon>CapaProcesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\CapaProcessoAlvara.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\CapaProcessoAlvara.Designer.cs">
+      <DependentUpon>CapaProcessoAlvara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\EmailFaltaEnvioArq.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\EmailFaltaEnvioArq.Designer.cs">
+      <DependentUpon>EmailFaltaEnvioArq.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticaoBaixaRt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticaoBaixaRt.Designer.cs">
+      <DependentUpon>FormularioPeticaoBaixaRt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticaoIncRt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticaoIncRt.Designer.cs">
+      <DependentUpon>FormularioPeticaoIncRt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\FormularioPeticao.Designer.cs">
+      <DependentUpon>FormularioPeticao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultAlvaras.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultAlvaras.Designer.cs">
+      <DependentUpon>MultAlvaras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaAlv.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaAlv.Designer.cs">
+      <DependentUpon>MultBaixaAlv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaRt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaRt.Designer.cs">
+      <DependentUpon>MultBaixaRt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaRtAntiga.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultBaixaRtAntiga.Designer.cs">
+      <DependentUpon>MultBaixaRtAntiga.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultItemImpressao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\MultItemImpressao.Designer.cs">
+      <DependentUpon>MultItemImpressao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\SubFormPeticao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AlvaraSanitario\SubFormPeticao.Designer.cs">
+      <DependentUpon>SubFormPeticao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Auto de penalidade\AutoPenalidade.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Auto de penalidade\AutoPenalidade.Designer.cs">
+      <DependentUpon>AutoPenalidade.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\AutorizacaoVacinacao\AutorizacaoVacinacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\AutorizacaoVacinacao\AutorizacaoVacinacao.Designer.cs">
+      <DependentUpon>AutorizacaoVacinacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_LocalJaLicenciado.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_LocalJaLicenciado.Designer.cs">
+      <DependentUpon>CertificadoInexigibilidade_LocalJaLicenciado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_SemCNAE.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_SemCNAE.Designer.cs">
+      <DependentUpon>CertificadoInexigibilidade_SemCNAE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\BoletoVISA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\BoletoVISA.Designer.cs">
+      <DependentUpon>BoletoVISA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasVISA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISAParcelas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISAParcelas.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoParcelasVISAParcelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoVISA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\GuiaRecolhimento\GuiaRecolhimentoVISA.Designer.cs">
+      <DependentUpon>GuiaRecolhimentoVISA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\FormularioPeticaoLT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\FormularioPeticaoLT.Designer.cs">
+      <DependentUpon>FormularioPeticaoLT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\LicencaTransporte.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\LicencaTransporte.Designer.cs">
+      <DependentUpon>LicencaTransporte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\MultLicencas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\LicencaTransporte\MultLicencas.Designer.cs">
+      <DependentUpon>MultLicencas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\MultItensImpressao.cs" />
+    <Compile Include="Visa\Receituario\AutorizacaoTerceiros.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\AutorizacaoTerceiros.Designer.cs">
+      <DependentUpon>AutorizacaoTerceiros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Receituario\AutorizacaoTerceirosTipos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\AutorizacaoTerceirosTipos.Designer.cs">
+      <DependentUpon>AutorizacaoTerceirosTipos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Receituario\LiberacaoReceituarioRedePublica.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\LiberacaoReceituarioRedePublica.Designer.cs">
+      <DependentUpon>LiberacaoReceituarioRedePublica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Receituario\LiberacaoReceituarioRedePublicaItens.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\LiberacaoReceituarioRedePublicaItens.Designer.cs">
+      <DependentUpon>LiberacaoReceituarioRedePublicaItens.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Receituario\ReceitaLiberacaoSegundaVia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\ReceitaLiberacaoSegundaVia.Designer.cs">
+      <DependentUpon>ReceitaLiberacaoSegundaVia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Visa\Receituario\SubReportReceitaSegundaVia.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Visa\Receituario\SubReportReceitaSegundaVia.Designer.cs">
+      <DependentUpon>SubReportReceitaSegundaVia.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BICIM\CertidaoDeBaixaDeInscMunicipal.resx">
+      <DependentUpon>CertidaoDeBaixaDeInscMunicipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BICIM\RelatorioComprovacaoBicim.resx">
+      <DependentUpon>RelatorioComprovacaoBicim.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BICIM\SubRelatorioSocios.resx">
+      <DependentUpon>SubRelatorioSocios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Endereco\ConstruirImovel.resx">
+      <DependentUpon>ConstruirImovel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Endereco\ConstruirLotes.resx">
+      <DependentUpon>ConstruirLotes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonaInterferencia.resx">
+      <DependentUpon>ConstruirZonaInterferencia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Endereco\ConstruirZonasInterferencia.resx">
+      <DependentUpon>ConstruirZonasInterferencia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\CondicionantesAmbientais.resx">
+      <DependentUpon>CondicionantesAmbientais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemaSelecionadosConsema.resx">
+      <DependentUpon>ConstruirConsemaSelecionadosConsema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirConsemasSelecionados.resx">
+      <DependentUpon>ConstruirConsemasSelecionados.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustria.resx">
+      <DependentUpon>ConstruirFaemaIndustria.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaAdequacao.resx">
+      <DependentUpon>ConstruirFaemaIndustriaAdequacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaCampos.resx">
+      <DependentUpon>ConstruirFaemaIndustriaCampos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoMaster.resx">
+      <DependentUpon>ConstruirFaemaIndustriaInfoMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInformativo.resx">
+      <DependentUpon>ConstruirFaemaIndustriaInformativo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaInfoZona.resx">
+      <DependentUpon>ConstruirFaemaIndustriaInfoZona.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaIndustriaPortePotSonoro.resx">
+      <DependentUpon>ConstruirFaemaIndustriaPortePotSonoro.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencaRequeridaLicenca.resx">
+      <DependentUpon>ConstruirFaemaLicencaRequeridaLicenca.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirFaemaLicencasRequeridas.resx">
+      <DependentUpon>ConstruirFaemaLicencasRequeridas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsema.resx">
+      <DependentUpon>ConstruirQuestoesConsema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\FAEMA\ConstruirQuestoesConsemaQuestao.resx">
+      <DependentUpon>ConstruirQuestoesConsemaQuestao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Imagem\ConstruirFotoLote.resx">
+      <DependentUpon>ConstruirFotoLote.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Observacoes\ConstruirObsGerais.resx">
+      <DependentUpon>ConstruirObsGerais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Outros\QuestoesAmbientaisConstruir.resx">
+      <DependentUpon>QuestoesAmbientaisConstruir.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruir.resx">
+      <DependentUpon>QuestoesPreliminaresConstruir.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Outros\QuestoesPreliminaresConstruirPrincipal.resx">
+      <DependentUpon>QuestoesPreliminaresConstruirPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\PatrimonioCultural\FotosPatrimonio.resx">
+      <DependentUpon>FotosPatrimonio.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\PatrimonioCultural\InterferenciaPatrimonioCultural.resx">
+      <DependentUpon>InterferenciaPatrimonioCultural.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\PatrimonioCultural\Patrimonio.resx">
+      <DependentUpon>Patrimonio.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\Principal.resx">
+      <DependentUpon>Principal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SEPLAN\1ConstruirUsoSeplan.resx">
+      <DependentUpon>1ConstruirUsoSeplan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SEPLAN\2ConstruirUsosSelecionados.resx">
+      <DependentUpon>2ConstruirUsosSelecionados.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SEPLAN\3ConstruirZoneamento.resx">
+      <DependentUpon>3ConstruirZoneamento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SEPLAN\4ConstruirSeplanCPA.resx">
+      <DependentUpon>4ConstruirSeplanCPA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SIM\SimAtosOrientacoes.resx">
+      <DependentUpon>SimAtosOrientacoes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SIM\SimAtosSelecionados.resx">
+      <DependentUpon>SimAtosSelecionados.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SIM\SimExigencias.resx">
+      <DependentUpon>SimExigencias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\SIM\SimPrincipal.resx">
+      <DependentUpon>SimPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\TrechosLograouros\1ConstruirTrechosLogradouros.resx">
+      <DependentUpon>1ConstruirTrechosLogradouros.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\TrechosLograouros\2ConstruirIndicesUrbanisticos.resx">
+      <DependentUpon>2ConstruirIndicesUrbanisticos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\TrechosLograouros\3ConstruirLotes.resx">
+      <DependentUpon>3ConstruirLotes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\TrechosLograouros\5GabaritoRua.resx">
+      <DependentUpon>5GabaritoRua.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\VISA\VisaAtosOrientacoes.resx">
+      <DependentUpon>VisaAtosOrientacoes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\VISA\VisaAtosSelecionados.resx">
+      <DependentUpon>VisaAtosSelecionados.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\VISA\VisaExigencias.resx">
+      <DependentUpon>VisaExigencias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Construir\VISA\VisaPrincipal.resx">
+      <DependentUpon>VisaPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Desmembrar\DesmembrarPrincipal.resx">
+      <DependentUpon>DesmembrarPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraFuncionamento.resx">
+      <DependentUpon>AlvaraFuncionamento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Alvara\AlvaraLocalizacao.resx">
+      <DependentUpon>AlvaraLocalizacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Endereco\subEndereco.resx">
+      <DependentUpon>subEndereco.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCondicionantesAmbientais.resx">
+      <DependentUpon>subCondicionantesAmbientais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subConsemas.resx">
+      <DependentUpon>subConsemas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subCriteriosIndustriais.resx">
+      <DependentUpon>subCriteriosIndustriais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subFaema.resx">
+      <DependentUpon>subFaema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subIndustria.resx">
+      <DependentUpon>subIndustria.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subObservacoesGeraisFaema.resx">
+      <DependentUpon>subObservacoesGeraisFaema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPorteSonoro.resx">
+      <DependentUpon>subPorteSonoro.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Faema\subPotencialPoluidor.resx">
+      <DependentUpon>subPotencialPoluidor.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subDadosImovel.resx">
+      <DependentUpon>subDadosImovel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subImovel.resx">
+      <DependentUpon>subImovel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Imovel\subMapa.resx">
+      <DependentUpon>subMapa.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Principal.resx">
+      <DependentUpon>Principal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subContador.resx">
+      <DependentUpon>subContador.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRegin.resx">
+      <DependentUpon>subRegin.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subRequerente.resx">
+      <DependentUpon>subRequerente.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Regin\subSociosResponsavel.resx">
+      <DependentUpon>subSociosResponsavel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subAtividadesAuxiliares.resx">
+      <DependentUpon>subAtividadesAuxiliares.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesAltoRisco.resx">
+      <DependentUpon>subCnaesAltoRisco.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subCnaesSecundarios.resx">
+      <DependentUpon>subCnaesSecundarios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subObservacoesCnaeSefaz.resx">
+      <DependentUpon>subObservacoesCnaeSefaz.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Sefaz\subSefaz.resx">
+      <DependentUpon>subSefaz.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subAtividades.resx">
+      <DependentUpon>subAtividades.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCnaesLayers.resx">
+      <DependentUpon>subCnaesLayers.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subCriterios.resx">
+      <DependentUpon>subCriterios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subEstudos.resx">
+      <DependentUpon>subEstudos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subGeologia.resx">
+      <DependentUpon>subGeologia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesCnaeSeplan.resx">
+      <DependentUpon>subObservacoesCnaeSeplan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subObservacoesGerais.resx">
+      <DependentUpon>subObservacoesGerais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subSeplan.resx">
+      <DependentUpon>subSeplan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Seplan\subZonasInterferencias.resx">
+      <DependentUpon>subZonasInterferencias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subAtosSIM.resx">
+      <DependentUpon>subAtosSIM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObservacoesSIM.resx">
+      <DependentUpon>subObservacoesSIM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsExigenciasSIM.resx">
+      <DependentUpon>subObsExigenciasSIM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subObsOrientacoesSIM.resx">
+      <DependentUpon>subObsOrientacoesSIM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\SIM\subSIM.resx">
+      <DependentUpon>subSIM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\subConclusao.resx">
+      <DependentUpon>subConclusao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subAtoSanitarios.resx">
+      <DependentUpon>subAtoSanitarios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacaoExigencias.resx">
+      <DependentUpon>subObservacaoExigencias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoes.resx">
+      <DependentUpon>subObservacoes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subObservacoesOrientacoes.resx">
+      <DependentUpon>subObservacoesOrientacoes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Estabelecer\Viabilidade\Visa\subVisa.resx">
+      <DependentUpon>subVisa.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\Lotear\LotearPrincipal.resx">
+      <DependentUpon>LotearPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\FAEMA\SubConsema.resx">
+      <DependentUpon>SubConsema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\FAEMA\SubFaemaQuestionarioLicenca.resx">
+      <DependentUpon>SubFaemaQuestionarioLicenca.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\ImagemMapa\SubImagemMapa.resx">
+      <DependentUpon>SubImagemMapa.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Interferencia\SubConsultaInterferencia.resx">
+      <DependentUpon>SubConsultaInterferencia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Logradouro\PrincipalLogradouro.resx">
+      <DependentUpon>PrincipalLogradouro.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Logradouro\IndicesUrbanisticos.resx">
+      <DependentUpon>IndicesUrbanisticos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Logradouro\LogradouroPorLotes.resx">
+      <DependentUpon>LogradouroPorLotes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Logradouro\GabaritoRua.resx">
+      <DependentUpon>GabaritoRua.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Lote\SubLote.resx">
+      <DependentUpon>SubLote.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\ObservacaoGeral\SubObservacaoGeral.resx">
+      <DependentUpon>SubObservacaoGeral.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Questoes\QuestoesAmbientais.resx">
+      <DependentUpon>QuestoesAmbientais.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminares.resx">
+      <DependentUpon>QuestoesPreliminares.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Questoes\QuestoesPreliminaresPrincipal.resx">
+      <DependentUpon>QuestoesPreliminaresPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\Requerente\SubDadosRequerente.resx">
+      <DependentUpon>SubDadosRequerente.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cartografia\Consultas\SubReports\SEPLAN\CategoriaLote\SubCategoriaLote.resx">
+      <DependentUpon>SubCategoriaLote.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\AnaliseProcesso.resx">
+      <DependentUpon>AnaliseProcesso.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\FichaVistoria.resx">
+      <DependentUpon>FichaVistoria.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\SubDadosPessoaFichaVistoria.resx">
+      <DependentUpon>SubDadosPessoaFichaVistoria.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\SubDocAnalisados.resx">
+      <DependentUpon>SubDocAnalisados.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\SubParecerAnalise.resx">
+      <DependentUpon>SubParecerAnalise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\SubSolicitCompl_ParAna.resx">
+      <DependentUpon>SubSolicitCompl_ParAna.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Documentacao\ComprovanteEntregaDocumentacao.resx">
+      <DependentUpon>ComprovanteEntregaDocumentacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Documentacao\RelacaoDocumentosProcesso.resx">
+      <DependentUpon>RelacaoDocumentosProcesso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\LicencaDILA.resx">
+      <DependentUpon>LicencaDILA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\ParecerAmbiental.resx">
+      <DependentUpon>ParecerAmbiental.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\srAssinaturas.resx">
+      <DependentUpon>srAssinaturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\srDespachoParecer.resx">
+      <DependentUpon>srDespachoParecer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\srDocumentosProcesso.resx">
+      <DependentUpon>srDocumentosProcesso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Licencas\subParecerAmbiental.resx">
+      <DependentUpon>subParecerAmbiental.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Questionario.resx">
+      <DependentUpon>Questionario.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\QuestQuestao.resx">
+      <DependentUpon>QuestQuestao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Analise_Processo\SubDadosPessoa.resx">
+      <DependentUpon>SubDadosPessoa.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMA.resx">
+      <DependentUpon>RequerimentoFAEMA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAAua.resx">
+      <DependentUpon>RequerimentoFAEMAAua.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramento.resx">
+      <DependentUpon>RequerimentoFAEMAEnquadramento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMARequerenteEmpreendimento.resx">
+      <DependentUpon>RequerimentoFAEMARequerenteEmpreendimento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAEnquadramentoConsema.resx">
+      <DependentUpon>RequerimentoFAEMAEnquadramentoConsema.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAIsencao.resx">
+      <DependentUpon>RequerimentoFAEMAIsencao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAParamentroLicenciamento.resx">
+      <DependentUpon>RequerimentoFAEMAParamentroLicenciamento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\RequerimentoFAEMAParametroTecnico.resx">
+      <DependentUpon>RequerimentoFAEMAParametroTecnico.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoPocesso.resx">
+      <DependentUpon>ResumoPocesso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoAtos.resx">
+      <DependentUpon>ResumoProcessoAtos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoAuC.resx">
+      <DependentUpon>ResumoProcessoAuC.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoAverbacao.resx">
+      <DependentUpon>ResumoProcessoAverbacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoConsemas.resx">
+      <DependentUpon>ResumoProcessoConsemas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoDocumentos.resx">
+      <DependentUpon>ResumoProcessoDocumentos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoOcorrencias.resx">
+      <DependentUpon>ResumoProcessoOcorrencias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoReposicaoFlorestal.resx">
+      <DependentUpon>ResumoProcessoReposicaoFlorestal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoRestituicaoPgto.resx">
+      <DependentUpon>ResumoProcessoRestituicaoPgto.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FAEMA\Requerimento\ResumoProcessoTerraplanagem.resx">
+      <DependentUpon>ResumoProcessoTerraplanagem.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Genérico\arAvisoDeRecebimento.resx">
+      <DependentUpon>arAvisoDeRecebimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\BoletoITBI.resx">
+      <DependentUpon>BoletoITBI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\BoletoITBIAdquirente.resx">
+      <DependentUpon>BoletoITBIAdquirente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\BoletoITBITransmitente.resx">
+      <DependentUpon>BoletoITBITransmitente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\DadosUnidade.resx">
+      <DependentUpon>DadosUnidade.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\DeclaracaoDeUsoFuturo.resx">
+      <DependentUpon>DeclaracaoDeUsoFuturo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\DocArrecadacaoMunicipal.resx">
+      <DependentUpon>DocArrecadacaoMunicipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\ReqApuracaoDeclaracaoCompImoveis.resx">
+      <DependentUpon>ReqApuracaoDeclaracaoCompImoveis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\ReqApuracaoDeclaracaoFatoGerador.resx">
+      <DependentUpon>ReqApuracaoDeclaracaoFatoGerador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\RequerimentoDeReavaliacao.resx">
+      <DependentUpon>RequerimentoDeReavaliacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\SubReportsDam\ItbiAdquirentes.resx">
+      <DependentUpon>ItbiAdquirentes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\SubReportsDam\ItbiTransmitentes.resx">
+      <DependentUpon>ItbiTransmitentes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITBI\TermoDeParcelamentoItbi.resx">
+      <DependentUpon>TermoDeParcelamentoItbi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PoliciaMilitar\AdvertenciaPSIU.resx">
+      <DependentUpon>AdvertenciaPSIU.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PoliciaMilitar\AutoDeInfracaoPSIU.resx">
+      <DependentUpon>AutoDeInfracaoPSIU.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PoliciaMilitar\NotificacaoDeImposicao.resx">
+      <DependentUpon>NotificacaoDeImposicao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Alvara\AlvaraLocalizFuncNovo.resx">
+      <DependentUpon>AlvaraLocalizFuncNovo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Alvara\AlvaraLocalizFunc.resx">
+      <DependentUpon>AlvaraLocalizFunc.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\Boleto.resx">
+      <DependentUpon>Boleto.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\Boleto2016.resx">
+      <DependentUpon>Boleto2016.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\BoletoBicim.resx">
+      <DependentUpon>BoletoBicim.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\BoletoContribuicaoBatalhao.resx">
+      <DependentUpon>BoletoContribuicaoBatalhao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\BoletoFAEMA.resx">
+      <DependentUpon>BoletoFAEMA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\BoletoHabitacao.resx">
+      <DependentUpon>BoletoHabitacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\BoletoNovo.resx">
+      <DependentUpon>BoletoNovo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\CarneProcon.resx">
+      <DependentUpon>CarneProcon.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\ContribuicaoBatalhao.resx">
+      <DependentUpon>ContribuicaoBatalhao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DividasAtivas\AnexoTermoDA.resx">
+      <DependentUpon>AnexoTermoDA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DividasAtivas\GuiaRecolhimentoDA.resx">
+      <DependentUpon>GuiaRecolhimentoDA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DividasAtivas\SimulacaoParcDA.resx">
+      <DependentUpon>SimulacaoParcDA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DividasAtivas\TermoConfissaoDA.resx">
+      <DependentUpon>TermoConfissaoDA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DividasAtivas\TermoEAnexo.resx">
+      <DependentUpon>TermoEAnexo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoHabitacao.resx">
+      <DependentUpon>GuiaRecolhimentoHabitacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoFAEMA.resx">
+      <DependentUpon>GuiaRecolhimentoFAEMA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoGuia.resx">
+      <DependentUpon>GuiaRecolhimentoGuia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimento.resx">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoISSHomolog.resx">
+      <DependentUpon>GuiaRecolhimentoISSHomolog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacaoParcelas.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasHabitacaoParcelas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasHabitacao.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasHabitacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMA.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasFAEMA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasFAEMAParcelas.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasFAEMAParcelas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuia.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasGuia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelas.resx">
+      <DependentUpon>GuiaRecolhimentoParcelas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasCadastro.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasCadastro.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasContribuinte.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasContribuinte.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasGuiaContribBatalhao.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasGuiaContribBatalhao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcelaGuia.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasParcelaGuia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiaRecolhimentoParcelasParcela.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasParcela.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\CarneHabitacao.resx">
+      <DependentUpon>CarneHabitacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiasAtualizadas\ExtratoLancamentoDA.resx">
+      <DependentUpon>ExtratoLancamentoDA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\GuiasAtualizadas\GuiaRecolhimentoDA.resx">
+      <DependentUpon>GuiaRecolhimentoDA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\ISSHomologado\AnexoTermoDividaISSHomolog.resx">
+      <DependentUpon>AnexoTermoDividaISSHomolog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\ISSHomologado\GuiaRecolhimentoISSHomologado.resx">
+      <DependentUpon>GuiaRecolhimentoISSHomologado.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\ISSHomologado\TermoConfissaoDividaISSHomolog.resx">
+      <DependentUpon>TermoConfissaoDividaISSHomolog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\PeriodoRefParcRefisIssHomolog.resx">
+      <DependentUpon>PeriodoRefParcRefisIssHomolog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\DemonstrativoParcelas.resx">
+      <DependentUpon>DemonstrativoParcelas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\InformacoesBoleto.resx">
+      <DependentUpon>InformacoesBoleto.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\PeriodoRefParcRefis.resx">
+      <DependentUpon>PeriodoRefParcRefis.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\SimulacaoParc.resx">
+      <DependentUpon>SimulacaoParc.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\SimulacaoParcISSHomolog.resx">
+      <DependentUpon>SimulacaoParcISSHomolog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Boleto\TermoConfissaoDARefis2013.resx">
+      <DependentUpon>TermoConfissaoDARefis2013.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\CND\WebCNDITBIRenovar.resx">
+      <DependentUpon>WebCNDITBIRenovar.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\CND\WebCND.resx">
+      <DependentUpon>WebCND.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Imovel\ProprietariosImovel.resx">
+      <DependentUpon>ProprietariosImovel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\ListagemRuas\ListagemRuasPrincipal.resx">
+      <DependentUpon>ListagemRuasPrincipal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Renovar\2019\GuiaRecolhimento.resx">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Renovar\BoletoRenovar.resx">
+      <DependentUpon>BoletoRenovar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Renovar\2017\GuiaRecolhimento.resx">
+      <DependentUpon>GuiaRecolhimento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Renovar\ExtratoLancamentoRenovar2019.resx">
+      <DependentUpon>ExtratoLancamentoRenovar2019.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Siatu\Renovar\ExtratoLancamento.resx">
+      <DependentUpon>ExtratoLancamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Afe\AutFunAtos.resx">
+      <DependentUpon>AutFunAtos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Afe\AutFunEquipe.resx">
+      <DependentUpon>AutFunEquipe.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Afe\AutFunRespTec.resx">
+      <DependentUpon>AutFunRespTec.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Afe\AutorizacaoFuncionamento.resx">
+      <DependentUpon>AutorizacaoFuncionamento.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\AlvaraSanitario.resx">
+      <DependentUpon>AlvaraSanitario.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\BaixaDeAlvara.resx">
+      <DependentUpon>BaixaDeAlvara.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\BaixaLicencaTransporte.resx">
+      <DependentUpon>BaixaLicencaTransporte.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\BaixaRt.resx">
+      <DependentUpon>BaixaRt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\BaixaRtAntigo.resx">
+      <DependentUpon>BaixaRtAntigo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\CapaProcesso.resx">
+      <DependentUpon>CapaProcesso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\CapaProcessoAlvara.resx">
+      <DependentUpon>CapaProcessoAlvara.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\EmailFaltaEnvioArq.resx">
+      <DependentUpon>EmailFaltaEnvioArq.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\FormularioPeticaoBaixaRt.resx">
+      <DependentUpon>FormularioPeticaoBaixaRt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\FormularioPeticaoIncRt.resx">
+      <DependentUpon>FormularioPeticaoIncRt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\FormularioPeticao.resx">
+      <DependentUpon>FormularioPeticao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\MultAlvaras.resx">
+      <DependentUpon>MultAlvaras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\MultBaixaAlv.resx">
+      <DependentUpon>MultBaixaAlv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\MultBaixaRt.resx">
+      <DependentUpon>MultBaixaRt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\MultBaixaRtAntiga.resx">
+      <DependentUpon>MultBaixaRtAntiga.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\MultItemImpressao.resx">
+      <DependentUpon>MultItemImpressao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AlvaraSanitario\SubFormPeticao.resx">
+      <DependentUpon>SubFormPeticao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Auto de penalidade\AutoPenalidade.resx">
+      <DependentUpon>AutoPenalidade.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\AutorizacaoVacinacao\AutorizacaoVacinacao.resx">
+      <DependentUpon>AutorizacaoVacinacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_LocalJaLicenciado.resx">
+      <DependentUpon>CertificadoInexigibilidade_LocalJaLicenciado.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\CertificadoInexigibilidade\CertificadoInexigibilidade_SemCNAE.resx">
+      <DependentUpon>CertificadoInexigibilidade_SemCNAE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\GuiaRecolhimento\BoletoVISA.resx">
+      <DependentUpon>BoletoVISA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISA.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasVISA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\GuiaRecolhimento\GuiaRecolhimentoParcelasVISAParcelas.resx">
+      <DependentUpon>GuiaRecolhimentoParcelasVISAParcelas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\GuiaRecolhimento\GuiaRecolhimentoVISA.resx">
+      <DependentUpon>GuiaRecolhimentoVISA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\LicencaTransporte\FormularioPeticaoLT.resx">
+      <DependentUpon>FormularioPeticaoLT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\LicencaTransporte\LicencaTransporte.resx">
+      <DependentUpon>LicencaTransporte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\LicencaTransporte\MultLicencas.resx">
+      <DependentUpon>MultLicencas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\AutorizacaoTerceiros.resx">
+      <DependentUpon>AutorizacaoTerceiros.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\AutorizacaoTerceirosTipos.resx">
+      <DependentUpon>AutorizacaoTerceirosTipos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\LiberacaoReceituarioRedePublica.resx">
+      <DependentUpon>LiberacaoReceituarioRedePublica.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\LiberacaoReceituarioRedePublicaItens.resx">
+      <DependentUpon>LiberacaoReceituarioRedePublicaItens.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\ReceitaLiberacaoSegundaVia.resx">
+      <DependentUpon>ReceitaLiberacaoSegundaVia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visa\Receituario\SubReportReceitaSegundaVia.resx">
+      <DependentUpon>SubReportReceitaSegundaVia.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\DataSources\FEESC.Model.CDL.PoliciaMilitar.PmPsiuAutoConstatacaoCDL.datasource" />
+    <None Include="Properties\DataSources\FEESC.Model.CDL.PracaEmpreendedor.BcSocioCDL.datasource" />
+    <None Include="Properties\DataSources\FEESC.Model.CDL.Visa.BaixaResponsavelTecnicoCDL.datasource" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alvara_provisorio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ImagemAlvaraProvisorio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\correios.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FEESC.Model\FEESC.Model.csproj">
+      <Project>{1145fa3e-db07-4d5c-8f30-75e917cc98ae}</Project>
+      <Name>FEESC.Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

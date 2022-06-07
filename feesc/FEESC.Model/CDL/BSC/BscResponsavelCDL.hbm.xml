@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscResponsavelCDL" table="FEESC.BSC_RESPONSAVEL" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_RESPONSAVEL</param>
+      </generator>
+    </id>
+    <property name="IdSisUsuario" column="ID_SIS_USUARIO" type="System.Int32" />
+    <property name="IdSetor" column="ID_SETOR" type="System.Int32" />
+    <property name="Nome" column="NOME" type="System.String" />
+  </class>
+</hibernate-mapping>

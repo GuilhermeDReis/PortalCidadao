@@ -1,0 +1,16 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscMapaEstrategicoCDL" table="FEESC.BSC_MAPA_ESTRATEGICO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_MAPA_ESTRATEGICO</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="DtInicio" column="DT_INICIO" type="System.DateTime" />
+    <property name="DtFim" column="DT_FIM" type="System.DateTime" />
+    <property name="DsVisao" column="DS_VISAO" type="System.String" />
+    <property name="Missao" column="MISSAO" type="System.String" />
+    <property name="Valores" column="VALORES" type="System.String" />
+    <many-to-one class="FEESC.Model.CDL.Siatu.ArquivoCDL, FEESC.Model" column="ID_ARQUIVO" name="Arquivo" />
+  </class>
+</hibernate-mapping>

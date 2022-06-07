@@ -1,0 +1,18 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Visa" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="VsHistoricoEnvioEmailCDL" table="FEESC.VS_HISTORICO_ENVIO_EMAIL" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_VS_HISTORICO_ENVIO_EMAIL</param>
+      </generator>
+    </id>
+    <property name="IdProcesso" column="ID_PROCESSO" type="System.Int32" />
+    <property name="IdUsuario" column="ID_USUARIO" type="System.Int32" not-null="false" />
+    <property name="Remetente" column="REMETENTE" type="System.String" />
+    <property name="Destinatarios" column="DESTINATARIOS" type="AnsiString" />
+    <property name="DestinatariosCc" column="DESTINATARIOS_CC" type="AnsiString" />
+    <property name="DestinatariosCco" column="DESTINATARIOS_CCO" type="AnsiString" />
+    <property name="Assunto" column="ASSUNTO" type="System.String" />
+    <property name="Mensagem" column="MENSAGEM" type="AnsiString" />
+    <property name="DataEnvio" column="DATA_ENVIO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

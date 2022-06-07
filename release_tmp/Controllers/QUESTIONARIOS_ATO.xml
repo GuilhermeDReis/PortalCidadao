@@ -1,0 +1,49 @@
+﻿<dataController name="QUESTIONARIOS_ATO" conflictDetection="overwriteChanges"
+                label="Questionários" xmlns="urn:schemas-codeontime-com:data-aquarium"  
+                handler="FEESC.Web.App.QUESTIONARIOS_ATO, FEESC.Web.App">
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   ID AS ID_QUESTIONARIO,DESCRICAO
+    FROM vs_questionario
+   WHERE id_aplicacao = 3
+ORDER BY descricao
+		]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_QUESTIONARIO" label="Código" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="DESCRICAO" label="Descrição" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de Questionários">
+      <headerText><![CDATA[Essa é a lista de registros de Questionários]]></headerText>
+      <dataFields>
+       <dataField fieldName="ID_QUESTIONARIO" />
+        <dataField fieldName="DESCRICAO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Questionários">
+      <headerText><![CDATA[Esse é o cadastro de Questionários]]></headerText>
+      <categories>
+        <category headerText="Questionários">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="ID_QUESTIONARIO" />
+            <dataField fieldName="DESCRICAO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

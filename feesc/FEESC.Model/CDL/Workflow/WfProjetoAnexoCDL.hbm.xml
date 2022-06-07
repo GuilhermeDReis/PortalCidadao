@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfProjetoAnexoCDL" table="FEESC.WF_PROJETO_ANEXO" lazy="false">
+    <id name="Id" column="ID_PROJETO_ANEXO" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WFPRAN</param>
+      </generator>
+    </id>
+    <many-to-one class="WfProjetoCDL" name="Projeto" column="ID_PROJETO" />
+    <many-to-one class="WfAnexoCDL" name="Anexo" column="ID_ANEXO" />
+  </class>
+</hibernate-mapping>

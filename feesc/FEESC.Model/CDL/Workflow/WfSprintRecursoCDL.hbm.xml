@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfSprintRecursoCDL" table="FEESC.WF_SPRINT_RECURSO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WF_SPRINT_RECURSO</param>
+      </generator>
+    </id>
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <many-to-one class="WfSprintCDL" name="Sprint" column="ID_SPRINT" />
+  </class>
+</hibernate-mapping>

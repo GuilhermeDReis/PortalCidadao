@@ -1,0 +1,20 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcOcorrenciaCDL" table="OC_OCORRENCIA" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_OCORRENCIA</param>
+      </generator>
+    </id>
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Solicitante" column="ID_SOLICITANTE" />
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Desenvolvedor" column="ID_DESENVOLVEDOR" />
+    <many-to-one class="FEESC.Framework.CDL.SisEstruturaCDL" name="Estrutura" column="ID_ESTRUTURA" />
+    <many-to-one class="OcTipoOcorrenciaCDL" name="Tipo" column="ID_TIPO" />
+    <many-to-one class="OcEstagioCDL" name="Estagio" column="ID_ESTAGIO" />
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="Descricao" column="DESCRICAO" type="AnsiString" />
+    <property name="DataAbertura" column="DATA_ABERTURA" type="System.DateTime" />
+    <property name="DataEncerramento" column="DATA_ENCERRAMENTO" type="System.DateTime" />
+    <property name="NotaSolucao" column="NOTA_SOLUCAO" type="System.Double" />
+    <property name="Prioridade" column="PRIORIDADE" type="System.Int32" />
+  </class>
+</hibernate-mapping>

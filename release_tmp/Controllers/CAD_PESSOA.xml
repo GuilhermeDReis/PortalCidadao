@@ -1,0 +1,77 @@
+﻿<dataController name="CAD_PESSOA" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.CAD_PESSOA, FEESC.Web.App">
+  <commands>
+    <command id="GetSequence" type="Text" event="Inserting">
+      <text><![CDATA[select SIATUBLU.SQ_PESSOA.NEXTVAL from dual]]></text>
+      <output>
+        <fieldOutput fieldName="ID_PESSOA" />
+      </output>
+    </command>        
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT P.ID_PESSOA,
+       P.CPF_CNPJ,
+       P.CMC,
+       P.NOME,
+       P.TIPO,
+       P.PESSOA_TIPO
+  FROM SIATUBLU.PESSOA P
+ WHERE P.CPF_CNPJ IS NOT NULL
+   and P.PESSOA_TIPO IN (2,4)
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PESSOA" label="Identificação" type="Int32" isPrimaryKey="true" />
+    <field name="CMC" label="Cmc" type="Int32" readOnly="true"/>
+    <field name="CPF_CNPJ" label="CPF / CNPJ" type="String" />   
+    <field name="NOME" label="Nome" type="String" />
+    <field name="PESSOA_TIPO" label="Pessoa Tipo" type="Int32" />
+    <field name="TIPO" label="Tipo" type="Int32" />        
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista">
+      <headerText><![CDATA[Para filtrar as pessoas, arraste o cursor sobre os descritivos, e clique nas setas!]]></headerText>
+      <dataFields>                
+        <dataField fieldName="CPF_CNPJ" />
+        <dataField fieldName="CMC" />
+        <dataField fieldName="NOME"  />
+        <dataField fieldName="TIPO" hidden="true" />
+        <dataField fieldName="PESSOA_TIPO" hidden="true" />         
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário">
+      <headerText><![CDATA[Para filtrar as pessoas, arraste o cursor sobre os descritivos, e clique nas setas!]]></headerText>
+      <categories>
+        <category headerText="">
+          <description><![CDATA[ ]]></description>
+          <dataFields>                          
+            <dataField fieldName="CPF_CNPJ"  />
+            <dataField fieldName="CMC" />
+            <dataField fieldName="NOME"  />
+            <dataField fieldName="TIPO" hidden="true" />
+            <dataField fieldName="PESSOA_TIPO" hidden="true" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Novo Cadastro de Cpf/Cnpj">
+      <action commandName="New" headerText="Novo Cadastro de Cpf/Cnpj" commandArgument="form"/>
+    </actionGroup>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />
+    </actionGroup>
+  </actions>
+</dataController>

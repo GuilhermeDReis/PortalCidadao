@@ -1,0 +1,326 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" Inherits="Page" CodeBehind="Page.master.cs" %>
+
+<%@ Register Assembly="FEESC.Componentes" Namespace="FEESC.Componentes.Generico" TagPrefix="cc2" %>
+
+<%@ Register Assembly="FEESC.Componentes" Namespace="FEESC.Componentes" TagPrefix="cc1" %>
+
+<%@ Register Assembly="Coolite.Ext.Web" Namespace="Coolite.Ext.Web" TagPrefix="ext" %>
+<%@ Register Assembly="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <meta name="google-site-verification" content="TwYRw_sCNkNu2o3MGV2aVWMrSq8AXXzugijTQRL8I2E" />
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta http-equiv="cache-control" content="no-cache" />
+    <meta name="keywords" content="Portal, Cidadão, Blumenau" />
+    <link rel="stylesheet" type="text/css" media="screen,projection,print" href="App_Themes/Padrao/estilo_setup.css" />
+    <link rel="stylesheet" type="text/css" media="screen,projection,print" href="App_Themes/Padrao/estilo_text.css" />
+    <asp:ContentPlaceHolder ID="ContentPlaceHolderHeader" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script type="text/javascript" language="JavaScript">
+        function abrir(URL) {
+
+            var width = 800;
+            var height = 800;
+
+            var left = 99;
+            var top = 99;
+
+            window.open(URL, 'janela', 'width=' + width + ', height=' + height + ', top=' + top + ', left=' + left + ', scrollbars=yes, status=no, toolbar=no, location=no, directories=no, menubar=yes, resizable=yes, fullscreen=no');
+
+        }
+
+        //function aviso(mensagem) {
+        //    MostrarAvisoPopupBarra(mensagem, '#FFEE44', 'Black', 22000);
+        //}
+
+
+    </script>
+
+    <style type="text/css" media="print">
+        .noprint {
+            display: none;
+        }
+
+        .divAlinhar_recursosNaturais_detalhesProcesso {
+            float: left;
+            width: 120px;
+        }
+
+        .divColuna_recursosNaturais_detalhesProcesso {
+            float: left;
+            margin-left: 20px;
+        }
+    </style>
+    <title>Portal do Cidadão</title>
+</head>
+<body>
+    <form id="form1" runat="server" enctype="multipart/form-data">
+        <asp:ScriptManager ID="sm" runat="server" ScriptMode="Release" EnableScriptGlobalization="True"
+            EnableScriptLocalization="True">
+            <Scripts>
+                <asp:ScriptReference Path="Javascript/CallBackFunctions.js" />
+            </Scripts>
+        </asp:ScriptManager>
+        <!-- ScriptManager usado pelos componentes do Coolite-->
+        <ext:ScriptManager ID="ScriptManagerCoolite" runat="server">
+        </ext:ScriptManager>
+        <div class="page-container">
+            <div class="header">
+                <a class="sitelogo" href="http://www.blumenau.sc.gov.br" title="Prefeitura de Blumenau"></a>
+                <div class="sitename">
+                    <h1>Prefeitura Municipal de Blumenau</h1>
+                    <h2>Portal do Cidadão</h2>
+                    <div class="noprint">
+                        <h3>Oferece um espaço virtual único, capaz de conectá-lo através de uma interface amigável
+                        a serviços públicos.</h3>
+                    </div>
+                </div>
+                <!--<div class="nav1">
+                    <div class="noprint">
+                        <ul>
+                            <li><a href="#" visible="false" title="Início">Início</a></li>
+                            <li><a href="#" visible="false" title="Sobre">Sobre</a></li>
+                            <li><a href="#" visible="false" title="Contato">Contato</a></li>
+                            <li><a href="#" visible="false" title="Mapa do Site">Mapa do Site</a></li>
+                        </ul>
+                    </div>
+                </div> -->
+                <div class="header-middle">
+                </div>
+                <div class="header-top">
+                </div>
+                <div class="header-breadcrumbs">
+                    <div class="login">
+                        <div class="noprint">
+                            <asp:Label ID="lblLogin" runat="server" />&nbsp;
+                        <asp:LoginStatus ID="LoginStatus1" runat="server" OnLoggedOut="LoginStatus1_LoggedOut"
+                            LogoutText="Sair" />
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <asp:LinkButton ID="LinkContadores" runat="server" PostBackUrl="~/PageLoginHub.aspx?login=novo">Login Contadores</asp:LinkButton>
+                            <asp:LinkButton ID="linkLogoutEmpresaContador" runat="server" OnClick="linkLogoutEmpresaContador_Click"
+                                Visible="False">Selecionar empresa</asp:LinkButton>
+                            <asp:LinkButton ID="lnkLogoutPessoa" runat="server" OnClick="LoginStatus1_LoggedOut">Sair</asp:LinkButton>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="main">
+                <div class="noprint">
+                    <div class="main-navigation">
+                        <div class="round-border-topright">
+                        </div>
+                        <asp:Label ID="lblUsuOnLine" runat="server" Text=""></asp:Label>
+                        <h1 class="first">Menu
+                        </h1>
+
+                        <dl class="nav3-grid" runat="server" id="divMenuPortalDinamico">
+                            <%-- <dt><a href="#">IPTU</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink12" runat="server" NavigateUrl="~/Pages/iptu/2017/Consultarlancamentos.aspx"> IPTU <%= DateTime.Now.Year %> </asp:HyperLink>
+                            </dd>--%>
+                                <dt>
+                                <a href="#">Guias OnLine</a>
+                            </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink8" runat="server" NavigateUrl="~/Pages/Siatu/EmissaoGuiasAtualizadas/GuiasAtualizadas.aspx">Emissão de guias</asp:HyperLink>
+                            </dd>
+ 
+                            <dt>
+                                <a href="#">Praça do empreendedor</a>
+                            </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink6666" runat="server" NavigateUrl="~/Pages/PracaEmpreendedor/PracaEmpreendedorConsulta.aspx">BICIM</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink9" runat="server" NavigateUrl="~/Pages/PracaEmpreendedor/LiberacaoConsultaBicim.aspx">Liberação de consulta</asp:HyperLink>
+                            </dd>
+                            <dt><a href="#">Certidão Negativa Débito</a></dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink11" Visible="false" runat="server" NavigateUrl="~/Pages/Siatu/CND/EmissaoCNDTeste.aspx?Especial=N">Emitir Certidão Normal (Teste)</asp:HyperLink></dd>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/Pages/Siatu/CND/EmissaoCND.aspx?Especial=N">Emitir Certidão Normal</asp:HyperLink></dd>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Pages/Siatu/CND/EmissaoCNDImovel.aspx?Especial=N">Emitir Certidão Exclusiva de Imóvel</asp:HyperLink></dd>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/Pages/Siatu/CND/AutenticidadeCND.aspx">Confirmar Certidão</asp:HyperLink></dd>
+
+                            <dt><a href="#">Imobiliário</a></dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Pages/Siatu/Imobiliario/ConsultaImovel/ConsultaImovel.aspx">Consultar Imóveis</asp:HyperLink>
+                            </dd>
+                            <!--<dd>
+                            <asp:HyperLink ID="HyperLink23" runat="server" NavigateUrl="~/Pages/Siatu/Imobiliario/Logradouro/ListagemRuasBlumenau.aspx"
+                                Width="162px">Listagem das Ruas Oficiais</asp:HyperLink>
+                        </dd>-->
+                            <dt><a href="#">Meus Dados</a></dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLinkCadPessoa" runat="server" NavigateUrl="~/Pages/Visa/Cadastro/CadPessoa.aspx">Cadastro do Contribuinte</asp:HyperLink>
+                            </dd>
+                            <dt><a href="#">Vigilância Sanitária</a></dt>
+                            <dd>
+                                <%--<asp:HyperLink ID="HyperLink7" runat="server" NavigateUrl="~/Pages/Visa/Peticoes/Alvara.aspx">Alvará Sanitário</asp:HyperLink>--%>
+                                <%--<asp:HyperLink ID="HyperLink7" runat="server" NavigateUrl="~/Pages/Visa/Aviso.aspx">Alvará Sanitário</asp:HyperLink>--%>
+                                <asp:HyperLink ID="HyperLink7" runat="server" NavigateUrl="~/Pages/Visa/Peticoes/AlvaraSanitario/AlvaraSanitario.aspx">Alvará Sanitário</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <%--<asp:HyperLink ID="HyperLink8" runat="server" NavigateUrl="~/Pages/Visa/Aviso.aspx">Licença de Transportes</asp:HyperLink>--%>
+                                <asp:HyperLink ID="HyperLink13" runat="server" NavigateUrl="~/Pages/Visa/Peticoes/LicencaTransporte/Licenca.aspx">Licença de Transportes</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <%--<asp:HyperLink ID="HyperLink90" runat="server" NavigateUrl="~/Pages/Visa/Aviso.aspx">Taxas</asp:HyperLink></dd>--%>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="HyperLink90" runat="server" NavigateUrl="~/Pages/Visa/Taxas/ImpressaoTaxas.aspx">Taxas</asp:HyperLink>
+                            </dd>
+                            <%--<dd>
+                                <asp:HyperLink ID="HyperLink100" runat="server" NavigateUrl="~/Pages/Visa/Publico/ResponsavelTecnico.aspx">Baixa de Responsável Técnico</asp:HyperLink></dd>--%>
+                            <dd>
+                                <%--<asp:HyperLink ID="HyperLink120" runat="server" NavigateUrl="~/Pages/Visa/Publico/InscricaoPalestraOnline.aspx">Inscrição para Palestras</asp:HyperLink></dd>--%>
+                                <%--<dd>
+                                    <asp:HyperLink ID="HyperLink200" runat="server" NavigateUrl="~/Pages/Visa/Publico/AtoQuestionario.aspx">Questionários por Ato</asp:HyperLink></dd>
+                                <dd>--%>
+                                <asp:HyperLink ID="HpManuaisVisa" runat="server" NavigateUrl="~/Help/Manual Portal do Cidadão - Vigilância Sanitária PDF.rar">Manuais</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <%--<asp:HyperLink ID="HlConsultaAlvaraSanitario" runat="server" NavigateUrl="~/Pages/Visa/AlvaraSanitario.aspx">Impressão de alvarás</asp:HyperLink>--%>
+                            </dd>
+                            <dt><a href="#">Consultas de Viabilidade</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl="~/Pages/ConsultasWeb/MinhasConsultas.aspx">Minhas Consultas</asp:HyperLink>
+                            </dd>
+                            <dt><a href="#">Alvará</a></dt>
+                            <dd>
+                                <asp:HyperLink ID="hlIptu" runat="server" Target="_blank" NavigateUrl="http://www.blumenau.sc.gov.br/carneweb/default.aspx?t=is" Height="19px">Alvará Pessoa Física</asp:HyperLink>
+                            </dd>
+
+                            <dd>
+                                <asp:HyperLink ID="HLEmissaoAlvara" runat="server" NavigateUrl="~/Pages/Siatu/Mobiliario/EmissaoAlvara.aspx">Alvará Pessoa Juridica</asp:HyperLink>
+                            </dd>
+
+                            <dd>
+                                <asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl="~/Pages/Siatu/Mobiliario/ConfirmacaoAlvara/ConfirmaAlvara.aspx">Autenticação do Alvará</asp:HyperLink>
+                            </dd>
+
+                            <dd>
+                                <asp:HyperLink ID="HpRevalidaAlvara2016" runat="server" NavigateUrl="~/Pages/Siatu/Mobiliario/RevalidaAlvara.aspx">Renovação 2018</asp:HyperLink>
+                            </dd>
+
+
+                            <dt><a href="#">IPTU</a></dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLinkIptu" runat="server" Target="_blank" NavigateUrl="http://www.blumenau.sc.gov.br/carneweb/default.aspx?t=ip">Emissão de Segunda Via</asp:HyperLink>
+                            </dd>
+                            <dd></dd>
+
+                            <dt><a href="#">Meio Ambiente - FAEMA</a> </dt>
+                            <dd>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="linkMeusLicenciamentos" runat="server" NavigateUrl="~/Pages/FAEMA/listaLicenciamentos.aspx">Meus licenciamentos</asp:HyperLink>
+                            </dd>
+                            <!--<dd>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="lnkRecursosNaturais" runat="server" NavigateUrl="~/Pages/FAEMA/RecursosNaturais/SelecaoTipoProcesso.aspx">Recursos Naturais</asp:HyperLink>
+                            </dd>-->
+                            <dd>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="lkNovoLicenciamento" runat="server" ToolTip="Clique aqui para abrir um processo de licenciamento ambiental" NavigateUrl="~/Pages/FAEMA/LicenciamentoAmbiental/Consulta.aspx">Licenciamento Ambiental</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="linkTaxasFaema" runat="server" NavigateUrl="~/Pages/Faema/ImpressaoTaxasFaema.aspx">Taxas</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <asp:HyperLink Enabled="true" Visible="true" ID="linkDocumentosProcesso" runat="server" NavigateUrl="~/Pages/Faema/RelacaoDocumentacaoProcesso.aspx">Relação de documentos</asp:HyperLink>
+                            </dd>
+                            <!-- <dd>
+                                <asp:HyperLink Visible="true" ID="linkDownloadManual" runat="server" NavigateUrl="~/Manual/DownloadManualFAEMA.aspx">Download Manual</asp:HyperLink>
+                            </dd>-->
+
+                            <dt><a href="#">Alvará</a></dt>
+                            <dd>
+                                <asp:HyperLink Visible="true" ID="linkEstabelecer" runat="server" NavigateUrl="~/Pages/FAEMA/Projetos/ProjetoEstabelecer.aspx">Estabelecer</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <asp:HyperLink Visible="true" ID="linkConstruir" runat="server" NavigateUrl="~/Pages/FAEMA/Projetos/ProjetoConstruir.aspx">Construir</asp:HyperLink>
+                            </dd>
+
+                            <dd>
+                                <asp:HyperLink Visible="true" ID="linkMeusAlvaras" runat="server" NavigateUrl="~/Pages/FAEMA/listaLicenciamentos.aspx?tipo=FAEMA">Meus Licenciamentos</asp:HyperLink>
+                            </dd>
+
+                            <dt><a href="#">ITBI - Oficial de Registros de Imóveis</a> </dt>
+                            <dd>
+                                <asp:HyperLink Visible="true" ID="linkItbi" runat="server" NavigateUrl="~/Pages/ITBI/ProcessosITBI.aspx">Processos</asp:HyperLink>
+                            </dd>
+                            <dd>
+                                <asp:HyperLink Visible="true" ID="listDocumentos" runat="server" NavigateUrl="~/Pages/ITBI/Documentos.aspx">Documentos</asp:HyperLink>
+                            </dd>
+                            <dt><a href="#">Arquivo Protesto</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLinkCDA" runat="server" NavigateUrl="~/Pages/Siatu/Mobiliario/CDAProtesto.aspx">Certidão de Dívida Ativa</asp:HyperLink>
+                            </dd>
+
+                            <dt><a href="#">Carnês/Guias</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLinkDividas" runat="server" NavigateUrl="~/Pages/Siatu/Dividas/Novo/DividasTributarias.aspx?login=novo">Emissão de Carnês/Guias</asp:HyperLink>
+                            </dd>
+
+                            <dt><a href="#">PROCON</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="lnkEmissaoTaxaProcon" runat="server" NavigateUrl="~/Pages/Procon/EmissaoTaxaProcon.aspx">Emissão de multa</asp:HyperLink>
+                            </dd>
+                            <dt><a href="#">ISS-FIXO</a> </dt>
+                            <dd>
+                                <asp:HyperLink ID="HyperLink10" runat="server" NavigateUrl="~/Pages/Refixo/RefixoQuestionario.aspx">Recadastramento no Regime de Tributação Fixa</asp:HyperLink>
+                            </dd>
+                            <%--Versão do sistema--%>
+                            <dl class="nav3-grid" runat="server" id="divVersaoSistema">
+                                <dt>
+                                    <label>Versão: 00.00.00</label>
+                                </dt>
+                                <dt>
+                                    <label>Liberado em: 00/00/0000</label>
+                                </dt>
+                            </dl>
+                        </dl>
+                    </div>
+                </div>
+                <div>
+                    <br />
+                    <asp:Label ID="lbMensagem" runat="server" ForeColor="Red" Visible="False" Font-Size="12px"></asp:Label>
+                    <br />
+                    <asp:ContentPlaceHolder ID="ContentBody" runat="server">
+                        <asp:Label ID="lblTitulo" runat="server" EnableTheming="False" Font-Bold="True" Font-Size="130%"
+                            Width="100%"></asp:Label>
+
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+            <cc1:FPopupAvisoCallback ID="FPopupAvisoCallback1" runat="server"></cc1:FPopupAvisoCallback>
+            <cc2:FPopupMensagem ID="FPopupMensagemMaster" runat="server" />
+            <cc2:FPopupAvisoBarra ID="FPopupAvisoBarraMaster" runat="server" />
+            <cc2:FLoadingPanel ID="FLoadingPanel" runat="server" />
+            <div class="noprint">
+                <div class="footer">
+                    <p>
+                        Copyright © 2014 <a href="http://www.feesc.org.br">FEESC</a> | Todos os direitos
+                    reservados
+                    </p>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <script type="text/javascript">
+        var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+        document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js'type='text/javascript'%3E%3C/script%3E"));
+    </script>
+
+    <script type="text/javascript">
+        try {
+            var pageTracker = _gat._getTracker("UA-10817226-2");
+            pageTracker._trackPageview();
+        } catch (err) { }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcUsuarioAplicacaoCDL" table="OC_USUARIO_APLICACAO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_USUARIO_APLICACAO</param>
+      </generator>
+    </id>
+    <many-to-one class="FEESC.Framework.CDL.SisEstruturaCDL" name="Estrutura" column="ID_ESTRUTURA" />
+    <many-to-one class="FEESC.Framework.CDL.SisModuloCDL" name="Modulo" column="ID_MODULO" />
+    <many-to-one class="FEESC.Framework.CDL.SisAplicacaoCDL" name="Aplicacao" column="ID_APLICACAO" />
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+  </class>
+</hibernate-mapping>

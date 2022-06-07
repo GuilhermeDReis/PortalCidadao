@@ -1,0 +1,49 @@
+<dataController name="SIATUBLU.ATIVIDADE_ECONOMICA_CBO" conflictDetection="overwriteChanges" label="Atividade CBO" xmlns="urn:schemas-codeontime-com:data-aquarium">
+  <commands>    
+    <command id="select" type="Text">
+      <text><![CDATA[
+select
+ SEC.ID_ATIVIDADE_ECONOMICA_CBO
+, SEC.CODIGO
+, SEC.DESCRICAO
+from SIATUBLU.ATIVIDADE_ECONOMICA_CBO SEC
+
+order by SEC.CODIGO
+]]></text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_ATIVIDADE_ECONOMICA_CBO" label="ID_ATIVIDADE_ECONOMICA_CBO" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="CODIGO" label="Código" type="String" allowNulls="false" />
+    <field name="DESCRICAO" label="Descricão" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de Atividade CBO">
+      <headerText><![CDATA[Essa é a lista de registros de Atividade CBO]]></headerText>
+      <dataFields>
+        <dataField fieldName="DESCRICAO" />
+        <dataField fieldName="CODIGO" />       
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Atividade CBO">
+      <headerText><![CDATA[Esse é o cadastro de Atividade CBO]]></headerText>
+      <categories>
+        <category headerText="Atividade CBO">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="CODIGO" />
+            <dataField fieldName="DESCRICAO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

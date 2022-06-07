@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.PoliciaMilitar" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="PmPsiuAutoConstatacaoHistCDL" table="SIATUBLU.PM_PSIU_AUTO_CONSTATACAO_HIST" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_PM_PSIU_AUTO_CONST_HIST</param>
+      </generator>
+    </id>
+    <property name="Data" column="DATA" type="System.DateTime" />
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <property name="Observacao" column="OBSERVACAO" type="System.String" />
+    <property name="IdAutoConstatacao" column="ID_AUTO_CONSTATACAO" type="System.Int32" />
+  </class>
+</hibernate-mapping>

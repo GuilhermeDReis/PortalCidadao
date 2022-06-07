@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="FeescContatoEmailUsuarioCDL" table="FEESC.FEESC_CONTATO_EMAIL_USUARIO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_FEESC_CONTATO_EMAIL_USUARIO</param>
+      </generator>
+    </id>
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <property name="Contato" column="CONTATO" type="System.String" />
+  </class>
+</hibernate-mapping>

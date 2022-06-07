@@ -1,0 +1,51 @@
+<dataController name="MUNICIPIO" conflictDetection="overwriteChanges" label="MUNICÍPIOS" xmlns="urn:schemas-codeontime-com:data-aquarium" >
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[            
+            select M.ID_MUNICIPIO
+            , M.CODIGO
+            , M.DESCRICAO       
+            , M.ORDENACAO      
+           from VI_SIATU_MUNICIPIOS M      
+           ORDER BY M.ORDENACAO, M.DESCRICAO
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_MUNICIPIO" label="ID" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="CODIGO" label="CODIGO" type="Int32" allowNulls="false" />
+    <field name="DESCRICAO" label="Descrição" type="String" allowNulls="false" />    
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de MUNICÍPIOS">
+      <headerText><![CDATA[Essa é a lista de registros de MUNICÍPIOS]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_MUNICIPIO" hidden="true"/>
+        <dataField fieldName="DESCRICAO" />
+        <dataField fieldName="CODIGO" />    
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de MUNICÍPIOS">
+      <headerText><![CDATA[Esse é o cadastro de MUNICÍPIOS]]></headerText>
+      <categories>
+        <category headerText="MUNICÍPIOS">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="CODIGO" />
+            <dataField fieldName="DESCRICAO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

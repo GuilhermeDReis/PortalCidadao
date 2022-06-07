@@ -1,0 +1,20 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="logRegistroRemessaCDL" table="siatublu.LOG_REGISTRO_REMESSA" lazy="false" mutable="false">
+    <id name="Id" column="ID_LOG_REGISTRO_REMESSA">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_LOG_REGISTRO_REMESSA</param>
+      </generator>
+    </id>
+    <property column="NOME_ARQUIVO"  name="Nome_arquivo"  />
+    <property column="CODIGO_ERRO"  name="Codigo_erro" />
+    <property column="RETORNO_ERRO"  name="Retorno_erro" />
+    <property column="ID_PESSOA"  name="Id_pessoa" />
+    <property column="NUMERO_CONTROLE"  name="Numero_controle" />
+    <property column="DATA_EMISSAO"  name="Data_emissao" />
+    <property column="VALOR"  name="Valor" />
+    <property column="DATA_VENCIMENTO"  name="Data_vecimento" />
+    <property column="FONTE"  name="Fonte" />
+    <property column="ID_DOC_ORIGEM"  name="Id_doc_origem" />
+    <property column="DATA_ENVIO"  name="Data_envio" />
+  </class>
+</hibernate-mapping>

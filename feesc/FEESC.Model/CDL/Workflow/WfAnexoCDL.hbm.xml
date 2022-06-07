@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfAnexoCDL" table="FEESC.WF_ANEXO" lazy="false">
+	  <id name="Id" column="ID_ANEXO">
+		  <generator class="native">
+			  <param name="sequence">FEESC.SQ_WFANEX</param>
+		  </generator>
+	  </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Arquivo" column="ARQUIVO" />
+    <property name="Formato" column="FORMATO" />
+    <property name="DataInclusao" column="DATA_INCLUSAO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

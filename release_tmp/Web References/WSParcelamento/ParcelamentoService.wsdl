@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="ParcelarLancamento">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="valorTotal" type="s:decimal" />
+            <s:element minOccurs="0" maxOccurs="1" name="regrasParcelamento" type="tns:RegrasParcelamento" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="RegrasParcelamento">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="QuantidadeParcelas" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="QuantidadeMinimaParcela" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="QuantidadeMaximaParcela" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DataPrimeiraParcela" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="ValorMinimo" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Ordem" nillable="true" type="tns:OrdemParcelamento" />
+          <s:element minOccurs="1" maxOccurs="1" name="Juros" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:simpleType name="OrdemParcelamento">
+        <s:restriction base="s:string">
+          <s:enumeration value="ASC" />
+          <s:enumeration value="DESC" />
+        </s:restriction>
+      </s:simpleType>
+      <s:element name="ParcelarLancamentoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ParcelarLancamentoResult" type="tns:ArrayOfParcela" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfParcela">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Parcela" nillable="true" type="tns:Parcela" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Parcela">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Numero" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DataPagamento" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Valor" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="SaldoDevedor" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Juros" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ParcelarLancamentoSoapIn">
+    <wsdl:part name="parameters" element="tns:ParcelarLancamento" />
+  </wsdl:message>
+  <wsdl:message name="ParcelarLancamentoSoapOut">
+    <wsdl:part name="parameters" element="tns:ParcelarLancamentoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ParcelamentoServiceSoap">
+    <wsdl:operation name="ParcelarLancamento">
+      <wsdl:input message="tns:ParcelarLancamentoSoapIn" />
+      <wsdl:output message="tns:ParcelarLancamentoSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ParcelamentoServiceSoap" type="tns:ParcelamentoServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ParcelarLancamento">
+      <soap:operation soapAction="http://tempuri.org/ParcelarLancamento" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ParcelamentoServiceSoap12" type="tns:ParcelamentoServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ParcelarLancamento">
+      <soap12:operation soapAction="http://tempuri.org/ParcelarLancamento" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ParcelamentoService">
+    <wsdl:port name="ParcelamentoServiceSoap" binding="tns:ParcelamentoServiceSoap">
+      <soap:address location="http://localhost:51410/ParcelamentoService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ParcelamentoServiceSoap12" binding="tns:ParcelamentoServiceSoap12">
+      <soap12:address location="http://localhost:51410/ParcelamentoService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

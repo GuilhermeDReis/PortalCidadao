@@ -1,0 +1,64 @@
+<dataController name="FISCALIZ_SERVICO" conflictDetection="overwriteChanges" 
+                label="Aliquota" xmlns="urn:schemas-codeontime-com:data-aquarium">
+	<commands>			
+		<command id="select" type="Text">
+			<text>
+				<![CDATA[
+SELECT FS.ID_FISCALIZ_SERVICO,
+       FS.ALIQUOTA,
+       FS.RESPONSABILIDADE_TERCEIRO,
+       FS.LOCAL_RECOLHIMENTO,
+       FS.DESCRICAO,
+       FS.CODIGO
+  FROM SIATUBLU.FISCALIZ_SERVICO FS
+ ORDER BY FS.CODIGO
+]]>
+			</text>
+		</command>
+	</commands>
+	<fields>
+		<field name="ID_FISCALIZ_SERVICO" label="Código" type="Int32" allowNulls="false" isPrimaryKey="true" />
+		<field name="ALIQUOTA" label="Aliquota" type="Double" />
+    <field name="RESPONSABILIDADE_TERCEIRO" label="Responsabilidade Terceiro" type="String" />
+    <field name="LOCAL_RECOLHIMENTO" label="Local Reconhecimento" type="String" />    
+    <field name="DESCRICAO" label="Descrição" type="String" />
+    <field name="CODIGO" label="Codigo" type="Int32" />
+  </fields>
+	<views>
+		<view id="grid" type="Grid" commandId="select" label="Lista de Atividade Econômica CNAE Ativas">
+			<headerText><![CDATA[Essa é a lista de registros de Aliquotas]]></headerText>
+			<dataFields>
+        <dataField fieldName="CODIGO" hidden="true"/>
+        <dataField fieldName="RESPONSABILIDADE_TERCEIRO" hidden="true"/>
+        <dataField fieldName="LOCAL_RECOLHIMENTO" hidden="true"/>
+        <dataField fieldName="DESCRICAO"/>
+        <dataField fieldName="ALIQUOTA" />        
+      </dataFields>
+		</view>
+		<view id="form" type="Form" commandId="select" label="Aliquota">
+			<headerText><![CDATA[Esse é o cadastro de Aliquotas]]></headerText>
+			<categories>
+				<category headerText="Aliquota">
+					<description><![CDATA[Lista de Serviços]]></description>
+					<dataFields>
+            <dataField fieldName="CODIGO" hidden="true"/>
+            <dataField fieldName="RESPONSABILIDADE_TERCEIRO" hidden="true"/>
+            <dataField fieldName="LOCAL_RECOLHIMENTO" hidden="true"/>
+            <dataField fieldName="DESCRICAO"/>
+            <dataField fieldName="ALIQUOTA" />
+          </dataFields>
+				</category>
+			</categories>
+		</view>
+	</views>
+	<actions>
+		<actionGroup scope="Grid" headerText="Ações Grid">
+			<action commandName="Select" headerText="Selecionar" commandArgument="form" />
+      <action commandName="Edit" headerText="Editar" commandArgument="form" />
+		</actionGroup>
+		<actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit"/>
+			<action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+		</actionGroup>
+	</actions>
+</dataController>

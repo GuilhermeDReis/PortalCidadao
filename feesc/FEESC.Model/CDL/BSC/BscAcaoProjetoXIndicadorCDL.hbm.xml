@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscAcaoProjetoXIndicadorCDL" table="FEESC.BSC_ACAO_PROJETO_X_INDICADOR" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_ACAO_PROJ_X_INDI</param>
+      </generator>
+    </id>
+    <property name="Idindicador" column="ID_INDICADOR" type="System.Int32" />
+    <property name="Idacaoprojeto" column="ID_ACAO_PROJETO" type="System.Int32" />
+  </class>
+</hibernate-mapping>

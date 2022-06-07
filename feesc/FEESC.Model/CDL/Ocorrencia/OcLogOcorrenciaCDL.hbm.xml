@@ -1,0 +1,20 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcLogOcorrenciaCDL" table="OC_LOG_OCORRENCIA" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_LOG_OCORRENCIA</param>
+      </generator>
+    </id>
+    <many-to-one class="OcTipoOcorrenciaCDL" name="TipoOcorrNovo" column="ID_TIPO_OCORR_NOVO" />
+    <many-to-one class="OcTipoOcorrenciaCDL" name="TipoOcorrAnt" column="ID_TIPO_OCORR_ANT" />
+    <many-to-one class="OcEstagioCDL" name="EstagioNovo" column="ID_ESTAGIO_NOVO" />
+    <many-to-one class="OcEstagioCDL" name="EstagioAnt" column="ID_ESTAGIO_ANT" />
+    <!--<many-to-one class="OcTipoLogCDL" name="TipoLog" column="ID_TIPO_LOG" />-->
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <!--<many-to-one class="OcOcorrenciaCDL" name="Ocorrencia" column="ID_OCORRENCIA" />-->
+    <property name="IdOcorrencia" column="ID_OCORRENCIA" type="System.Int32" />
+    <property name="IdTipoLog" column="ID_TIPO_LOG" type="System.Int32" />
+    <property name="MsgLog" column="MSG_LOG" type="System.String" />
+    <property name="DataLog" column="DATA_LOG" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

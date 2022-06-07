@@ -1,0 +1,29 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Page.Master" AutoEventWireup="true" CodeBehind="RecursosNaturaisMaster.master.cs" Inherits="FEESC.Web.App.Pages.FAEMA.RecursosNaturais.RecursosNaturaisMaster" %>
+
+<%@ Register Assembly="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+
+
+<%@ MasterType VirtualPath="~/Page.Master" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentBody" runat="server">
+    <dx:ASPxLoadingPanel ID="lpCancelar" ClientInstanceName="lpCancelar" runat="server" Theme="Office2010Silver" Modal="true" Text="Cancelando processo, por favor aguarde...&lt;br /&gt;Você será redirecionado automaticamente." HorizontalAlign="Center" VerticalAlign="Middle"></dx:ASPxLoadingPanel>
+    <dx:ASPxLoadingPanel ID="lpPadrao" ClientInstanceName="lpPadrao" HorizontalAlign="Center" VerticalAlign="Middle" runat="server" Theme="Office2010Silver" Modal="true" Text="Atualizando informações, por favor aguarde..."></dx:ASPxLoadingPanel>
+
+    <div style="margin-left: 20%;">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+        <br />
+        <div style="padding-left: 10px;">
+            <dx:ASPxButton ID="btnCancelarBottom" runat="server" Text="Cancelar abertura do processo" Theme="Office2010Silver" AutoPostBack="False" ClientInstanceName="btnCancelar" OnClick="btnCancelarBottom_Click">
+                <ClientSideEvents Click="function(s, e) {
+		e.processOnServer = false;
+	if (confirm('Tem certeza que deseja cancelar todo o processo?')){
+		lpCancelar.Show();
+		e.processOnServer = true;
+}
+}" />
+            </dx:ASPxButton>
+        </div>
+    </div>
+</asp:Content>

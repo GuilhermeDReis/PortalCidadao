@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscLogSistemaCDL" table="FEESC.BSC_LOG_SISTEMA" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_LOG_SISTEMA</param>
+      </generator>
+    </id>
+    <many-to-one class="BscFonteDadosCDL" name="FonteDados" column="ID_FONTE_DADOS" />
+    <property name="IdSisUsuario" column="ID_SIS_USUARIO" type="System.Int32" />
+    <property name="DataOperacao" column="DATA_OPERACAO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfAnexoFuncionalidadeCDL" table="FEESC.WF_ANEXO_FUNCIONALIDADE" lazy="false">
+    <id name="Id" column="ID_ANEXO_FUNCIONALIDADE" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WF_ANEXO_FUNCIONALIDADE</param>
+      </generator>
+    </id>
+    <many-to-one class="WfFuncionalidadeCDL" name="Funcionalidade" column="ID_FUNCIONALIDADE" />
+    <many-to-one class="WfFuncionalidadeSubCDL" name="FuncionalidadeSub" column="ID_FUNCIONALIDADE_SUB" />
+    <many-to-one class="WfAnexoCDL" name="Anexo" column="ID_ANEXO" />
+  </class>
+</hibernate-mapping>

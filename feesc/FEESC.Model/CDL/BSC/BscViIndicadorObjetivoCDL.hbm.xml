@@ -1,0 +1,16 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscViIndicadorObjetivoCDL" table="FEESC.VI_INDICADOR_OBJETIVO" lazy="false">
+    <id name="Id" column="ID">
+      <generator class="assigned"/>
+    </id>
+    <property name="Idobjetivo" column="ID_OBJETIVO" type="System.Int32" />
+    <property name="Idindicador" column="ID_INDICADOR" type="System.Int32" />
+    <property name="Indicador" column="INDICADOR" type="System.String" />
+    <property name="Dataindicador" column="DATA_INDICADOR" type="System.DateTime" />
+    <property name="Peso" column="PESO" type="System.Int32" />
+    <property name="Valor" column="VALOR" type="System.Double" />
+    <property name="Simbolo" column="SIMBOLO" type="System.String" />
+    <property name="Situacao" column="SITUACAO" type="System.Double" />
+    <property name="Nivel" column="NIVEL" type="System.Int32" />
+  </class>
+</hibernate-mapping>

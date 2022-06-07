@@ -1,0 +1,156 @@
+<dataController name="VI_PESSOA_SIATU" conflictDetection="overwriteChanges" label="Pessoas SIATU" xmlns="urn:schemas-codeontime-com:data-aquarium" >
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+select
+ VPS.CMC, VPS.ID_PESSOA
+, VPS.RAZAO_SOCIAL
+, VPS.ATIVIDADE_ECONOMICA
+, VPS.ATIVIDADE_CNAE
+, VPS.CPF_CNPJ 
+, VPS.INSCRICAO_ESTADUAL
+, VPS.SITUACAO
+, VPS.NOME_FANTASIA
+, VPS.DATA_INICIO_ATIVIDADES
+, (LT.DESCRICAO || ' '|| vPS.LOGRADOURO || ','||vps.NUMERO ||' CEP:'||vps.CEP) AS ENDERECO
+from VI_PESSOA_SIATU VPS
+LEFT JOIN siatublu.Logradouro_Tipo LT ON LT.ID_LOGRADOURO_TIPO = VPS.ID_LOGRADOURO_TIPO
+
+order by VPS.CMC
+]]>
+      </text>
+    </command>
+    <command id="selectPJ" type="Text">
+      <text>
+        <![CDATA[
+select
+ VPS.CMC, VPS.ID_PESSOA
+, VPS.RAZAO_SOCIAL
+, VPS.ATIVIDADE_ECONOMICA
+, VPS.ATIVIDADE_CNAE
+, VPS.CPF_CNPJ 
+, VPS.INSCRICAO_ESTADUAL
+, VPS.SITUACAO
+, VPS.NOME_FANTASIA
+, VPS.DATA_INICIO_ATIVIDADES
+, (LT.DESCRICAO || ' '|| vPS.LOGRADOURO || ','||vps.NUMERO ||' CEP:'||vps.CEP) AS ENDERECO
+from VI_PESSOA_SIATU VPS
+LEFT JOIN siatublu.Logradouro_Tipo LT ON LT.ID_LOGRADOURO_TIPO = VPS.ID_LOGRADOURO_TIPO
+
+where vps.TIPO = 'J'
+order by VPS.CMC
+]]>
+</text>
+</command>
+<command id="selectPF" type="Text">
+<text>
+<![CDATA[
+select
+ VPS.CMC, VPS.ID_PESSOA
+, VPS.RAZAO_SOCIAL
+, VPS.ATIVIDADE_ECONOMICA
+, VPS.ATIVIDADE_CNAE
+, VPS.CPF_CNPJ 
+, VPS.INSCRICAO_ESTADUAL
+, VPS.SITUACAO
+, VPS.NOME_FANTASIA
+, VPS.DATA_INICIO_ATIVIDADES
+, (LT.DESCRICAO || ' '|| vPS.LOGRADOURO || ','||vps.NUMERO ||' CEP:'||vps.CEP) AS ENDERECO
+from VI_PESSOA_SIATU VPS
+  LEFT JOIN siatublu.Logradouro_Tipo LT ON LT.ID_LOGRADOURO_TIPO = VPS.ID_LOGRADOURO_TIPO
+
+where vps.TIPO = 'F'
+order by VPS.CMC
+]]>
+      </text>
+    </command>
+  </commands>
+  
+  <fields>
+    <field name="ID_PESSOA" label="ID_PESSOA" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="CMC" label="Cmc" type="String" allowNulls="false"/>
+    <field name="RAZAO_SOCIAL" label="Razão Social" type="String" allowNulls="true" />
+    <field name="ATIVIDADE_ECONOMICA" label="Atividade Economica" type="String" allowNulls="true"/>
+    <field name="ATIVIDADE_CNAE" label="Atividade CNAE" type="String" allowNulls="true"/>
+    <field name="CPF_CNPJ" label="CPF/CNPJ" type="String" allowNulls="true" />
+    <field name="INSCRICAO_ESTADUAL" allowQBE="true" label="Inscrição Estadual" type="String" allowNulls="true" />
+    <field name="SITUACAO" label="Situação" type="String" allowNulls="true" />
+    <field name="NOME_FANTASIA" label="Nome Fantasia" type="String" allowNulls="true" />
+    <field name="DATA_INICIO_ATIVIDADES" allowQBE="false" label="Inicio Atividades" type="DateTime" allowNulls="true" />
+    <field name="ENDERECO" label="Endereço" allowQBE="false" type="String" allowNulls="true" />
+  </fields>
+  <views>
+    <view id="gridPessoaPJ" type="Grid" commandId="selectPJ" label="Lista de Pessoas Jurídicas">
+      <headerText><![CDATA[Essa é a lista de registros de Pessoas Jurídicas]]></headerText>
+      <dataFields>
+        <dataField fieldName="CMC" />
+        <dataField fieldName="RAZAO_SOCIAL" />
+        <dataField fieldName="ATIVIDADE_CNAE"/>
+        <dataField fieldName="ATIVIDADE_ECONOMICA" />
+        <dataField fieldName="CPF_CNPJ" />
+        <dataField fieldName="INSCRICAO_ESTADUAL" hidden="true" />
+        <dataField fieldName="SITUACAO" />
+        <dataField fieldName="NOME_FANTASIA" />
+        <dataField fieldName="ENDERECO" />
+      </dataFields>
+    </view>
+    <view id="grid" type="Grid" commandId="select" label="Lista de Pessoas Físicas e Jurídicas">
+      <headerText><![CDATA[Essa é a lista de Pessoas do SIATU]]></headerText>
+      <dataFields>
+        <dataField fieldName="CMC" columns="20"/>
+        <dataField fieldName="RAZAO_SOCIAL" columns="20" />
+        <dataField fieldName="ATIVIDADE_CNAE"/>
+        <dataField fieldName="ATIVIDADE_ECONOMICA" columns="20"/>
+        <dataField fieldName="CPF_CNPJ" columns="25" />
+        <dataField fieldName="INSCRICAO_ESTADUAL" columns="20" hidden="true"/>
+        <dataField fieldName="SITUACAO" columns="20"/>
+        <dataField fieldName="NOME_FANTASIA"  columns="20"/>
+        <dataField fieldName="ENDERECO"   columns="20" />
+      </dataFields>
+    </view>
+    <view id="gridPessoaPF" type="Grid" commandId="selectPF" label="Lista de Pessoas Físicas">
+      <headerText><![CDATA[Essa é a lista de registros de Pessoas Físicas]]></headerText>
+      <dataFields>
+        <dataField fieldName="CMC" />
+        <dataField fieldName="RAZAO_SOCIAL" />
+        <dataField fieldName="ATIVIDADE_CNAE"/>
+        <dataField fieldName="ATIVIDADE_ECONOMICA" />
+        <dataField fieldName="CPF_CNPJ" />
+        <dataField fieldName="INSCRICAO_ESTADUAL" hidden="true" />
+        <dataField fieldName="SITUACAO" />
+        <dataField fieldName="NOME_FANTASIA" />
+        <dataField fieldName="ENDERECO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Pessoas SIATU">
+      <headerText><![CDATA[Esse é o cadastro de Pessoas SIATU]]></headerText>
+      <categories>
+        <category headerText="Pessoas SIATU">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="RAZAO_SOCIAL" />
+            <dataField fieldName="ATIVIDADE_CNAE"/>
+            <dataField fieldName="ATIVIDADE_ECONOMICA" />
+            <dataField fieldName="CPF_CNPJ" />
+            <dataField fieldName="INSCRICAO_ESTADUAL" />
+            <dataField fieldName="SITUACAO" />
+            <dataField fieldName="NOME_FANTASIA" />
+            <dataField fieldName="DATA_INICIO_ATIVIDADES" />
+            <dataField fieldName="ENDERECO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Exportar">
+      <action commandName="ExportRss" headerText="RSS" description="Formato XML para agregar conteúdo" />
+      <action commandName="ExportCsv" headerText="Planilha" description="Exporta para um arquivo no formato CVS" />
+      <action commandName="ExportPdf" headerText="Salvar PDF" description="Salva os dados do grid em formato PDF"/>
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

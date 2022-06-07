@@ -1,0 +1,85 @@
+﻿<dataController name="DES_ATIV_CNAE" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.DES_ATIV_CNAE, FEESC.Web.App"> 
+  <commands>
+    <command id="GetSequence" type="Text" event="Inserting">
+      <text><![CDATA[select SIATUBLU.SQ_IF_DES_DIF_ATIV_CNAE.NEXTVAL from dual]]></text>
+      <output>
+        <fieldOutput fieldName="ID_IF_DES_DIF_ATIV_CNAE" />
+      </output>
+    </command>
+    
+    <command id="select" type="Text">      
+      <text>
+        <![CDATA[
+SELECT IDDAC.ID_IF_DES_DIF_ATIV_CNAE,
+       IDDAC.ID_ATIVIDADE_ECONOMICA_CNAE,
+       IDDAC.ID_IF_DES_DIF,
+       IDDAC.ALIQUOTA,
+       IDDAC.VALOR_FATURADO,
+       (IDDAC.VALOR_FATURADO*(IDDAC.ALIQUOTA/100)) as VALOR_IMPOSTO
+  FROM SIATUBLU.IF_DES_DIF_ATIV_CNAE IDDAC
+  LEFT JOIN SIATUBLU.IF_DES_DIF I ON I.ID_IF_DES_DIF = IDDAC.ID_IF_DES_DIF 
+ WHERE I.TIPO = 2
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_IF_DES_DIF_ATIV_CNAE" label="Identificação" type="Int32" isPrimaryKey="true" allowNulls="false" />
+    <field name="ID_IF_DES_DIF" label="des_dif" type="Int32" >
+      <items style="Lookup" dataController="IF_DES_DIF" dataTextField="IF_DES_DIF" dataValueField="IF_DES_DIF"></items>
+    </field>
+    <field name="ID_ATIVIDADE_ECONOMICA_CNAE" label="Atividade Cnae" type="Int32" allowNulls="false" >
+      <items style="Lookup" dataController="ATIVIDADE_ECONOMICA_CNAE" dataTextField="DESCRICAO" dataValueField="ID_ATIVIDADE_ECONOMICA_CNAE" />
+    </field>
+    <field name="VALOR_FATURADO" label="Valor Faturado" type="Double" allowNulls="false" dataFormatString="{0:c2}" />
+    <field name="ALIQUOTA" label="Alíquota(%)" type="Double" allowNulls="false" />
+    <field name="VALOR_IMPOSTO" label="Valor do Imposto" type="Double" readOnly="true" dataFormatString="{0:c2}" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista">
+      <headerText><![CDATA[Componentes da Declaração - Tomador/Prestador ]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_IF_DES_DIF_ATIV_CNAE" hidden="true" />
+        <dataField fieldName="ID_IF_DES_DIF" hidden="true" />
+        <dataField fieldName="ID_ATIVIDADE_ECONOMICA_CNAE" />    
+        <dataField fieldName="VALOR_FATURADO" />
+        <dataField fieldName="ALIQUOTA" />
+        <dataField fieldName="VALOR_IMPOSTO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário">
+      <headerText><![CDATA[Componentes da Declaração]]></headerText>
+      <categories>
+        <category headerText="">
+          <description><![CDATA[ ]]></description>
+          <dataFields>
+            <dataField fieldName="ID_IF_DES_DIF_ATIV_CNAE" hidden="true" />
+            <dataField fieldName="ID_IF_DES_DIF" hidden="true" />
+            <dataField fieldName="ID_ATIVIDADE_ECONOMICA_CNAE" />
+            <dataField fieldName="VALOR_FATURADO" />
+            <dataField fieldName="ALIQUOTA" hidden="true"/>
+            <dataField fieldName="VALOR_IMPOSTO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+   <actionGroup scope="ActionBar" headerText="Novo">
+      <action commandName="New" headerText="Novo" commandArgument="form" />
+   </actionGroup> 
+   <actionGroup scope="Grid" headerText="Ações Grid">     
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+      <action commandName="Delete" headerText="Excluir" confirmation="Excluir o registro?" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />
+    </actionGroup>
+  </actions>
+</dataController>

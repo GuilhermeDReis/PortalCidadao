@@ -1,0 +1,54 @@
+﻿<dataController name="ATO" conflictDetection="overwriteChanges" label="ATOS Vigilância Sanitária" xmlns="urn:schemas-codeontime-com:data-aquarium">
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+select
+  A.ID
+, A.CODIGO
+, A.DESCRICAO
+, A.ATIVO
+from VS_ATO A
+order by A.CODIGO
+		]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="CODIGO" label="Código" type="String" allowNulls="false" />
+    <field name="DESCRICAO" label="Descrição" type="String" allowNulls="false" />
+    <field name="ATIVO" label="Ativo" type="Boolean" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de ATOS Vigilância Sanitária">
+      <headerText><![CDATA[Essa é a lista de registros de ATOS Vigilância Sanitária]]></headerText>
+      <dataFields>
+       <dataField fieldName="CODIGO" />
+        <dataField fieldName="DESCRICAO" />
+        <dataField fieldName="ATIVO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de ATOS Vigilância Sanitária">
+      <headerText><![CDATA[Esse é o cadastro de ATOS Vigilância Sanitária]]></headerText>
+      <categories>
+        <category headerText="ATOS Vigilância Sanitária">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+           <dataField fieldName="CODIGO" />
+            <dataField fieldName="DESCRICAO" />
+            <dataField fieldName="ATIVO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

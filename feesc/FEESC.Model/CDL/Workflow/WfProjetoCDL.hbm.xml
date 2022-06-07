@@ -1,0 +1,22 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfProjetoCDL" table="FEESC.WF_PROJETO" lazy="false">
+	  <id name="Id" column="ID_PROJETO" type="System.Int32">
+		  <generator class="native">
+			  <param name="sequence">FEESC.sq_wfproj</param>
+		  </generator>
+	  </id>
+    <property name="QtdeHoraFpa" column="QTDE_HORA_FPA" type="System.Double" />
+    <property name="FatorAjusteFpa" column="FATOR_AJUSTE_FPA" type="System.Double" />
+	<property name="DataInicio" column="DATA_INICIO" type="System.DateTime" />	  
+    <property name="DataFim" column="DATA_FIM" type="System.DateTime" />
+    <property name="DataPrevisaoEntrega" column="DATA_PREVISAO_ENTREGA" type="System.DateTime" />
+    <property name="DescricaoProjeto" column="DESCRICAO_PROJETO" type="System.String" />
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <many-to-one class="WfPrioridadeCDL" name="Prioridade" column="ID_PRIORIDADE" />
+    <many-to-one class="WfStatusCDL" name="Status" column="ID_STATUS" />
+    <many-to-one class="WfClienteProdutoCDL" name="Produto" column="ID_CLIENTE_PRODUTO" />
+    <property name="Tipo" column="IND_TIPO" type="System.String" />
+    <property name="DataConclusao" column="DATA_CONCLUSAO" type="System.DateTime" />
+    <!--<many-to-one class="WfTiposCDL" name="Tipos" column="ID_TIPOS" />-->
+  </class>
+</hibernate-mapping>

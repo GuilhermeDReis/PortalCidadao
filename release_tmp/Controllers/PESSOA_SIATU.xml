@@ -1,0 +1,63 @@
+﻿<dataController name="PESSOA_SIATU" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium">
+    <commands>    
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT P.ID_PESSOA,
+       P.CPF_CNPJ,
+       P.NOME,
+       P.TIPO,
+       P.PESSOA_TIPO
+  FROM SIATUBLU.PESSOA P
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PESSOA" label="Identificação" type="Int32" isPrimaryKey="true" allowNulls="false" />
+    <field name="CPF_CNPJ" label="CPF / CNPJ" type="Int32" readOnly="true" />   
+    <field name="NOME" label="Nome" type="String" allowNulls="false" />
+    <field name="PESSOA_TIPO" label="Pessoa Tipo" type="Int32" allowNulls="false" />
+    <field name="TIPO" label="Tipo" type="Int32" allowNulls="false" />        
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista">
+      <headerText><![CDATA[Pessoas]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_PESSOA" />
+        <dataField fieldName="CPF_CNPJ" hidden="true" />
+        <dataField fieldName="NOME"  />
+        <dataField fieldName="TIPO" />
+        <dataField fieldName="PESSOA_TIPO" />         
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário">
+      <headerText><![CDATA[Pessoas]]></headerText>
+      <categories>
+        <category headerText="">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PESSOA" hidden="true" />
+            <dataField fieldName="CPF_CNPJ" hidden="true" />
+            <dataField fieldName="NOME"  />
+            <dataField fieldName="TIPO" />
+            <dataField fieldName="PESSOA_TIPO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+   <actionGroup scope="Grid" headerText="Ações Grid">     
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />
+    </actionGroup>
+  </actions>
+</dataController>

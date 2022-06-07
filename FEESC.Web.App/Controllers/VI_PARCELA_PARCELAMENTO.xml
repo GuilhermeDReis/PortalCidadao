@@ -1,0 +1,67 @@
+<dataController name="VI_PARCELA_PARCELAMENTO" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.VI_PARCELA_PARCELAMENTO, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.VI_PARCELA_PARCELAMENTO, FEESC.Web.App">
+
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   ID_PARCELA, NRO_PARCELA, DATA_VENCIMENTO,DATA_PAGAMENTO, VALOR_PARCELA, ID_PARCELAMENTO
+    FROM siatublu.VI_PARCELA_PARCELAMENTO
+    order by nro_parcela
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PARCELA" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true"  />
+    <field name="NRO_PARCELA" label="Nº Parcela" type="Int32" allowNulls="false" />
+    <field name="DATA_VENCIMENTO" label="Data Vencimento" type="DateTime" allowNulls="false" />
+    <field name="DATA_PAGAMENTO" label="Data Pagamento" type="DateTime" allowNulls="false" />
+    <field name="VALOR_PARCELA" label="Valor Parcela Atualizado" type="Double" allowNulls="false" />
+    <field name="ID_PARCELAMENTO" label="id lanc" type="Int32" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Parcelas">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_PARCELA" hidden="true" />
+        <dataField fieldName="NRO_PARCELA" />
+        <dataField fieldName="DATA_VENCIMENTO" />
+        <dataField fieldName="DATA_PAGAMENTO" />
+        <dataField fieldName="VALOR_PARCELA" />
+        <dataField fieldName="ID_PARCELAMENTO"  hidden="true"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Parcelas">
+      <headerText><![CDATA[Parcelas]]></headerText>
+      <categories>
+        <category headerText="Parcelas">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PARCELA" hidden="true" />
+            <dataField fieldName="NRO_PARCELA" />
+            <dataField fieldName="DATA_VENCIMENTO" />
+            <dataField fieldName="DATA_PAGAMENTO" />
+            <dataField fieldName="VALOR_PARCELA" />
+            <dataField fieldName="ID_PARCELAMENTO"  hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+      <action commandName="Custom" headerText="Emitir" commandArgument="Emitir"/>
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

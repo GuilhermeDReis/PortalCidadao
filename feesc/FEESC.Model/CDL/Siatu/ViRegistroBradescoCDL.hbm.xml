@@ -1,0 +1,18 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="ViRegistroBradescoCDL" table="siatublu.VI_REGISTRO_BRADESCO" lazy="false" mutable="false">
+    <id name="Id" column="ID_PESSOA">
+      <generator class="assigned"/>
+    </id>
+    <property column="SIGLA" name="Sigla" />
+    <property column="MUNICIPIO" name="Municipio" />
+    <property column="BAIRRO" name="Bairro" />
+    <property column="NUM_LOGRADOURO" name="Num_logradouro" />
+    <property column="LOGRADOURO" name="Logradouro" />
+    <property column="COMPLEMENTO_LOG" name="Complemento_log" />
+    <property column="CPF_CNPJ" name="Cpf_cnpj" />
+    <property column="NOME" name="Nome" />
+    <property column="COMPLEMENTO" name="Complemento" />
+    <property column="CEP" name="Cep" />
+  <property column="TIPO_ENDERECO" name="Tipo_endereco" />
+  </class>
+</hibernate-mapping>

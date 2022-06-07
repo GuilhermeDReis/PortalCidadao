@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{88C85C1A-282B-4683-8D6E-895886BA17C5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FEESC.Classes</RootNamespace>
+    <AssemblyName>FEESC.Classes</AssemblyName>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Castle.DynamicProxy">
+      <HintPath>..\..\..\framework\releases_oficiais\Castle.DynamicProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="CodigoDeBarras">
+      <HintPath>..\..\..\framework\releases_oficiais\CodigoDeBarras.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Componentes">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Componentes.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.BLL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL.XmlSerializers">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.BLL.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Cartografia">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.Cartografia.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CDL">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.CDL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CooliteTool">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.CooliteTool.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DAL">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DynamicFactory">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.DynamicFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Web">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Framework.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Model">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Model.XmlSerializers">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.Model.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.PadroesProjeto">
+      <HintPath>..\..\..\framework\releases_oficiais\FEESC.PadroesProjeto.dll</HintPath>
+    </Reference>
+    <Reference Include="Iesi.Collections">
+      <HintPath>..\..\..\framework\releases_oficiais\Iesi.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.CAPICOM">
+      <HintPath>..\..\..\framework\releases_oficiais\Interop.CAPICOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Interop.MSScriptControl">
+      <HintPath>..\..\..\framework\releases_oficiais\Interop.MSScriptControl.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="LinFu.DynamicProxy">
+      <HintPath>..\..\..\framework\releases_oficiais\LinFu.DynamicProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\..\..\framework\releases_oficiais\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate">
+      <HintPath>..\..\..\framework\releases_oficiais\NHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate.ByteCode.LinFu">
+      <HintPath>..\..\..\framework\releases_oficiais\NHibernate.ByteCode.LinFu.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Siatu\CancelaMultaFaema.cs" />
+    <Compile Include="Siatu\CanelaMultaProcon.cs" />
+    <Compile Include="Siatu\GeraMultaFaema.cs" />
+    <Compile Include="Siatu\ConsultaMultaFaema.cs" />
+    <Compile Include="Siatu\ConsultaMultaProcon.cs" />
+    <Compile Include="Siatu\ICancelaMulta.cs" />
+    <Compile Include="Siatu\IConsultaMulta.cs" />
+    <Compile Include="Siatu\GeraMultaProcon.cs" />
+    <Compile Include="Siatu\ConsultaLancamentoProcon.cs" />
+    <Compile Include="Siatu\IGeraMultaProcon.cs" />
+    <Compile Include="Siatu\Multa.cs" />
+    <Compile Include="Siatu\ConsultaProcessos.cs" />
+    <Compile Include="Siatu\GeralLancamemtoProcon.cs" />
+    <Compile Include="Siatu\IConsultaLancamento.cs" />
+    <Compile Include="Siatu\IGeraLancamento.cs" />
+    <Compile Include="Siatu\Lancamento.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Siatu\ConsultaProcessoProcom.cs" />
+    <Compile Include="Siatu\IconsultaProcesso.cs" />
+    <Compile Include="Siatu\IInativarProcesso.cs" />
+    <Compile Include="Siatu\IIncluirProcesso.cs" />
+    <Compile Include="Siatu\InativaProcessoFaema.cs" />
+    <Compile Include="Siatu\InativaProcessoProcon.cs" />
+    <Compile Include="Siatu\IncluiProcessoFaema.cs" />
+    <Compile Include="Siatu\IncluiProcessoProcon.cs" />
+    <Compile Include="Siatu\ProcessoSiatu.cs" />
+    <Compile Include="Siatu\ProcessoFaema.cs" />
+    <Compile Include="Siatu\ProcessoProcom.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

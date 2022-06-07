@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfAnexoSprintCDL" table="FEESC.WF_ANEXO_SPRINT" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">feesc.SQ_WF_ANEXO_SPRINT</param>
+      </generator>
+    </id>
+    <many-to-one class="WfSprintCDL" name="Sprint" column="ID_SPRINT" />
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="CaminhoArquivo" column="CAMINHO_ARQUIVO" type="System.String" />
+    <property name="DataEnvio" column="DATA_ENVIO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

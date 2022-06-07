@@ -1,0 +1,10 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.MicroFilmagem" xmlns="urn:nhibernate-mapping-2.2">
+	<class name="PessoaUsuarioCDL" table="SIATUBLU.USUARIO" lazy="false" mutable="false">
+		<id name="Id" column="ID_USUARIO">
+			<generator class="assigned"/>
+		</id>
+		<property name="Nome" column="NOME" />
+    <property name="Login" column="LOGIN" />
+    <property name="Senha" column="SENHA" />
+	</class>
+</hibernate-mapping>

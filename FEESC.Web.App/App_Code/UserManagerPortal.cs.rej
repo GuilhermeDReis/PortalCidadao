@@ -1,0 +1,52 @@
+diff a/FEESC.Web.App/App_Code/UserManagerPortal.cs b/FEESC.Web.App/App_Code/UserManagerPortal.cs	(rejected hunks)
+@@ -73,13 +73,49 @@
+             return listaGrupo;
+         }
+ 
++        public override bool ValidateUser(string username, string password)
++        {
++            SisUsuarioCDL user = Singleton<SisUsuarioBLL>.Instance.GetUsuario(username);
++
++            if (user != null && CheckPassword(password, user.Senha) && user.Ativo.Equals(true))
++            {
++                user.DataUltimoLogin = DateTime.Now;
++                Singleton<SisUsuarioBLL>.Instance.Update(user);
++                return true;
++            }
++            else
++            {
++                return false;
++            }
++        }
++
++        protected bool CheckPassword(string password, string dbpassword)
++        {
++            string pass1 = password;
++            string pass2 = dbpassword;
++
++            pass2 = UnEncodePassword(dbpassword);
++
++            if (pass1 == pass2)
++                return true;
++
++            return false;
++        }
++
++        public string UnEncodePassword(string encodedPassword)
++        {
++            string password = encodedPassword;
++            password = Encoding.Unicode.GetString(DecryptPassword(Convert.FromBase64String(password)));
++            return password;
++        }
++
+         /// <summary>
+         /// Valida usu�rio
+         /// </summary>
+         /// <param name="username">Login do usu�rio</param>
+         /// <param name="password">senha do usu�rio</param>
+         /// <returns>True - Usu�rio validade com sucesso; False - Problemas</returns>
+-        public override bool ValidateUser(string username, string password)
++        public  bool validaUser(string username, string password)
+         {
+             HttpContext.Current.Session["USUARIO_CIDADAO"] = null;
+ 

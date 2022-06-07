@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="CadastrarUsuario">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="cpfCnpj" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nomeUsuario" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="idTipoUsuario" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="idExterno" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="chaveAplicacao" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CadastrarUsuarioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CadastrarUsuarioResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CadastrarFiliaisSociedade">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="cnpjRaiz" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="filiais" type="tns:ArrayOfFilial" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="chaveAplicacao" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfFilial">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Filial" nillable="true" type="tns:Filial" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Filial">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Cmc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Cnpj" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="CadastrarFiliaisSociedadeResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObterTokenAcesso">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="assinatura" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="idUsuario" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="unixTimestamp" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="chaveAplicacao" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObterTokenAcessoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObterTokenAcessoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="CadastrarUsuarioSoapIn">
+    <wsdl:part name="parameters" element="tns:CadastrarUsuario" />
+  </wsdl:message>
+  <wsdl:message name="CadastrarUsuarioSoapOut">
+    <wsdl:part name="parameters" element="tns:CadastrarUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="CadastrarFiliaisSociedadeSoapIn">
+    <wsdl:part name="parameters" element="tns:CadastrarFiliaisSociedade" />
+  </wsdl:message>
+  <wsdl:message name="CadastrarFiliaisSociedadeSoapOut">
+    <wsdl:part name="parameters" element="tns:CadastrarFiliaisSociedadeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObterTokenAcessoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObterTokenAcesso" />
+  </wsdl:message>
+  <wsdl:message name="ObterTokenAcessoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObterTokenAcessoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="TokenSoap">
+    <wsdl:operation name="CadastrarUsuario">
+      <wsdl:input message="tns:CadastrarUsuarioSoapIn" />
+      <wsdl:output message="tns:CadastrarUsuarioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CadastrarFiliaisSociedade">
+      <wsdl:input message="tns:CadastrarFiliaisSociedadeSoapIn" />
+      <wsdl:output message="tns:CadastrarFiliaisSociedadeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObterTokenAcesso">
+      <wsdl:input message="tns:ObterTokenAcessoSoapIn" />
+      <wsdl:output message="tns:ObterTokenAcessoSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="TokenSoap" type="tns:TokenSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CadastrarUsuario">
+      <soap:operation soapAction="http://tempuri.org/CadastrarUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CadastrarFiliaisSociedade">
+      <soap:operation soapAction="http://tempuri.org/CadastrarFiliaisSociedade" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObterTokenAcesso">
+      <soap:operation soapAction="http://tempuri.org/ObterTokenAcesso" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="TokenSoap12" type="tns:TokenSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CadastrarUsuario">
+      <soap12:operation soapAction="http://tempuri.org/CadastrarUsuario" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CadastrarFiliaisSociedade">
+      <soap12:operation soapAction="http://tempuri.org/CadastrarFiliaisSociedade" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObterTokenAcesso">
+      <soap12:operation soapAction="http://tempuri.org/ObterTokenAcesso" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Token">
+    <wsdl:port name="TokenSoap" binding="tns:TokenSoap">
+      <soap:address location="http://www.blumenau.sc.gov.br/refixoteste/Ws/Token.asmx" />
+    </wsdl:port>
+    <wsdl:port name="TokenSoap12" binding="tns:TokenSoap12">
+      <soap12:address location="http://www.blumenau.sc.gov.br/refixoteste/Ws/Token.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

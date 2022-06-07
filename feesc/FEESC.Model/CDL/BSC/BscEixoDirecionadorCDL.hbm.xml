@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscEixoDirecionadorCDL" table="FEESC.BSC_EIXO_DIRECIONADOR" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_EIXO_DIRECIONADOR</param>
+      </generator>
+    </id>
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="Observacoes" column="OBSERVACOES" type="System.String" />
+    <many-to-one class="FEESC.Model.CDL.BSC.BscMapaEstrategicoCDL, FEESC.Model" column="ID_MAPA_ESTRATEGICO" name="Mapa" fetch="select" />
+  </class>
+</hibernate-mapping>

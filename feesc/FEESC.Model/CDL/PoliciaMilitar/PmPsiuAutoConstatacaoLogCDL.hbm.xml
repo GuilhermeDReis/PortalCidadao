@@ -1,0 +1,31 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.PoliciaMilitar" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="PmPsiuAutoConstatacaoLogCDL" table="SIATUBLU.PM_PSIU_AUTO_CONSTATACAO_LOG" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_PM_PSIU_AUTO_CONSTATACAO_LO</param>
+      </generator>
+    </id>
+    <many-to-one class="PmPsiuAutoConstatacaoCDL" name="AutoConstatacao" column="ID_AUTO_CONSTATACAO" />
+    <many-to-one class="FEESC.Model.CDL.Siatu.EnderecoCDL" name="Endereco" column="ID_ENDERECO" />
+    <property name="Data" column="DATA" type="System.DateTime" />
+    <property name="Placa" column="PLACA" type="System.String" />
+    <property name="Renavam" column="RENAVAM" type="System.String" />
+    <property name="NomeAgente" column="NOME_AGENTE" type="System.String" />
+    <property name="MatriculaAgente" column="MATRICULA_AGENTE" type="System.String" />
+    <property name="Observacao" column="OBSERVACAO" type="System.String" />
+    <property name="Numero" column="NUMERO" type="System.String" />
+    <property name="DataLog" column="DATA_LOG" type="System.DateTime" />
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <property name="NomeTestemunha1" column="NOME_TESTEMUNHA_1" type="System.String" />
+    <property name="CpfTestemunha1" column="CPF_TESTEMUNHA_1" type="System.String" />
+    <property name="NomeTestemunha2" column="NOME_TESTEMUNHA_2" type="System.String" />
+    <property name="CpfTestemunha2" column="CPF_TESTEMUNHA_2" type="System.String" />
+    <property name="NumeroOcorrenciaCopom" type="System.String" column="NUMERO_OCORRENCIA_COPOM"/>
+    <property name="MarcaVeiculo" type="System.String" column="MARCA_VEICULO"/>
+    <property name="ModeloVeiculo" type="System.String" column="MODELO_VEICULO"/>
+    <property name="RealizadaMedicaoLocal" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" column="REALIZADA_MEDICAO_LOCAL"/>
+    <property name="DispositivoMedicao" type="System.String" column="DISPOSITIVO_MEDICAO"/>
+    <property name="NivelMedido" type="System.String" column="NIVEL_MEDIDO"/>
+    <property name="OrgaoAutuador" type="PersistentEnumOrgaoAutuador" column="ORGAO_AUTUADOR"/>
+  </class>
+</hibernate-mapping>

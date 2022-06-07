@@ -1,0 +1,22 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscFrequenciaIndicadorCDL" table="FEESC.BSC_FREQUENCIA_INDICADOR" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_FREQUENCIA_INDICADOR</param>
+      </generator>
+    </id>
+    <many-to-one class="FEESC.Model.CDL.BSC.BscIndicadorCDL, FEESC.Model" name="Indicador" column="ID_INDICADOR" />
+    <many-to-one class="FEESC.Model.CDL.BSC.BscMetricaCDL, FEESC.Model" name="Metrica" column="ID_METRICA" />
+    <many-to-one class="FEESC.Model.CDL.BSC.BscUnidadeCDL, FEESC.Model" name="Unidade" column="ID_UNIDADE" />
+    <property name="ValorMeta" column="VALOR_META" type="System.Double" />
+    <many-to-one class="FEESC.Model.CDL.BSC.BscTipoFrequenciaCDL" name="TipoFrequencia" column="ID_TIPO_FREQUENCIA" />
+    <property name="DataInicio" column="DATA_INICIO" type="System.DateTime" />
+    <property name="DataFim" column="DATA_FIM" type="System.DateTime" />
+    <property name="DataInclusao" column="DATA_INCLUSAO" type="System.DateTime" />
+    <property name="UltimaAtualizacao" column="ULTIMA_ATUALIZACAO" type="System.DateTime" />
+    <property name="ValorInicio" column="VALOR_INICIO" type="System.Double" />
+    <property name="ValorFim" column="VALOR_FIM" type="System.Double" />
+    <property name="StatusVermelho" column="STATUS_VERMELHO" type="System.Double" />
+    <property name="StatusAmarelo" column="STATUS_AMARELO" type="System.Double" />
+  </class>
+</hibernate-mapping>

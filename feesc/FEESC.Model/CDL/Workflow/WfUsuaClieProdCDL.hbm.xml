@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfUsuaClieProdCDL" table="FEESC.WF_USUA_CLIE_PROD" lazy="false">
+    <id name="Id" column="ID_USUA_CLIE_PROD" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WF_USUA_CLIE_PROD</param>
+      </generator>
+    </id>
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <many-to-one class="WfClienteProdutoCDL" name="ClienteProduto" column="ID_CLIENTE_PRODUTO" />
+  </class>
+</hibernate-mapping>

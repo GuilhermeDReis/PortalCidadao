@@ -1,0 +1,20 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="doc_remessaCDL" table="SIATUBLU.DOC_ARRECADACAO_REMESSA" lazy="false">
+    <id name="Id" column="ID_DOC_ARRECADACAO_REMESSA" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_DOC_ARRECADACAO_REMESSA</param>
+      </generator>
+    </id>
+    <property name="Id_doc_origem" column="ID_DOC_ORIGEM" type="System.Int32" />
+    <property name="Numero_controle" column="NUMERO_CONTROLE" type="System.String" />
+    <property name="Valor_titulo" column="VALOR_TITULO" type="System.String" />
+    <property name="Valor_titulo_reais" column="VALOR_TITULO_REAIS" type="System.Double" />
+    <property name="Data_emissao" column="DATA_EMISSAO" type="System.DateTime" />
+    <property name="Id_pessoa" column="ID_PESSOA" type="System.Int32" />
+    <property name="Numero_documento_boleto" column="NUMERO_DOCUMENTO_BOLETO" type="System.String" />
+    <property name="Id_tributo" column="ID_TRIBUTO" type="System.Int32" />
+    <property name="Enviado" column="ENVIADO" type="System.String" />
+    <property name="Id_banco" column="ID_BANCO" type="System.Int32" />
+    <property name="Data_vencimento" column="DATA_VENCIMENTO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

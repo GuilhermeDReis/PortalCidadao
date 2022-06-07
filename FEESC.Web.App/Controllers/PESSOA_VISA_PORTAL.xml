@@ -1,0 +1,201 @@
+<dataController name="PESSOA_VISA_PORTAL" conflictDetection="overwriteChanges" 
+                label="Pessoas VISA " xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.PESSOA_VISA_PORTAL, FEESC.Web.App">
+  <commands>
+    <command id="GetSequence" type="Text" event="Inserting">
+      <text><![CDATA[select SQ_VSPEVI.NEXTVAL from dual]]></text>
+      <output>
+        <fieldOutput fieldName="ID" />
+      </output>
+    </command>
+    <command id="select" type="Text">
+      <text>
+  <![CDATA[
+select
+ PV.ID
+, PV.ID_PF_SIATU
+, formatacpf_cnpj(PF.CPF_CNPJ) CPF
+, PF.NOME NOME_PF
+, PV.ID_PJ_SIATU
+, formatacpf_cnpj(PJ.CPF_CNPJ) CNPJ
+, PJ.NOME EMPRESA
+, PV.ID_ATIV_CBO  
+, SEC_IAC.DESCRICAO PROFISSAO
+, PV.ID_PAIS
+, P_IP.DESCRICAO PAIS
+, PV.ID_MUNICIPIO
+, M_IM.DESCRICAO MUNICIPIO
+, PV.GRAU_INSTRUCAO
+, PV.CELULAR
+, PV.FONE
+, PV.PASSUI_CURSO_AREA 
+, PV.PASSUI_CURSO_AREA PASSUI_CURSO_AREA_GRID
+, PV.TOT_ANOS_RAMO_ALI
+, PV.TOT_ANOS_RAMO_ALI TOT_ANOS_RAMO_ALI_GRID
+, PV.INFOR_RADIO_REVISTA
+, PV.INFOR_RADIO_REVISTA INFOR_RADIO_REVISTA_GRID 
+, PV.EXERCEU_OUTRA_ATIV
+, PV.EXERCEU_OUTRA_ATIV EXERCEU_OUTRA_ATIV_GRID 
+from VS_PESSOA_VISA PV
+
+INNER join SIATUBLU.PESSOA PF on PF.ID_PESSOA = PV.ID_PF_SIATU
+INNER join SIATUBLU.PESSOA PJ on PJ.ID_PESSOA = PV.ID_PJ_SIATU
+INNER join SIATUBLU.ATIVIDADE_ECONOMICA_CBO SEC_IAC on SEC_IAC.ID_ATIVIDADE_ECONOMICA_CBO = PV.ID_ATIV_CBO
+LEFT join VS_PAISES P_IP on P_IP.ID = PV.ID_PAIS
+left join SIATUBLU.MUNICIPIO M_IM on M_IM.ID_MUNICIPIO = PV.ID_MUNICIPIO
+
+]]></text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="CPF" label="CPF" type="String" readOnly="false" maskType="Number" mask="99999999999" />
+    <field name="NOME_PF" label="Pessoa" type="String" readOnly="true" />    
+    <field name="ID_PF_SIATU" label="Pessoa" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="VI_PESSOA_FISICA_SIATU"  />
+    </field>
+    <field name="CNPJ" label="CNPJ" type="String" readOnly="false" maskType="Number" mask="99999999999999" />
+    <field name="EMPRESA" label="Empresa" type="String" readOnly="false" />
+    <field name="ID_PJ_SIATU" label="Empresa" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="VI_PESSOA_SIATU" />
+    </field>
+    <field name="PROFISSAO" label="Profissão" type="String" readOnly="true" />    
+    <field name="ID_ATIV_CBO" label="Profissão" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="SIATUBLU.ATIVIDADE_ECONOMICA_CBO" />
+    </field>
+    <field name="PAIS" label="Nacionalidade" type="String" readOnly="true" />
+    <field name="ID_PAIS" label="Nacionalidade" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="PAISES" />
+    </field>
+    <field name="MUNICIPIO" label="Naturalidade" type="String" readOnly="true" />
+    <field name="ID_MUNICIPIO" label="Naturalidade" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="MUNICIPIO" />
+    </field>
+    <field name="GRAU_INSTRUCAO" label="Grau Instrução" type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="Sem instrução" />
+        <item value="1" text="1º Grau incompleto"/>
+        <item value="2" text="1º Grau"/>
+        <item value="3" text="2º Grau"/>
+        <item value="4" text="2ºTécnico"/>
+        <item value="5" text="Superior"/>
+        <item value="6" text="Pós-Graduação"/>
+      </items>
+    </field>
+    <field name="CELULAR" label="Celular" type="String" allowNulls="true" />
+    <field name="FONE" label="Telefone Comercial" type="String" allowNulls="true" />
+    <field name="PASSUI_CURSO_AREA" label="Possui curso na área" type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+    <field name="PASSUI_CURSO_AREA_GRID" label="curso área" type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+    <field name="TOT_ANOS_RAMO_ALI" label="Tempo total em anos de atuação no ramo de alimentação" type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="0-2"/>
+        <item value="1" text="2-4"/>
+        <item value="2" text="4-6"/>
+        <item value="3" text="6-8"/>
+        <item value="4" text="8-10"/>
+        <item value="5" text="10-15"/>
+        <item value="6" text="15-20"/>
+        <item value="7" text="20-25"/>
+        <item value="8" text="25-30"/>
+      </items>
+    </field>
+    <field name="TOT_ANOS_RAMO_ALI_GRID" label="Tempo total..." type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="0-2"/>
+        <item value="1" text="2-4"/>
+        <item value="2" text="4-6"/>
+        <item value="3" text="6-8"/>
+        <item value="4" text="8-10"/>
+        <item value="5" text="10-15"/>        
+        <item value="6" text="15-20"/>
+        <item value="7" text="20-25"/>
+        <item value="8" text="25-30"/>
+      </items>
+    </field>
+    <field name="INFOR_RADIO_REVISTA" label="Costuma se informar através de rádio, tv, jornais, revistas, ou internet sobre assuntos relacionados com a área de alimentação?" type="Int32" allowNulls="true">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+    <field name="INFOR_RADIO_REVISTA_GRID" label="Costuma se info..." type="Int32" allowNulls="true">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+    <field name="EXERCEU_OUTRA_ATIV" label="Já exerceu outra atividade profissional que nao fosse na área de alimentos?" type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+    <field name="EXERCEU_OUTRA_ATIV_GRID" label="Já exerceu outra.." type="Int32" allowNulls="false">
+      <items style="DropDownList">
+        <item value="0" text="Não" />
+        <item value="1" text="Sim" />
+      </items>
+    </field>
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Pessoas ">
+      <headerText><![CDATA[Essa é a lista de registros de Pessoas VISA ]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_ATIV_CBO" aliasFieldName="PROFISSAO" />
+        <dataField fieldName="ID_PAIS" aliasFieldName="PAIS" />
+        <dataField fieldName="ID_MUNICIPIO" aliasFieldName="MUNICIPIO" />
+        <dataField fieldName="GRAU_INSTRUCAO" />
+        <dataField fieldName="CELULAR" />
+        <dataField fieldName="FONE" />
+        <dataField fieldName="PASSUI_CURSO_AREA_GRID" />
+        <dataField fieldName="TOT_ANOS_RAMO_ALI_GRID" />
+        <dataField fieldName="INFOR_RADIO_REVISTA_GRID" />
+        <dataField fieldName="EXERCEU_OUTRA_ATIV_GRID" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Pessoas VISA ">
+      <headerText><![CDATA[Esse é o cadastro de Pessoas VISA ]]></headerText>
+      <categories>
+        <category headerText="Complemento">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PJ_SIATU" hidden="true"/>            
+            <dataField fieldName="ID_PF_SIATU" hidden="true"/>            
+            <dataField fieldName="CPF" columns="15"/>
+            <dataField fieldName="CNPJ" columns="15"/>
+            <dataField fieldName="ID_ATIV_CBO" aliasFieldName="PROFISSAO" />
+            <dataField fieldName="ID_PAIS" aliasFieldName="PAIS" />
+            <dataField fieldName="ID_MUNICIPIO" aliasFieldName="MUNICIPIO" />
+            <dataField fieldName="GRAU_INSTRUCAO" />
+            <dataField fieldName="CELULAR" columns="15" />
+            <dataField fieldName="FONE" columns="15" />
+            <dataField fieldName="PASSUI_CURSO_AREA" />
+            <dataField fieldName="TOT_ANOS_RAMO_ALI" />
+            <dataField fieldName="INFOR_RADIO_REVISTA" />
+            <dataField fieldName="EXERCEU_OUTRA_ATIV" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Select" headerText="Voltar" whenLastCommandName="Insert" commandArgument="form" />
+    </actionGroup>
+  </actions>
+</dataController>

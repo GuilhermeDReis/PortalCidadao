@@ -1,0 +1,11 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.MicroFilmagem" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="MfTpcetilCDL" table="FEESC.MF_TPCETIL" lazy="false">
+    <id name="Id" column="ID_TPCETIL" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">no_sequnce</param>
+      </generator>
+    </id>
+    <property name="Arquivo" column="ARQUIVO" type="System.String" />
+    <property name="Conteudo" column="CONTEUDO" />
+  </class>
+</hibernate-mapping>

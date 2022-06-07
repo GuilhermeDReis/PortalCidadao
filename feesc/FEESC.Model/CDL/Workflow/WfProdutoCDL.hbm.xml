@@ -1,0 +1,10 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfProdutoCDL" table="FEESC.WF_PRODUTO" lazy="false">
+	  <id name="Id" column="ID_PRODUTO">
+		  <generator class="native">
+			  <param name="sequence">FEESC.SQ_WFPROD</param>
+		  </generator>
+	  </id>
+	  <property name="Descricao" column="DESCRICAO" type="System.String" />
+  </class>
+</hibernate-mapping>

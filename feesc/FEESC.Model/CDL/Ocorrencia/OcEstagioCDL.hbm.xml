@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcEstagioCDL" table="OC_ESTAGIO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_ESTAGIO</param>
+      </generator>
+    </id>
+    <property name="Estagio" column="ESTAGIO" type="System.String" />
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Ativo" column="ATIVO" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" />
+  </class>
+</hibernate-mapping>

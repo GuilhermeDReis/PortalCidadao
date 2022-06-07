@@ -1,0 +1,329 @@
+﻿using FEESC.Framework;
+using FEESC.Model.BLL.Siatu;
+using FEESC.Model.BLL.Visa;
+using FEESC.Model.CDL.Siatu;
+using FEESC.Model.CDL.Visa;
+using System;
+using System.Drawing;
+using System.IO;
+
+namespace FEESC.Report.Visa.GuiaRecolhimento
+{
+    public partial class BoletoVISA : DevExpress.XtraReports.UI.XtraReport
+    {
+        public BoletoVISA()
+        {
+            InitializeComponent();
+        }
+
+        public const string VALORFORMATADO = "#,0.00";
+
+        ViParcRefisAbertoPessoaCDL _informacoesParcelamento;
+
+        string _cadastrosParcelamento = null;
+
+        public string CadastrosParcelamento
+        {
+            get { return _cadastrosParcelamento; }
+            set { _cadastrosParcelamento = value; }
+        }
+
+
+        string _parcelas = null;
+        public string Parcelas
+        {
+            get { return _parcelas; }
+            set { _parcelas = value; }
+        }
+
+
+        public ViParcRefisAbertoPessoaCDL InformacoesParcelamento
+        {
+            get { return _informacoesParcelamento; }
+            set { _informacoesParcelamento = value; }
+        }
+        private byte[] _imagem;
+
+        public byte[] Imagem
+        {
+            get { return _imagem; }
+            set { _imagem = value; }
+        }
+
+        public ParansBancoFichaCompCDL GetParansBancoFichaComp(TributoCDL tributo)
+        {
+            return Singleton<ParansBancoFichaCompBLL>.Instance.GetBancoTributoExercicio(tributo, DateTime.Now.Year);
+        }
+
+        public Image GetImagem()
+        {
+            if (_imagem != null)
+            {
+                System.Drawing.Image newImage;
+                MemoryStream ms = new MemoryStream(_imagem, 0, _imagem.Length);
+                ms.Write(_imagem, 0, _imagem.Length);
+                newImage = Image.FromStream(ms, true);
+                return newImage;
+            }
+            return null;
+        }
+
+        public void GeraBoleto(TributoCDL tributo, LancamentoCDL lancamento, DocArrecadacaoCDL docArrecadacao, bool ehrefis, ParcelaCDL parcela)
+        {
+            ParansBancoFichaCompCDL paransBanco;
+            TributoCDL TribParans = new TributoCDL();
+            TribParans = tributo;
+            
+            if (ehrefis)
+            {
+                xrTributo.Text = "RENOVAR BLUMENAU";
+                xrTermo.Text = "Termo: " + InformacoesParcelamento.Confissao;
+                TribParans = Singleton<TributoBLL>.Instance.SelectByKey(266);
+            }
+            else
+                xrTributo.Text = tributo.Sigla;
+
+            paransBanco = GetParansBancoFichaComp(TribParans);
+
+            xrEndereco.Visible = !ehrefis;
+
+
+            xrAgencia.Text = paransBanco.Banco.Codigo.ToString() + "-" + paransBanco.Banco.DigitoBanco.ToString();
+            xrLinhaDigitavel.Text = docArrecadacao.LinhaDigitavel.ToString();
+            xrVencimento1.Text = docArrecadacao.DataVencimento.ToString("dd/MM/yyyy");
+            xrVencimento2.Text = xrVencimento1.Text;
+            if (String.IsNullOrEmpty(paransBanco.LocalPagamento))
+            {
+                xrLocalPagamento1.Text = "PAGAR PREFERENCIALMENTE EM AGÊNCIA " + paransBanco.Banco.Sigla;
+            }
+            else if (paransBanco.Banco.Id == 3 || paransBanco.Banco.Id == 16)
+            {
+                xrLocalPagamento1.Text = paransBanco.LocalPagamento;
+            }
+            else
+            {
+                xrLocalPagamento1.Text = paransBanco.LocalPagamento;
+            }
+            xrNomeCedente.Text = paransBanco.DescricaoCedente.ToString();
+
+            if (paransBanco.AgenciaCodCedente != null)
+                xrCedente1.Text = paransBanco.Agencia.ToString() + "/" + paransBanco.AgenciaCodCedente.ToString();
+            else
+                xrCedente1.Text = paransBanco.Agencia.ToString() + "/" + paransBanco.CodCedente.ToString();
+
+            xrCedente2.Text = xrCedente1.Text;
+            xrDataProcessamento.Text = docArrecadacao.DataProcessamento.ToString("dd/MM/yyyy");
+            xrNumeroDocumento1.Text = docArrecadacao.NumeroControle.ToString();
+            xrNumeroDocumento2.Text = xrNumeroDocumento1.Text;
+
+            string nossoNumero = docArrecadacao.NumeroDocumentoBoleto.ToString();
+
+            if (paransBanco.Banco.Codigo == "104")
+            {
+                nossoNumero = nossoNumero.Substring(0, nossoNumero.Length - 1) + "-" + nossoNumero.Substring(nossoNumero.Length - 1, 1);
+            }
+
+            xrImagemBanco.Image = GetImagem();
+
+            // xrNomeBanco.Text = paransBanco.Banco.Sigla;
+            xrNossoNumero1.Text = nossoNumero;
+            xrNossoNumero2.Text = xrNossoNumero1.Text;
+            xrAceite.Text = "N";
+            xrDataDocumento1.Text = docArrecadacao.DataEmissao.ToString("dd/MM/yyyy");
+            xrCarteira.Text = paransBanco.SiglaTipoCobranca.ToString();
+            xrMoeda.Text = paransBanco.DescricaoMoeda;
+            if (paransBanco.Banco.Id == 3 || paransBanco.Banco.Id == 16)
+            {
+                xrEspecieDoc.Text = "Taxa/Tributos";
+            }
+            else
+            {
+                xrEspecieDoc.Text = paransBanco.EspecieDoc;
+            }
+            xrQuantidadeMoeda.Text = "1";
+            if (paransBanco.Banco.Id == 16)
+                xrQuantidadeMoeda.Text = "";
+
+            xrValorDocumento.Text = docArrecadacao.VlrPrincipal.ToString(VALORFORMATADO);
+            xrValorPagar1.Text = xrValorDocumento.Text;
+            xrJuros1.Text = "";
+            if (docArrecadacao.JurosPre > 0)
+                xrJuros1.Text = docArrecadacao.JurosPre.ToString(VALORFORMATADO);
+            xrMulta1.Text = "";
+            if (docArrecadacao.MultaPre > 0)
+                xrMulta1.Text = docArrecadacao.MultaPre.ToString(VALORFORMATADO);
+            xrMulta2.Text = xrMulta1.Text;
+            xrDesconto1.Text = "";
+            if (docArrecadacao.Desconto > 0)
+                xrDesconto1.Text = docArrecadacao.Desconto.ToString(VALORFORMATADO);
+            xrDesconto2.Text = xrDesconto1.Text;
+            xrValorCobrado1.Text = "";
+            if (docArrecadacao.VlrTotal > 0)
+                xrValorCobrado1.Text = docArrecadacao.VlrTotal.ToString(VALORFORMATADO);
+            //HOMOLOGAÇÃO CAIXA VALOR COBRADO EM BRANCO, PRRENCHIDO PELA CAIXA
+            xrValorCobrado2.Text = docArrecadacao.VlrTotal.ToString(VALORFORMATADO);
+            if (parcela != null)
+            {
+                xrNParcela1.Text = parcela.NroParcela.ToString();
+                xrNParcela2.Text = parcela.NroParcela.ToString();
+            }
+            else
+            {
+                xrNParcela1.Text = _parcelas;
+                xrNParcela2.Text = _parcelas;
+            }
+
+            string SacadoNome = "";
+            string SacadoEndereco = "";
+            string SacadoCPF_CNPJ = "";
+            string SacadoCadastro = "";
+            if (lancamento.Pessoa != null)
+            {
+                SacadoNome = lancamento.Pessoa.Nome.ToString();
+                if (lancamento.Pessoa.EnderecoFisico != null)
+                    SacadoEndereco = lancamento.Pessoa.EnderecoFisico.ToString();
+                else
+                    SacadoEndereco = lancamento.Pessoa.EnderecoCorrespondencia.ToString();
+                SacadoCPF_CNPJ = lancamento.Pessoa.CpfCnpj.ToString();
+                if (lancamento.Pessoa.Cmc != null)
+                    SacadoCadastro = lancamento.Pessoa.Cmc.ToString();
+            }
+            else if (lancamento.Imovel != null)
+            {
+                ViPessoaTodasCDL Pessoa = Singleton<ViPessoaTodasBLL>.Instance.SelectByKey(lancamento.Imovel.IdPessoaProprietDireito);
+                SacadoNome = Pessoa.Nome.ToString();
+                if (Pessoa.EnderecoFisico != null)
+                    SacadoEndereco = Pessoa.EnderecoFisico.ToString();
+                else
+                    SacadoEndereco = Pessoa.EnderecoCorrespondencia.ToString();
+                SacadoCPF_CNPJ = Pessoa.CpfCnpjFormatado.ToString();
+
+                if (Pessoa.Cmc != null)
+                    SacadoCadastro = Pessoa.Cmc.ToString();
+
+                if (CadastrosParcelamento != null)
+                    SacadoCadastro = CadastrosParcelamento;
+            }
+
+            xrSacado1.Text = string.Concat(SacadoNome, "-", SacadoCPF_CNPJ);
+            xrSacado2.Text = xrSacado1.Text;
+            xrEndereco.Text = SacadoEndereco;
+            xrCPF_CNPJ.Text = SacadoCPF_CNPJ;
+            xrCadastro.Text = SacadoCadastro;
+
+            if (paransBanco.Banco.Id == 3 || paransBanco.Banco.Id == 16 || paransBanco.Banco.Id.Equals(193))
+            {
+                xrInstrucoes1.Text = paransBanco.InstrucaoGuia.ToString();// instrucoesPMB;
+                xrLabel45.Text = "Instruções(Texto de Responsabilidade do Beneficiário):";
+            }
+            else
+            {
+                xrInstrucoes1.Text = paransBanco.InstrucaoGuia.ToString();
+            }
+            string strTipoProcesso = "";
+
+            if ((lancamento.Tributo.Id != 247)/*multa visa */ && (lancamento.Tributo.Id != 26) && (lancamento.Tributo.Id != 21) /* Taxas diverças */ ) /* ISS Prodam */
+            {
+                if (lancamento.Tributo.Id == 3 || paransBanco.Banco.Id == 16)
+                {
+                    xrInstrucoes2.Text = " Contribuinte : " + SacadoNome.ToString() +
+                                                    "\r\n" +
+                                                    "Lançamento referente : " + lancamento.Tributo.Descricao.ToString() + " - " + lancamento.Exercicio.ToString();
+                }
+                else
+                    // if ((lancamento.Tributo.Id != 247)/*multa visa */ && (lancamento.Tributo.Id != 26)) /* ISS Prodam */
+                    if (lancamento.Tributo.Id == 89)
+                    {
+                        AlvaraSanitarioCDL alvara = Singleton<AlvaraSanitarioLancamentoBLL>.Instance.GetLancamentoAlvara(lancamento.Id);
+                        LicencaTransporteCDL licenca = Singleton<AlvaraSanitarioLancamentoBLL>.Instance.GetLancamentoLicenca(lancamento.Id);
+                        if (alvara != null)
+                        {
+                            if (alvara.TipoProcesso != null)
+                                strTipoProcesso = alvara.TipoProcesso.Nome.ToString();
+                        }
+                        else
+                        {
+                            if (licenca != null)
+                            {
+                                if (licenca.TipoProcesso != null)
+                                    strTipoProcesso = licenca.TipoProcesso.Nome.ToString();
+                            }
+                        }
+
+                        if (lancamento.Processo != null)
+                        {
+                            xrInstrucoes2.Text = "Relativo ao processo: " +
+                                                    lancamento.Processo.Numero.ToString() + "/" +
+                                                    lancamento.Processo.Exercicio.ToString() +
+                                                     "\r\n" +
+                                                    strTipoProcesso +
+                                                    " - " + SacadoNome.ToString() +
+                                                    "\r\n" +
+                                                    "Lançamento referente : " + lancamento.Tributo.Descricao.ToString() + " - " + lancamento.Exercicio.ToString();
+                        }
+                    }
+
+                    else if (lancamento.Multa != null)
+                    {
+                        xrInstrucoes2.Text = "Relativo a multa: " +
+                                                   lancamento.Multa.NumeroMulta.ToString() + "/" +
+                                                   lancamento.Multa.Exercicio.ToString() +
+                                                    "\r\n" +
+                                                   " - " + SacadoNome.ToString() +
+                                                   "\r\n" +
+                                                   "Lançamento referente : " + lancamento.Tributo.Descricao.ToString() + " - " + lancamento.Exercicio.ToString();
+
+                    }
+            }
+
+            else if (lancamento.IfIssDoc != null)
+            {
+
+                if (lancamento.IfIssDoc.IfDesDif != null)
+                {
+
+                    xrInstrucoes2.Text = "Relativo ao Número da Declaração: " +
+                                               lancamento.IfIssDoc.IfDesDif.NumeroDeclaracao.ToString() +
+                                                "\r\n;" +
+                                               " - Mês de Referência: " + lancamento.IfIssDoc.IfDesDif.MesReferencia.ToString() +
+                                               "\r\n" +
+                                               " - Ano de Referência: " + lancamento.IfIssDoc.IfDesDif.AnoReferencia.ToString();
+
+
+                    if (docArrecadacao.CorrecaoPre > 0)
+                    {
+                        xrInstrucoes2.Text = xrInstrucoes2.Text + "<br/> &nbsp; Observação ao Contribuinte: Valor do Documento emitido com correção de R$ " + docArrecadacao.CorrecaoPre.ToString(VALORFORMATADO);
+                    }
+
+                }
+            }
+            else
+            {
+                xrInstrucoes2.Text = " Contribuinte : " + SacadoNome.ToString() +
+                                                "\r\n" +
+                                                "Lançamento referente : " + lancamento.Tributo.Descricao.ToString() + " - " + lancamento.Exercicio.ToString();
+            }
+
+            if (lancamento.Tributo.Id == 21)
+            {
+                if (lancamento.Processo != null)
+                {
+                    xrInstrucoes2.Text = "Relativo ao processo: " +
+                                            lancamento.Processo.Numero.ToString() + "/" +
+                                            lancamento.Processo.Exercicio.ToString() +
+                                             "\r\n" +
+                                            strTipoProcesso +
+                                            " - " + lancamento.Pessoa.Nome.ToString() +
+                                            "\r\n" +
+                                            "Lançamento referente : " + lancamento.Tributo.Descricao.ToString() + " - " + lancamento.Exercicio.ToString();
+                }
+            }
+            xrCodigoBarras.Text = docArrecadacao.CodigoBarrasSemDv.ToString();
+        }
+
+        private void xrImagemBanco_BeforePrint(object sender, System.Drawing.Printing.PrintEventArgs e)
+        {
+
+        }
+    }
+}

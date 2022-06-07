@@ -1,0 +1,15 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscIndicadorCDL" table="FEESC.BSC_INDICADOR" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_INDICADOR</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Valor" column="VALOR" type="System.Double" />
+    <property name="Peso" column="PESO" type="System.Double" />
+    <property name="Dataindicador" column="DATA_INDICADOR" type="System.DateTime" />
+    <property name="Situacao" column="SITUACAO" type="System.Double" />
+    <property name="Nivel" column="NIVEL" type="System.Int32" />
+  </class>
+</hibernate-mapping>

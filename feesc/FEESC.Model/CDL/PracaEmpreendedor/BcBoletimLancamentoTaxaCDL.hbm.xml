@@ -1,0 +1,17 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.PracaEmpreendedor" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BcBoletimLancamentoTaxaCDL" table="FEESC.BC_BOLETIM_LANCAMENTO_TAXA" lazy="false">
+    <id name="Id" column="ID_BOLETIM_LANCAMENTO_TAXA" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_BC_BOLETIM_LANCAMENTO_TAXA</param>
+      </generator>
+    </id>
+
+    <property name="IdBoletimInformacao" column="ID_BOLETIM_INFORMACAO" type="System.Int32" />
+    <property name="IdPessoaPjContribuinte" column="ID_PESSOA_PJ_CONTRIBUINTE" type="System.Int32" />
+    <property name="IdLancamento" column="ID_LANCAMENTO" type="System.Int32" />
+    <property name="IdTaxa" column="ID_TAXA" type="System.Int32" />
+    <property name="IdTributo" column="ID_TRIBUTO" type="System.Int32" />
+    <property name="DataCriacao" column="DATA_CRIACAO" type="System.DateTime" />
+
+  </class>
+</hibernate-mapping>

@@ -1,0 +1,2962 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3B5DECD2-6E20-4334-A775-D8E3BA7D5828}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FEESC.Web.App</RootNamespace>
+    <AssemblyName>FEESC.Web.App</AssemblyName>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ActiproSoftware.SyntaxEditor.Addons.DotNet.Net20, Version=4.0.283.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Program Files (x86)\Microsoft Visual Studio 12.0\Blend\ActiproSoftware.SyntaxEditor.Addons.DotNet.Net20.dll</HintPath>
+    </Reference>
+    <Reference Include="AjaxControlToolkit, Version=3.0.30930.28736, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="Aquarium, Version=1.0.5714.28896, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Aquarium.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.DynamicProxy, Version=1.1.5.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Castle.DynamicProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="CodigoDeBarras, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\CodigoDeBarras.dll</HintPath>
+    </Reference>
+    <Reference Include="Coolite.Ext.Web, Version=0.8.1.2802, Culture=neutral, PublicKeyToken=f58c952e9aa5b80a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Coolite.Ext.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="Coolite.Utilities, Version=1.0.0.2800, Culture=neutral, PublicKeyToken=f06596a209371c29, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Coolite.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.CodeParser.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.DataAccess.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Office.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Program Files (x86)\DevExpress 15.2\Components\Bin\Framework\DevExpress.RichEdit.v15.2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Program Files (x86)\DevExpress 15.2\Components\Bin\Framework\DevExpress.Utils.v15.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxScheduler.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxThemes.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Xpo.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2.Extensions, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPivotGrid.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Extensions, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v15.2.Web, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraRichEdit.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraVerticalGrid.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="FEESC.Componentes, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Componentes.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.BLL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.BLL.XmlSerializers, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.BLL.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Cartografia, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.Cartografia.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CDL, Version=1.6.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.CDL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.CooliteTool, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.CooliteTool.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DAL, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.DynamicFactory, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.DynamicFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.Framework.Web, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.Framework.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="FEESC.PadroesProjeto, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\FEESC.PadroesProjeto.dll</HintPath>
+    </Reference>
+    <Reference Include="GoogleMap">
+      <HintPath>..\releases_oficiais\GoogleMap.dll</HintPath>
+    </Reference>
+    <Reference Include="Iesi.Collections, Version=1.0.1.0, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Iesi.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="LinFu.DynamicProxy, Version=1.0.4.18998, Culture=neutral, PublicKeyToken=62a6874124340d6e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\LinFu.DynamicProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=1b44e1d426115821, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate, Version=3.0.0.4000, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\NHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate.ByteCode.LinFu, Version=3.0.0.4000, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\NHibernate.ByteCode.LinFu.dll</HintPath>
+    </Reference>
+    <Reference Include="OlapReportBLL">
+      <HintPath>..\releases_oficiais\OlapReportBLL.dll</HintPath>
+    </Reference>
+    <Reference Include="OlapReportCDL">
+      <HintPath>..\releases_oficiais\OlapReportCDL.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.OracleClient">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Design">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Design">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\WINDOWS\assembly\GAC_MSIL\System.Web.DynamicData\3.5.0.0__31bf3856ad364e35\System.Web.DynamicData.dll</HintPath>
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Extensions.Design" />
+    <Reference Include="System.Windows.Forms">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Configuration">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.EnterpriseServices">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Mobile">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UCrypt.vb, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\releases_oficiais\UCrypt.vb.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AcessoContribuinteContador.aspx" />
+    <Content Include="BemVindo.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="AlterarSenha.aspx" />
+    <Content Include="Images\AcessoContadores.jpg" />
+    <Content Include="Images\alerta.png" />
+    <Content Include="Images\AVISO_VISA_DEZ17.png" />
+    <Content Include="Images\bradesco.jpg" />
+    <Content Include="Javascript\JSUtils.js" />
+    <Content Include="Manual\DownloadManualFAEMA.aspx" />
+    <Content Include="menu_portal.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="PageLogin.aspx" />
+    <Content Include="Pages\Administrativo\CadGrupoUsuarios.aspx" />
+    <Content Include="Pages\Administrativo\CadUsuarioGrupoUsuario.aspx" />
+    <Content Include="Pages\Administrativo\CadUsuariosVisa.aspx" />
+    <Content Include="Pages\Alvaras\ImpressaoTaxasISS.aspx" />
+    <Content Include="Pages\FAEMA\AlterarParametrosProcesso.aspx" />
+    <Content Include="Pages\FAEMA\Aviso.aspx" />
+    <Content Include="Pages\FAEMA\DadosProcessoFAEMA.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\Licenca.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\AreaUtilizada.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\RecAreaDegradada.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\SelecaoClassificacao.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\DetalhesProcesso.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\InformacoesAdicionais.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\SelecaoFinalidades.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\SelecaoImovelRequerente.aspx" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\SelecaoTipoProcesso.aspx" />
+    <Content Include="Pages\FAEMA\RelacaoDocumentacaoProcesso.aspx" />
+    <Content Include="Pages\FAEMA\SolicitaProrrogacaoPrazo.aspx" />
+    <Content Include="Pages\FAEMA\ViewArqPDF.aspx" />
+    <Content Include="Pages\FAEMA\ViewArquivoPDF.aspx" />
+    <Content Include="Pages\IssOnline\IssOnline.aspx" />
+    <Content Include="Pages\ITBI\Documentos.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\DownloadRelatorioComprovacaoBicim.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\DownloadRelatorioConsulta.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\EmissaoDeTaxaBicim.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\LiberacaoConsultaBicim.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\DownloadBoletoBaixa.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorBaixa.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorDocumentosBaixa.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCAtividadesEconomicas.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContador.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContribuinte.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEndereco.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEscolhaTipoBaixa.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCLocalizarContribuinte.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorVisualizarBoletim.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarAtividadesEconomicas.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarContador.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarEndereco.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarInformacoesBasicas.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarSocios.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\LiberarNovaConsulta.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEnderecoCorrespondencia.ascx" />
+    <Content Include="Pages\Refixo\RefixoQuestionario.aspx" />
+    <Content Include="Pages\iptu\2017\ConsultarLancamentos.aspx" />
+    <Content Include="Pages\Siatu\CND\EmissaoCNDITBIRenovar.aspx" />
+    <Content Include="Pages\Siatu\CND\EmissaoCNDTeste.aspx" />
+    <Content Include="Pages\Siatu\ConsultaEmpresa.aspx" />
+    <Content Include="Pages\Siatu\EmissaoGuiasAtualizadas\GuiasAtualizadas.aspx" />
+    <Content Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoNaoDividaAtiva.aspx" />
+    <Content Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoDividaAtiva.aspx" />
+    <Content Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDoExercicio.aspx" />
+    <Content Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDividaAtiva.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\ConfirmacaoAlvara\ConfirmaAlvara.aspx" />
+    <Content Include="Pages\PoliciaMilitar\AmigosDoBatalhao\Apresentacao.aspx" />
+    <Content Include="Pages\PoliciaMilitar\AmigosDoBatalhao\EmissaoContribuicaoBatalhao.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\DownloadDocumentoAnexo.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedor.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorConsulta.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\PracaEmpreendedorDocumentos.aspx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCadastroInfoBasico.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCNAEs.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpContador.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEndereco.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpNrConsultaViabilidade.ascx" />
+    <Content Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpSocios.ascx" />
+    <Content Include="Pages\Procon\EmissaoTaxaProcon.aspx" />
+    <Content Include="Pages\Procon\ImpressaoTaxasPROCON.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelaIssHomologado.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelasDA.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasRenovarBlumenau.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasTaxa.aspx" />
+    <Content Include="Pages\Siatu\CND\EmissaoBoletoDelphi\ImprimeBoletoDelphi.aspx" />
+    <Content Include="Pages\Siatu\Relatorios\DeclaracaoQuitacaoITBI.aspx" />
+    <Content Include="Pages\Siatu\Relatorios\VerificadorAssinaturaDigital.aspx" />
+    <Content Include="Pages\Siatu\Renovar\Renovar2019.aspx" />
+    <Content Include="Pages\Siatu\Renovar\Renovar2017.aspx" />
+    <Content Include="Pages\Siatu\Renovar\Renovar2021.aspx" />
+    <Content Include="Pages\Siatu\Renovar\RenovarOffline.aspx" />
+    <Content Include="Pages\testeEnvioEmailProcAtrasado.aspx" />
+    <Content Include="Pages\testeImpMultAlv.aspx" />
+    <Content Include="Pages\ViewPDF.aspx" />
+    <Content Include="Pages\Visa\AlvaraSanitario.aspx" />
+    <Content Include="Pages\Visa\Aviso.aspx" />
+    <Content Include="Pages\Visa\DownloadEnvioEmailAnexo.aspx" />
+    <Content Include="Pages\Visa\MultImpressaoItens.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraFinalizacao.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitarioSelecao.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\Atos.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\BaixaTecnico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ClasseProduto.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ConfirmacaoAlvara\ConfirmaAlvaraSanit.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivo.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivoDownload.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\Imovel.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoAtiv.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoTecnico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcAlvaraInicial.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarAlvara.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarTecnico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcIncTecnico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcRevalidar.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcSegundaVia.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\Tecnico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\UserControls\AndamentoProcessoVisa.ascx" />
+    <Content Include="Pages\Visa\Peticoes\ConfirmaProcesso\ConfirmaProcesso.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\Atos.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\BaixaLicenca.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\ConclusaoLicenca.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\InformacoesVeiculo.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\Licenca.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaSelecao.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporteSelecao.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\RevalidarLicenca.aspx" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\SegundaViaLicen.aspx" />
+    <Content Include="Pages\Visa\Peticoes\ConfirmaProcesso\MultImpressaoItens.aspx" />
+    <Content Include="Pages\Visa\Relatorio\FormularioPeticaoBaixaRt.aspx" />
+    <Content Include="Pages\Visa\Relatorio\FormularioPeticaoIncRt.aspx" />
+    <Content Include="Pages\Visa\Relatorio\FormularioPeticaoLT.aspx" />
+    <Content Include="Pages\Visa\UserControls\UcLogProcesso.ascx" />
+    <Content Include="Pages\Visa\UserControls\UserControlHistoricoEnvioEmail.ascx" />
+    <Content Include="Pages\Visa\VisualizarDoc.aspx" />
+    <None Include="Service References\AnaliseDocumentosVisa\AnaliseDocumentos.disco" />
+    <None Include="Service References\AnaliseDocumentosVisa\configuration91.svcinfo" />
+    <None Include="Service References\AnaliseDocumentosVisa\configuration.svcinfo" />
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.AnaliseDocumentacao.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.ArquivoDocumentoProcesso.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.AtoGenerico.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.AtosUniversal.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.ContatoPessoa.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.DadosProcesso.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.DocumentoProcesso.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.ResponsavelTec.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.RetornaArquivoResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.RetornaProcessosComAnalisesResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\AnaliseDocumentosVisa\FEESC.Web.App.AnaliseDocumentosVisa.VsDocProcessoCDL.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Service References\AnaliseDocumentosVisa\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\ServicoRespostaRegin\configuration91.svcinfo" />
+    <None Include="Service References\ServicoRespostaRegin\configuration.svcinfo" />
+    <None Include="Service References\ServicoRespostaRegin\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Service References\WsEmailLocal\FEESC.Web.App.WsEmailLocal.ConsultarEnvioEmailResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmailLocal\FEESC.Web.App.WsEmailLocal.EnviarEmailResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmailLocal\FEESC.Web.App.WsEmailLocal.RetornoConsultaEnvioEmail.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmailLocal\FEESC.Web.App.WsEmailLocal.RetornoEnvioEmail.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Service References\WsEmailLocal\ServiceEnviarEmail.wsdl" />
+    <None Include="Service References\WsEmail\configuration91.svcinfo" />
+    <None Include="Service References\WsEmail\configuration.svcinfo" />
+    <None Include="Service References\WsEmailLocal\ServiceEnviarEmail.disco" />
+    <None Include="Service References\WsEmailLocal\configuration91.svcinfo" />
+    <None Include="Service References\WsEmailLocal\configuration.svcinfo" />
+    <None Include="Service References\WsEmailLocal\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Service References\WsEmail\FEESC.Web.App.WsEmail.ConsultarEnvioEmailResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmail\FEESC.Web.App.WsEmail.EnviarEmailResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmail\FEESC.Web.App.WsEmail.RetornoConsultaEnvioEmail.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Service References\WsEmail\FEESC.Web.App.WsEmail.RetornoEnvioEmail.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Service References\WsEmail\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Services\DataControllerService.asmx" />
+    <Content Include="SolicitacaoAcesso.aspx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupMetrica.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupPerspectiva.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupResponsavel.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupSetor.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupSituacao.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupTipoFrequencia.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcLookupUnidadeMedida.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcSelecaoFrequenciaIndicador.ascx" />
+    <Content Include="UserControl\BSC\Selecao\UcSelecaoIndicadores.ascx" />
+    <Content Include="UserControl\Cartografia\Avaliacao\UcHistoricoAvaliacaoInterferencia.ascx" />
+    <Content Include="UserControl\Cartografia\Display\DisplayCategoriaLote.ascx" />
+    <Content Include="UserControl\Cartografia\Display\DisplayOcorrenciaAnalise.ascx" />
+    <Content Include="UserControl\Cartografia\Integração\UcOpcaoIntegracaoSecretariasConstruir.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoConsultaEstabelecer.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Consultas\Estabelecer\UcSelecaoSefaz.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Consultas\UcInformarNumeroConsulta.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\DPV\UcSelecaoGabaritoRua.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Historico\UcHistoricoAvaliacaoSEFAZ.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Historico\UcSelecaoOcorrenciaAvaliacaoInter.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\Interferencia\UcSelecaoInterferenciaConsulta.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\SelecaoConsulta.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\SelecaoConsultaInterferencia.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\SelecaoGabaritoRua.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\SelecaoZonaCategoria.ascx" />
+    <Content Include="UserControl\Cartografia\Selecao\UcSelecaoZoneamento.ascx" />
+    <Content Include="UserControl\Faema\Cadastro\Fiscalizacao\Questionario.ascx" />
+    <Content Include="UserControl\Faema\ImovelProcessos.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\DocumentosFisicosProcesso.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\FormFactory.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\SelecionaConsema.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\TipoLicenciamento.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcCadastroTipoEmpreendimento.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcLicencaOnline.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcNumeroConsulta.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcNumeroLicenca.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcSolicitacaoNovaERegularizacao.ascx" />
+    <Content Include="UserControl\Faema\Selecao\LicenciamentoAmbiental\UcTipoSolicitacaoProcesso.ascx" />
+    <Content Include="UserControl\Faema\Selecao\SelecaoConsema.ascx" />
+    <Content Include="UserControl\Faema\Selecao\UcNovasSolicitacoes.ascx" />
+    <Content Include="UserControl\Faema\Selecao\UcSelecaoQuestao.ascx" />
+    <Content Include="UserControl\Faema\Selecao\UploadArquivosFaema.ascx" />
+    <Content Include="UserControl\Generico\Display\UcPopupMensagem.ascx" />
+    <Content Include="UserControl\Generico\Download\UcReportToPDF.ascx" />
+    <Content Include="UserControl\Generico\Formularios\FormFactory.ascx" />
+    <Content Include="UserControl\Generico\Imagem\GridImagens.ascx" />
+    <Content Include="UserControl\Generico\Imagem\PopupEnvioArquivos.ascx" />
+    <Content Include="UserControl\Generico\Menu\Menu.ascx" />
+    <Content Include="UserControl\IFe\Display\ListadeMensagens.ascx" />
+    <Content Include="UserControl\IFe\Selecao\UcSelecaoCnaeXListaServicos.ascx" />
+    <Content Include="UserControl\IFe\UcSelecaoPessoa.ascx" />
+    <Content Include="UserControl\IFe\Upload\InfDeclaracaoDIF.ascx" />
+    <Content Include="UserControl\Siatu\Display\UcCampoArquivo.ascx" />
+    <Content Include="UserControl\Siatu\Display\UcRowDeRuas.ascx" />
+    <Content Include="UserControl\Siatu\EmissaoTaxa\ConsultaViabilidade\UcEmiteTaxaConsultaViabilidade.ascx" />
+    <Content Include="UserControl\Siatu\Pesquisa\UcPesquisaImovelSIATU.ascx" />
+    <Content Include="UserControl\Siatu\Pesquisa\UcPesquisaPessoa.ascx" />
+    <Content Include="UserControl\Siatu\Pesquisa\UcPesquisaPessoaFAEMA.ascx" />
+    <Content Include="UserControl\Siatu\Pesquisa\UcSelecaoPessoa.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\SelecaoArquivos.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcEndereco.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcLookupImovel.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcLookupProcesso.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcPessoa.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoLancamentoCarneIPTU.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoLancamentoCarneISS.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoLancamentosDA.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoLancamentoTaxaDiversas.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoParcela.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoParcelamentosDA.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoParcelaRefis.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoParcRefisAberto.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoPessoa.ascx" />
+    <Content Include="UserControl\Siatu\Selecao\UcSelecaoTributo.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcLookupAto.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcLookupPostoSaude.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcLookupPostoSaudeColaborador.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcLookupReceitaTipo.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcLookupSelecaoAlvara.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcSelecaoAto.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcSelecaoLiberacaoReceitaTipo.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcSelecaoPostoSaudeColaborador.ascx" />
+    <Content Include="UserControl\Visa\Selecao\UcSelecaoReceitaTipo.ascx" />
+    <Content Include="Help\Manual Portal do Cidadão - Vigilância Sanitária PDF.rar" />
+    <Content Include="Manual\ManualDoUsuario.pdf" />
+    <Content Include="Pages\FAEMA\RecursosNaturais\RecursosNaturaisMaster.master" />
+    <Content Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.master" />
+    <Content Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporte.master" />
+    <None Include="Service References\AnaliseDocumentosVisa\AnaliseDocumentos.wsdl" />
+    <None Include="Service References\ServicoRespostaRegin\RecebeDadosService.wsdl" />
+    <None Include="Service References\WsEmail\ServiceEnviarEmail.wsdl" />
+    <None Include="Web References\RefixoLoginController\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\RefixoLoginController\Token.wsdl" />
+    <None Include="Web References\WSAlvara\alvara.wsdl" />
+    <Content Include="Utils\Tooltip.css" />
+    <Content Include="Web References\WSAlvara\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </Content>
+    <None Include="Web References\WSDebitoPessoaProdam\ConsultaDebito.disco" />
+    <None Include="Web References\WSAlvara\alvara.disco" />
+    <Content Include="Web References\WSServicoRelatorioConsulta\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </Content>
+    <None Include="Web References\WSServicoRelatorioConsulta\ServicoRelatorioConsulta.disco" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="web.sitemap" />
+    <None Include="Web References\WSServicoRelatorioConsulta\ServicoRelatorioConsulta.wsdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AcessoContribuinteContador.aspx.cs">
+      <DependentUpon>AcessoContribuinteContador.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AcessoContribuinteContador.aspx.designer.cs">
+      <DependentUpon>AcessoContribuinteContador.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AlterarSenhaNovo.aspx.cs">
+      <DependentUpon>AlterarSenhaNovo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AlterarSenhaNovo.aspx.designer.cs">
+      <DependentUpon>AlterarSenhaNovo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Code\UserManagerPortal.cs" />
+    <Compile Include="App_Code\PessoaLogada.cs" />
+    <Compile Include="Bradesco\BradescoBoleto.cs" />
+    <Compile Include="Bradesco\RetornoRegistroBradesco.cs" />
+    <Compile Include="ControllersCode\ALVARA_LICENCA_VENCIMENTO_PROXIMO.cs" />
+    <Compile Include="ControllersCode\CAD_PESSOA.cs" />
+    <Compile Include="ControllersCode\LANCAMENTOS_VENCIMENTO_PROXIMO.cs" />
+    <Compile Include="ControllersCode\QUESTIONARIOS_ATO.cs" />
+    <Compile Include="ControllersCode\VI_PARCELA_PARCELAMENTO.cs" />
+    <Compile Include="ControllersCode\HISTORICO_PROCESSO.cs" />
+    <Compile Include="ControllersCode\VI_ALVARA_LICENCA.cs" />
+    <Compile Include="ControllersCode\VI_DOCUMENTOS.cs" />
+    <Compile Include="ControllersCode\VI_LANCAMENTO_TODOS.cs" />
+    <Compile Include="ControllersCode\DES_ATIV_CNAE.cs" />
+    <Compile Include="ControllersCode\DES_PESSOA.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ControllersCode\IF_DES_DIF.cs" />
+    <Compile Include="ControllersCode\VI_PESSOA_PRODAM_ATIV_SERV.cs" />
+    <Compile Include="Controls\SelecionaClasseProdutosEmpresa.ascx.cs">
+      <DependentUpon>SelecionaClasseProdutosEmpresa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controls\SelecionaClasseProdutosEmpresa.ascx.designer.cs">
+      <DependentUpon>SelecionaClasseProdutosEmpresa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="BemVindo.aspx.cs">
+      <DependentUpon>BemVindo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BemVindo.aspx.designer.cs">
+      <DependentUpon>BemVindo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DividasTributarias.master.cs">
+      <DependentUpon>DividasTributarias.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DividasTributarias.master.designer.cs">
+      <DependentUpon>DividasTributarias.master</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EsqueciSenha.aspx.cs">
+      <DependentUpon>EsqueciSenha.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EsqueciSenha.aspx.designer.cs">
+      <DependentUpon>EsqueciSenha.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Manual\DownloadManualFAEMA.aspx.cs">
+      <DependentUpon>DownloadManualFAEMA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Manual\DownloadManualFAEMA.aspx.designer.cs">
+      <DependentUpon>DownloadManualFAEMA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NHibernateModule.cs" />
+    <Compile Include="PageLoginHub.aspx.cs">
+      <DependentUpon>PageLoginHub.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PageLoginHub.aspx.designer.cs">
+      <DependentUpon>PageLoginHub.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PageLoginNovo.aspx.cs">
+      <DependentUpon>PageLoginNovo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PageLoginNovo.aspx.designer.cs">
+      <DependentUpon>PageLoginNovo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadGrupoUsuarios.aspx.cs">
+      <DependentUpon>CadGrupoUsuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadGrupoUsuarios.aspx.designer.cs">
+      <DependentUpon>CadGrupoUsuarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadUsuarioGrupoUsuario.aspx.cs">
+      <DependentUpon>CadUsuarioGrupoUsuario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadUsuarioGrupoUsuario.aspx.designer.cs">
+      <DependentUpon>CadUsuarioGrupoUsuario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadUsuariosVisa.aspx.cs">
+      <DependentUpon>CadUsuariosVisa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Administrativo\CadUsuariosVisa.aspx.designer.cs">
+      <DependentUpon>CadUsuariosVisa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\AlteracaoEndereco.aspx.cs">
+      <DependentUpon>AlteracaoEndereco.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\AlteracaoEndereco.aspx.designer.cs">
+      <DependentUpon>AlteracaoEndereco.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Alvaras\ImpressaoTaxasISS.aspx.cs">
+      <DependentUpon>ImpressaoTaxasISS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Alvaras\ImpressaoTaxasISS.aspx.designer.cs">
+      <DependentUpon>ImpressaoTaxasISS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AbrirProcessoComplementar.aspx.cs">
+      <DependentUpon>AbrirProcessoComplementar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AbrirProcessoComplementar.aspx.designer.cs">
+      <DependentUpon>AbrirProcessoComplementar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Alvaras\Alvara.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Pages\Alvaras\Alvara.Designer.cs">
+      <DependentUpon>Alvara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Alvaras\subAlvaraCnaesSecundarios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Pages\Alvaras\subAlvaraCnaesSecundarios.Designer.cs">
+      <DependentUpon>subAlvaraCnaesSecundarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ArquivoUpload.aspx.cs">
+      <DependentUpon>ArquivoUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ArquivoUpload.aspx.designer.cs">
+      <DependentUpon>ArquivoUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ConsultasWeb\MinhasConsultas.aspx.cs">
+      <DependentUpon>MinhasConsultas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ConsultasWeb\MinhasConsultas.aspx.designer.cs">
+      <DependentUpon>MinhasConsultas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AlterarParametrosProcesso.aspx.cs">
+      <DependentUpon>AlterarParametrosProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AlterarParametrosProcesso.aspx.designer.cs">
+      <DependentUpon>AlterarParametrosProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuA\AutorizacaoAmbiental.aspx.cs">
+      <DependentUpon>AutorizacaoAmbiental.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuA\AutorizacaoAmbiental.aspx.designer.cs">
+      <DependentUpon>AutorizacaoAmbiental.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuC\LicencaCorteVegetacao.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuC\LicencaCorteVegetacao.Designer.cs">
+      <DependentUpon>LicencaCorteVegetacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Averbacao.aspx.cs">
+      <DependentUpon>Averbacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Averbacao.aspx.designer.cs">
+      <DependentUpon>Averbacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Aviso.aspx.cs">
+      <DependentUpon>Aviso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Aviso.aspx.designer.cs">
+      <DependentUpon>Aviso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CapaProcesso.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CapaProcesso.Designer.cs">
+      <DependentUpon>CapaProcesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CertidoesDiversas.aspx.cs">
+      <DependentUpon>CertidoesDiversas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CertidoesDiversas.aspx.designer.cs">
+      <DependentUpon>CertidoesDiversas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CompensacaoReposicaoFlorestal.aspx.cs">
+      <DependentUpon>CompensacaoReposicaoFlorestal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\CompensacaoReposicaoFlorestal.aspx.designer.cs">
+      <DependentUpon>CompensacaoReposicaoFlorestal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Licenca.aspx.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Licenca.aspx.designer.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\AreaUtilizada.aspx.cs">
+      <DependentUpon>AreaUtilizada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\AreaUtilizada.aspx.designer.cs">
+      <DependentUpon>AreaUtilizada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\RecAreaDegradada.aspx.cs">
+      <DependentUpon>RecAreaDegradada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\RecAreaDegradada.aspx.designer.cs">
+      <DependentUpon>RecAreaDegradada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoClassificacao.aspx.cs">
+      <DependentUpon>SelecaoClassificacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoClassificacao.aspx.designer.cs">
+      <DependentUpon>SelecaoClassificacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\InformacoesAdicionais.aspx.cs">
+      <DependentUpon>InformacoesAdicionais.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\InformacoesAdicionais.aspx.designer.cs">
+      <DependentUpon>InformacoesAdicionais.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\RecursosNaturaisMaster.master.cs">
+      <DependentUpon>RecursosNaturaisMaster.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\RecursosNaturaisMaster.master.designer.cs">
+      <DependentUpon>RecursosNaturaisMaster.master</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DispensaLicenciamentoNovo.aspx.cs">
+      <DependentUpon>DispensaLicenciamentoNovo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DispensaLicenciamentoNovo.aspx.designer.cs">
+      <DependentUpon>DispensaLicenciamentoNovo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ImpressaoTaxasFaema.aspx.cs">
+      <DependentUpon>ImpressaoTaxasFaema.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ImpressaoTaxasFaema.aspx.designer.cs">
+      <DependentUpon>ImpressaoTaxasFaema.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\CadastrosTipo\CadastroTipoSolicitacaoProcesso.aspx.cs">
+      <DependentUpon>CadastroTipoSolicitacaoProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\CadastrosTipo\CadastroTipoSolicitacaoProcesso.aspx.designer.cs">
+      <DependentUpon>CadastroTipoSolicitacaoProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Consema.aspx.cs">
+      <DependentUpon>Consema.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Consema.aspx.designer.cs">
+      <DependentUpon>Consema.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\ConstrucaoAtividadeEconomica.aspx.cs">
+      <DependentUpon>ConstrucaoAtividadeEconomica.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\ConstrucaoAtividadeEconomica.aspx.designer.cs">
+      <DependentUpon>ConstrucaoAtividadeEconomica.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Consulta.aspx.cs">
+      <DependentUpon>Consulta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Consulta.aspx.designer.cs">
+      <DependentUpon>Consulta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\FormDescricaoAtivRealizada.aspx.cs">
+      <DependentUpon>FormDescricaoAtivRealizada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\FormDescricaoAtivRealizada.aspx.designer.cs">
+      <DependentUpon>FormDescricaoAtivRealizada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\FormularioRequerimento.aspx.cs">
+      <DependentUpon>FormularioRequerimento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\FormularioRequerimento.aspx.designer.cs">
+      <DependentUpon>FormularioRequerimento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Identificacao.aspx.cs">
+      <DependentUpon>Identificacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\Identificacao.aspx.designer.cs">
+      <DependentUpon>Identificacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\LicenciamentoAmbiental.master.cs">
+      <DependentUpon>LicenciamentoAmbiental.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\LicenciamentoAmbiental.master.designer.cs">
+      <DependentUpon>LicenciamentoAmbiental.master</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\RenovacaoLicencaAmbiental.aspx.cs">
+      <DependentUpon>RenovacaoLicencaAmbiental.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\RenovacaoLicencaAmbiental.aspx.designer.cs">
+      <DependentUpon>RenovacaoLicencaAmbiental.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\TipoLicenciamento.aspx.cs">
+      <DependentUpon>TipoLicenciamento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\TipoLicenciamento.aspx.designer.cs">
+      <DependentUpon>TipoLicenciamento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\TipoSolicitacao.aspx.cs">
+      <DependentUpon>TipoSolicitacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\LicenciamentoAmbiental\TipoSolicitacao.aspx.designer.cs">
+      <DependentUpon>TipoSolicitacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoConstruir.aspx.cs">
+      <DependentUpon>ProjetoConstruir.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoConstruir.aspx.designer.cs">
+      <DependentUpon>ProjetoConstruir.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoLicenciamentoAmbiental.aspx.cs">
+      <DependentUpon>ProjetoLicenciamentoAmbiental.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoLicenciamentoAmbiental.aspx.designer.cs">
+      <DependentUpon>ProjetoLicenciamentoAmbiental.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\DetalhesProcesso.aspx.cs">
+      <DependentUpon>DetalhesProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\DetalhesProcesso.aspx.designer.cs">
+      <DependentUpon>DetalhesProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoFinalidades.aspx.cs">
+      <DependentUpon>SelecaoFinalidades.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoFinalidades.aspx.designer.cs">
+      <DependentUpon>SelecaoFinalidades.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoImovelRequerente.aspx.cs">
+      <DependentUpon>SelecaoImovelRequerente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoImovelRequerente.aspx.designer.cs">
+      <DependentUpon>SelecaoImovelRequerente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoTipoProcesso.aspx.cs">
+      <DependentUpon>SelecaoTipoProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RecursosNaturais\SelecaoTipoProcesso.aspx.designer.cs">
+      <DependentUpon>SelecaoTipoProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RelacaoDocumentacaoProcesso.aspx.cs">
+      <DependentUpon>RelacaoDocumentacaoProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RelacaoDocumentacaoProcesso.aspx.designer.cs">
+      <DependentUpon>RelacaoDocumentacaoProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RestituicaoPgto.aspx.cs">
+      <DependentUpon>RestituicaoPgto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\RestituicaoPgto.aspx.designer.cs">
+      <DependentUpon>RestituicaoPgto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DispensaLicenciamento.aspx.cs">
+      <DependentUpon>DispensaLicenciamento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DispensaLicenciamento.aspx.designer.cs">
+      <DependentUpon>DispensaLicenciamento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ListaLicenciamentos.aspx.cs">
+      <DependentUpon>ListaLicenciamentos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ListaLicenciamentos.aspx.designer.cs">
+      <DependentUpon>ListaLicenciamentos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\obterLicenciamentoAmbiental.aspx.cs">
+      <DependentUpon>obterLicenciamentoAmbiental.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\obterLicenciamentoAmbiental.aspx.designer.cs">
+      <DependentUpon>obterLicenciamentoAmbiental.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ResumoProcesso\ImpressaoResumoProcesso.aspx.cs">
+      <DependentUpon>ImpressaoResumoProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ResumoProcesso\ImpressaoResumoProcesso.aspx.designer.cs">
+      <DependentUpon>ImpressaoResumoProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\SolicitaProrrogacaoPrazo.aspx.cs">
+      <DependentUpon>SolicitaProrrogacaoPrazo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\SolicitaProrrogacaoPrazo.aspx.designer.cs">
+      <DependentUpon>SolicitaProrrogacaoPrazo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Terraplanagem.aspx.cs">
+      <DependentUpon>Terraplanagem.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Terraplanagem.aspx.designer.cs">
+      <DependentUpon>Terraplanagem.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\CaptchaJpegImage.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>CaptchaJpegImage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuA\AuA.aspx.cs">
+      <DependentUpon>AuA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\AuA\AuA.aspx.designer.cs">
+      <DependentUpon>AuA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\dadosLicenca.aspx.cs">
+      <DependentUpon>dadosLicenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\dadosLicenca.aspx.designer.cs">
+      <DependentUpon>dadosLicenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\obterLicenciamento.aspx.cs">
+      <DependentUpon>obterLicenciamento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\obterLicenciamento.aspx.designer.cs">
+      <DependentUpon>obterLicenciamento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoEstabelecer.aspx.cs">
+      <DependentUpon>ProjetoEstabelecer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\Projetos\ProjetoEstabelecer.aspx.designer.cs">
+      <DependentUpon>ProjetoEstabelecer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DadosProcessoFAEMA.aspx.cs">
+      <DependentUpon>DadosProcessoFAEMA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\DadosProcessoFAEMA.aspx.designer.cs">
+      <DependentUpon>DadosProcessoFAEMA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ViewArqPDF.aspx.cs">
+      <DependentUpon>ViewArqPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ViewArqPDF.aspx.designer.cs">
+      <DependentUpon>ViewArqPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ViewArquivoPDF.aspx.cs">
+      <DependentUpon>ViewArquivoPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\FAEMA\ViewArquivoPDF.aspx.designer.cs">
+      <DependentUpon>ViewArquivoPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\IssOnline\IssOnline.aspx.cs">
+      <DependentUpon>IssOnline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\IssOnline\IssOnline.aspx.designer.cs">
+      <DependentUpon>IssOnline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ITBI\Documentos.aspx.cs">
+      <DependentUpon>Documentos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ITBI\Documentos.aspx.designer.cs">
+      <DependentUpon>Documentos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ITBI\ProcessosITBI.aspx.cs">
+      <DependentUpon>ProcessosITBI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ITBI\ProcessosITBI.aspx.designer.cs">
+      <DependentUpon>ProcessosITBI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\LicencasAmbientais\EmissaoLicenca.aspx.cs">
+      <DependentUpon>EmissaoLicenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\LicencasAmbientais\EmissaoLicenca.aspx.designer.cs">
+      <DependentUpon>EmissaoLicenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\LicencasAmbientais\LicencaAmbiental.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Pages\LicencasAmbientais\LicencaAmbiental.Designer.cs">
+      <DependentUpon>LicencaAmbiental.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PoliciaMilitar\AmigosDoBatalhao\Apresentacao.aspx.cs">
+      <DependentUpon>Apresentacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PoliciaMilitar\AmigosDoBatalhao\Apresentacao.aspx.designer.cs">
+      <DependentUpon>Apresentacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PoliciaMilitar\AmigosDoBatalhao\EmissaoContribuicaoBatalhao.aspx.cs">
+      <DependentUpon>EmissaoContribuicaoBatalhao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PoliciaMilitar\AmigosDoBatalhao\EmissaoContribuicaoBatalhao.aspx.designer.cs">
+      <DependentUpon>EmissaoContribuicaoBatalhao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadDocumentoAnexo.aspx.cs">
+      <DependentUpon>DownloadDocumentoAnexo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadDocumentoAnexo.aspx.designer.cs">
+      <DependentUpon>DownloadDocumentoAnexo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadRelatorioComprovacaoBicim.aspx.cs">
+      <DependentUpon>DownloadRelatorioComprovacaoBicim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadRelatorioComprovacaoBicim.aspx.designer.cs">
+      <DependentUpon>DownloadRelatorioComprovacaoBicim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadRelatorioConsulta.aspx.cs">
+      <DependentUpon>DownloadRelatorioConsulta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\DownloadRelatorioConsulta.aspx.designer.cs">
+      <DependentUpon>DownloadRelatorioConsulta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\EmissaoDeTaxaBicim.aspx.cs">
+      <DependentUpon>EmissaoDeTaxaBicim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\EmissaoDeTaxaBicim.aspx.designer.cs">
+      <DependentUpon>EmissaoDeTaxaBicim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\LiberacaoConsultaBicim.aspx.cs">
+      <DependentUpon>LiberacaoConsultaBicim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\LiberacaoConsultaBicim.aspx.designer.cs">
+      <DependentUpon>LiberacaoConsultaBicim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedor.aspx.cs">
+      <DependentUpon>PracaEmpreendedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedor.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\DownloadBoletoBaixa.aspx.cs">
+      <DependentUpon>DownloadBoletoBaixa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\DownloadBoletoBaixa.aspx.designer.cs">
+      <DependentUpon>DownloadBoletoBaixa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorBaixa.aspx.cs">
+      <DependentUpon>PracaEmpreendedorBaixa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorBaixa.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedorBaixa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorDocumentosBaixa.aspx.cs">
+      <DependentUpon>PracaEmpreendedorDocumentosBaixa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\PracaEmpreendedorDocumentosBaixa.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedorDocumentosBaixa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCAtividadesEconomicas.ascx.cs">
+      <DependentUpon>UCAtividadesEconomicas.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCAtividadesEconomicas.ascx.designer.cs">
+      <DependentUpon>UCAtividadesEconomicas.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContador.ascx.cs">
+      <DependentUpon>UCContador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContador.ascx.designer.cs">
+      <DependentUpon>UCContador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContribuinte.ascx.cs">
+      <DependentUpon>UCContribuinte.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCContribuinte.ascx.designer.cs">
+      <DependentUpon>UCContribuinte.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEndereco.ascx.cs">
+      <DependentUpon>UCEndereco.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEndereco.ascx.designer.cs">
+      <DependentUpon>UCEndereco.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEscolhaTipoBaixa.ascx.cs">
+      <DependentUpon>UCEscolhaTipoBaixa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCEscolhaTipoBaixa.ascx.designer.cs">
+      <DependentUpon>UCEscolhaTipoBaixa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCLocalizarContribuinte.ascx.cs">
+      <DependentUpon>UCLocalizarContribuinte.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorBaixa\UserControls\UCLocalizarContribuinte.ascx.designer.cs">
+      <DependentUpon>UCLocalizarContribuinte.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorConsulta.aspx.cs">
+      <DependentUpon>PracaEmpreendedorConsulta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorConsulta.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedorConsulta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorDocumentos.aspx.cs">
+      <DependentUpon>PracaEmpreendedorDocumentos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorDocumentos.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedorDocumentos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorVisualizarBoletim.aspx.cs">
+      <DependentUpon>PracaEmpreendedorVisualizarBoletim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\PracaEmpreendedorVisualizarBoletim.aspx.designer.cs">
+      <DependentUpon>PracaEmpreendedorVisualizarBoletim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarAtividadesEconomicas.ascx.cs">
+      <DependentUpon>VisualizarAtividadesEconomicas.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarAtividadesEconomicas.ascx.designer.cs">
+      <DependentUpon>VisualizarAtividadesEconomicas.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarContador.ascx.cs">
+      <DependentUpon>VisualizarContador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarContador.ascx.designer.cs">
+      <DependentUpon>VisualizarContador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarEndereco.ascx.cs">
+      <DependentUpon>VisualizarEndereco.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarEndereco.ascx.designer.cs">
+      <DependentUpon>VisualizarEndereco.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarInformacoesBasicas.ascx.cs">
+      <DependentUpon>VisualizarInformacoesBasicas.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarInformacoesBasicas.ascx.designer.cs">
+      <DependentUpon>VisualizarInformacoesBasicas.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarSocios.ascx.cs">
+      <DependentUpon>VisualizarSocios.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControlsVisualizarBoletim\VisualizarSocios.ascx.designer.cs">
+      <DependentUpon>VisualizarSocios.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\LiberarNovaConsulta.ascx.cs">
+      <DependentUpon>LiberarNovaConsulta.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\LiberarNovaConsulta.ascx.designer.cs">
+      <DependentUpon>LiberarNovaConsulta.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\PracaEmpreendedorException.cs" />
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCadastroInfoBasico.ascx.cs">
+      <DependentUpon>UCPracaEmpCadastroInfoBasico.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCadastroInfoBasico.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpCadastroInfoBasico.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCNAEs.ascx.cs">
+      <DependentUpon>UCPracaEmpCNAEs.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpCNAEs.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpCNAEs.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpContador.ascx.cs">
+      <DependentUpon>UCPracaEmpContador.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpContador.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpContador.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEndereco.ascx.cs">
+      <DependentUpon>UCPracaEmpEndereco.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEndereco.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpEndereco.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEnderecoCorrespondencia.ascx.cs">
+      <DependentUpon>UCPracaEmpEnderecoCorrespondencia.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpEnderecoCorrespondencia.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpEnderecoCorrespondencia.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpNrConsultaViabilidade.ascx.cs">
+      <DependentUpon>UCPracaEmpNrConsultaViabilidade.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpNrConsultaViabilidade.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpNrConsultaViabilidade.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpSocios.ascx.cs">
+      <DependentUpon>UCPracaEmpSocios.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\PracaEmpreendedor\UserControls\UCPracaEmpSocios.ascx.designer.cs">
+      <DependentUpon>UCPracaEmpSocios.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ProcessosImobiliarios\Consultas.aspx.cs">
+      <DependentUpon>Consultas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ProcessosImobiliarios\Consultas.aspx.designer.cs">
+      <DependentUpon>Consultas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Procon\EmissaoTaxaProcon.aspx.cs">
+      <DependentUpon>EmissaoTaxaProcon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Procon\EmissaoTaxaProcon.aspx.designer.cs">
+      <DependentUpon>EmissaoTaxaProcon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Procon\ImpressaoTaxasPROCON.aspx.cs">
+      <DependentUpon>ImpressaoTaxasPROCON.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Procon\ImpressaoTaxasPROCON.aspx.designer.cs">
+      <DependentUpon>ImpressaoTaxasPROCON.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Refixo\RefixoQuestionario.aspx.cs">
+      <DependentUpon>RefixoQuestionario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Refixo\RefixoQuestionario.aspx.designer.cs">
+      <DependentUpon>RefixoQuestionario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\iptu\2017\ConsultarLancamentos.aspx.cs">
+      <DependentUpon>ConsultarLancamentos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\iptu\2017\ConsultarLancamentos.aspx.designer.cs">
+      <DependentUpon>ConsultarLancamentos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Boleto.aspx.cs">
+      <DependentUpon>Boleto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Boleto.aspx.designer.cs">
+      <DependentUpon>Boleto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\AutenticidadeCND.aspx.cs">
+      <DependentUpon>AutenticidadeCND.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\AutenticidadeCND.aspx.designer.cs">
+      <DependentUpon>AutenticidadeCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\ConsultaCND.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>ConsultaCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\ConsultaCND.aspx.designer.cs">
+      <DependentUpon>ConsultaCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDITBIRenovar.aspx.cs">
+      <DependentUpon>EmissaoCNDITBIRenovar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDITBIRenovar.aspx.designer.cs">
+      <DependentUpon>EmissaoCNDITBIRenovar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDTeste.aspx.cs">
+      <DependentUpon>EmissaoCNDTeste.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDTeste.aspx.designer.cs">
+      <DependentUpon>EmissaoCNDTeste.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCND.aspx.cs">
+      <DependentUpon>EmissaoCND.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCND.aspx.designer.cs">
+      <DependentUpon>EmissaoCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDImovel.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>EmissaoCNDImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoCNDImovel.aspx.designer.cs">
+      <DependentUpon>EmissaoCNDImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\PreImpressaoCND.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>PreImpressaoCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\PreImpressaoCND.aspx.designer.cs">
+      <DependentUpon>PreImpressaoCND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\ConsultaEmpresa.aspx.cs">
+      <DependentUpon>ConsultaEmpresa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\ConsultaEmpresa.aspx.designer.cs">
+      <DependentUpon>ConsultaEmpresa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\DividasISSTLL.aspx.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\DividasISSTLL.aspx.designer.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasTaxaDiversa.aspx.cs">
+      <DependentUpon>DividasTaxaDiversa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasTaxaDiversa.aspx.designer.cs">
+      <DependentUpon>DividasTaxaDiversa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasBoleto.aspx.cs">
+      <DependentUpon>DividasBoleto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasBoleto.aspx.designer.cs">
+      <DependentUpon>DividasBoleto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasIPTU.aspx.cs">
+      <DependentUpon>DividasIPTU.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasIPTU.aspx.designer.cs">
+      <DependentUpon>DividasIPTU.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasISSTLL.aspx.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasISSTLL.aspx.designer.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasTributarias.aspx.cs">
+      <DependentUpon>DividasTributarias.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\DividasTributarias.aspx.designer.cs">
+      <DependentUpon>DividasTributarias.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\NaoDisponivel.aspx.cs">
+      <DependentUpon>NaoDisponivel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\NaoDisponivel.aspx.designer.cs">
+      <DependentUpon>NaoDisponivel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasDA.aspx.cs">
+      <DependentUpon>DividasDA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasDA.aspx.designer.cs">
+      <DependentUpon>DividasDA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasDaDownload.aspx.cs">
+      <DependentUpon>DividasDaDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasDaDownload.aspx.designer.cs">
+      <DependentUpon>DividasDaDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelaIssHomologado.aspx.cs">
+      <DependentUpon>DividasEmissaoParcelaIssHomologado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelaIssHomologado.aspx.designer.cs">
+      <DependentUpon>DividasEmissaoParcelaIssHomologado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelasDA.aspx.cs">
+      <DependentUpon>DividasEmissaoParcelasDA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasEmissaoParcelasDA.aspx.designer.cs">
+      <DependentUpon>DividasEmissaoParcelasDA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSHomologado.aspx.cs">
+      <DependentUpon>DividasISSHomologado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSHomologado.aspx.designer.cs">
+      <DependentUpon>DividasISSHomologado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSHomologadoDownload.aspx.cs">
+      <DependentUpon>DividasISSHomologadoDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSHomologadoDownload.aspx.designer.cs">
+      <DependentUpon>DividasISSHomologadoDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSTLL.aspx.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasISSTLL.aspx.designer.cs">
+      <DependentUpon>DividasISSTLL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasIPTU.aspx.cs">
+      <DependentUpon>DividasIPTU.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasIPTU.aspx.designer.cs">
+      <DependentUpon>DividasIPTU.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasRenovarBlumenau.aspx.cs">
+      <DependentUpon>DividasRenovarBlumenau.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasRenovarBlumenau.aspx.designer.cs">
+      <DependentUpon>DividasRenovarBlumenau.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasTaxa.aspx.cs">
+      <DependentUpon>DividasTaxa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasTaxa.aspx.designer.cs">
+      <DependentUpon>DividasTaxa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasTributarias.aspx.cs">
+      <DependentUpon>DividasTributarias.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Dividas\novo\DividasTributarias.aspx.designer.cs">
+      <DependentUpon>DividasTributarias.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoBoletoDelphi\ImprimeBoletoDelphi.aspx.cs">
+      <DependentUpon>ImprimeBoletoDelphi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\CND\EmissaoBoletoDelphi\ImprimeBoletoDelphi.aspx.designer.cs">
+      <DependentUpon>ImprimeBoletoDelphi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\GuiasAtualizadas.aspx.cs">
+      <DependentUpon>GuiasAtualizadas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\GuiasAtualizadas.aspx.designer.cs">
+      <DependentUpon>GuiasAtualizadas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoNaoDividaAtiva.aspx.cs">
+      <DependentUpon>ParcelamentoNaoDividaAtiva.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoNaoDividaAtiva.aspx.designer.cs">
+      <DependentUpon>ParcelamentoNaoDividaAtiva.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoDividaAtiva.aspx.cs">
+      <DependentUpon>ParcelamentoDividaAtiva.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\ParcelamentoDividaAtiva.aspx.designer.cs">
+      <DependentUpon>ParcelamentoDividaAtiva.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDoExercicio.aspx.cs">
+      <DependentUpon>LancamentosDoExercicio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDoExercicio.aspx.designer.cs">
+      <DependentUpon>LancamentosDoExercicio.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDividaAtiva.aspx.cs">
+      <DependentUpon>LancamentosDividaAtiva.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\EmissaoGuiasAtualizadas\LancamentosDividaAtiva.aspx.designer.cs">
+      <DependentUpon>LancamentosDividaAtiva.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ConsultaImovel.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>ConsultaImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ConsultaImovel.aspx.designer.cs">
+      <DependentUpon>ConsultaImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\DadosImovel.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>DadosImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\DadosImovel.aspx.designer.cs">
+      <DependentUpon>DadosImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\RelConsultaImovel.aspx.cs">
+      <DependentUpon>RelConsultaImovel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\RelConsultaImovel.aspx.designer.cs">
+      <DependentUpon>RelConsultaImovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ShowGoogleMap.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>ShowGoogleMap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ShowGoogleMap.aspx.designer.cs">
+      <DependentUpon>ShowGoogleMap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\IPTU_ISS\dadoscadastrais.aspx.cs">
+      <DependentUpon>dadoscadastrais.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\IPTU_ISS\dadoscadastrais.aspx.designer.cs">
+      <DependentUpon>dadoscadastrais.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\IPTU_ISS\Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\ConfirmacaoAlvara\ConfirmaAlvara.aspx.cs">
+      <DependentUpon>ConfirmaAlvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\ConfirmacaoAlvara\ConfirmaAlvara.aspx.designer.cs">
+      <DependentUpon>ConfirmaAlvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\IPTU_ISS\Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\Alvara.aspx.cs">
+      <DependentUpon>Alvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\Alvara.aspx.designer.cs">
+      <DependentUpon>Alvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtesto.aspx.cs">
+      <DependentUpon>CDAProtesto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtesto.aspx.designer.cs">
+      <DependentUpon>CDAProtesto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtestoADM.aspx.cs">
+      <DependentUpon>CDAProtestoADM.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtestoADM.aspx.designer.cs">
+      <DependentUpon>CDAProtestoADM.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtestoDistribuidor.aspx.cs">
+      <DependentUpon>CDAProtestoDistribuidor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\CDAProtestoDistribuidor.aspx.designer.cs">
+      <DependentUpon>CDAProtestoDistribuidor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\EmissaoAlvara.aspx.cs">
+      <DependentUpon>EmissaoAlvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\EmissaoAlvara.aspx.designer.cs">
+      <DependentUpon>EmissaoAlvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\EmissaoParcelasRefis2013.aspx.cs">
+      <DependentUpon>EmissaoParcelasRefis2013.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\EmissaoParcelasRefis2013.aspx.designer.cs">
+      <DependentUpon>EmissaoParcelasRefis2013.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\Refis2013.aspx.cs">
+      <DependentUpon>Refis2013.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\Refis2013.aspx.designer.cs">
+      <DependentUpon>Refis2013.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\RenovacaoAlvara.aspx.cs">
+      <DependentUpon>RenovacaoAlvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\RenovacaoAlvara.aspx.designer.cs">
+      <DependentUpon>RenovacaoAlvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SelecionaAtos.ascx.cs">
+      <DependentUpon>SelecionaAtos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controls\SelecionaAtos.ascx.designer.cs">
+      <DependentUpon>SelecionaAtos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Page.Master.cs">
+      <DependentUpon>Page.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Page.Master.designer.cs">
+      <DependentUpon>Page.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\RevalidaAlvara.aspx.cs">
+      <DependentUpon>RevalidaAlvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\RevalidaAlvara.aspx.designer.cs">
+      <DependentUpon>RevalidaAlvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\wfAlvaraISS.aspx.cs">
+      <DependentUpon>wfAlvaraISS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\wfAlvaraISS.aspx.designer.cs">
+      <DependentUpon>wfAlvaraISS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\wfIptu.aspx.cs">
+      <DependentUpon>wfIptu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Mobiliario\wfIptu.aspx.designer.cs">
+      <DependentUpon>wfIptu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Relatorios\DeclaracaoQuitacaoITBI.aspx.cs">
+      <DependentUpon>DeclaracaoQuitacaoITBI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Relatorios\DeclaracaoQuitacaoITBI.aspx.designer.cs">
+      <DependentUpon>DeclaracaoQuitacaoITBI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Relatorios\VerificadorAssinaturaDigital.aspx.cs">
+      <DependentUpon>VerificadorAssinaturaDigital.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Relatorios\VerificadorAssinaturaDigital.aspx.designer.cs">
+      <DependentUpon>VerificadorAssinaturaDigital.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2019.aspx.cs">
+      <DependentUpon>Renovar2019.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2019.aspx.designer.cs">
+      <DependentUpon>Renovar2019.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2017.aspx.cs">
+      <DependentUpon>Renovar2017.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2017.aspx.designer.cs">
+      <DependentUpon>Renovar2017.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2021.aspx.cs">
+      <DependentUpon>Renovar2021.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\Renovar2021.aspx.designer.cs">
+      <DependentUpon>Renovar2021.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\RenovarOffline.aspx.cs">
+      <DependentUpon>RenovarOffline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\Renovar\RenovarOffline.aspx.designer.cs">
+      <DependentUpon>RenovarOffline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\ApiSiatuDocumentos.cs" />
+    <Compile Include="Pages\Siatu\SimulacaoParcRenovar.aspx.cs">
+      <DependentUpon>SimulacaoParcRenovar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\SimulacaoParcRenovar.aspx.designer.cs">
+      <DependentUpon>SimulacaoParcRenovar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Siatu\TermoConfissaoRefis.aspx.cs">
+      <DependentUpon>TermoConfissaoRefis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Siatu\TermoConfissaoRefis.aspx.designer.cs">
+      <DependentUpon>TermoConfissaoRefis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\testeEnvioEmailProcAtrasado.aspx.cs">
+      <DependentUpon>testeEnvioEmailProcAtrasado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\testeEnvioEmailProcAtrasado.aspx.designer.cs">
+      <DependentUpon>testeEnvioEmailProcAtrasado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\testeImpMultAlv.aspx.cs">
+      <DependentUpon>testeImpMultAlv.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\testeImpMultAlv.aspx.designer.cs">
+      <DependentUpon>testeImpMultAlv.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UsuarioNaoAutorizado.aspx.cs">
+      <DependentUpon>UsuarioNaoAutorizado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\UsuarioNaoAutorizado.aspx.designer.cs">
+      <DependentUpon>UsuarioNaoAutorizado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ViewPDF.aspx.cs">
+      <DependentUpon>ViewPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\ViewPDF.aspx.designer.cs">
+      <DependentUpon>ViewPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\AlvaraSanitario.aspx.cs">
+      <DependentUpon>AlvaraSanitario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\AlvaraSanitario.aspx.designer.cs">
+      <DependentUpon>AlvaraSanitario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Aviso.aspx.cs">
+      <DependentUpon>Aviso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Aviso.aspx.designer.cs">
+      <DependentUpon>Aviso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\CadPessoa.aspx.cs">
+      <DependentUpon>CadPessoa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\CadPessoa.aspx.designer.cs">
+      <DependentUpon>CadPessoa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\EnvioArquivosSolicitacao.aspx.cs">
+      <DependentUpon>EnvioArquivosSolicitacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\EnvioArquivosSolicitacao.aspx.designer.cs">
+      <DependentUpon>EnvioArquivosSolicitacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\SolicitacaoCadastroMedico.aspx.cs">
+      <DependentUpon>SolicitacaoCadastroMedico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Cadastro\SolicitacaoCadastroMedico.aspx.designer.cs">
+      <DependentUpon>SolicitacaoCadastroMedico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\DownloadEnvioEmailAnexo.aspx.cs">
+      <DependentUpon>DownloadEnvioEmailAnexo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\DownloadEnvioEmailAnexo.aspx.designer.cs">
+      <DependentUpon>DownloadEnvioEmailAnexo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\MultImpressaoItens.aspx.cs">
+      <DependentUpon>MultImpressaoItens.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\MultImpressaoItens.aspx.designer.cs">
+      <DependentUpon>MultImpressaoItens.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\Alvara.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>Alvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\Alvara.aspx.designer.cs">
+      <DependentUpon>Alvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraFinalizacao.aspx.cs">
+      <DependentUpon>AlvaraFinalizacao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraFinalizacao.aspx.designer.cs">
+      <DependentUpon>AlvaraFinalizacao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.aspx.cs">
+      <DependentUpon>AlvaraSanitario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.aspx.designer.cs">
+      <DependentUpon>AlvaraSanitario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.master.cs">
+      <DependentUpon>AlvaraSanitario.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitario.master.designer.cs">
+      <DependentUpon>AlvaraSanitario.master</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitarioSelecao.aspx.cs">
+      <DependentUpon>AlvaraSanitarioSelecao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\AlvaraSanitarioSelecao.aspx.designer.cs">
+      <DependentUpon>AlvaraSanitarioSelecao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Atos.aspx.cs">
+      <DependentUpon>Atos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Atos.aspx.designer.cs">
+      <DependentUpon>Atos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\BaixaTecnico.aspx.cs">
+      <DependentUpon>BaixaTecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\BaixaTecnico.aspx.designer.cs">
+      <DependentUpon>BaixaTecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ClasseProduto.aspx.cs">
+      <DependentUpon>ClasseProduto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ClasseProduto.aspx.designer.cs">
+      <DependentUpon>ClasseProduto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ConfirmacaoAlvara\ConfirmaAlvaraSanit.aspx.cs">
+      <DependentUpon>ConfirmaAlvaraSanit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ConfirmacaoAlvara\ConfirmaAlvaraSanit.aspx.designer.cs">
+      <DependentUpon>ConfirmaAlvaraSanit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivo.aspx.cs">
+      <DependentUpon>EnvioArquivo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivo.aspx.designer.cs">
+      <DependentUpon>EnvioArquivo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivoDownload.aspx.cs">
+      <DependentUpon>EnvioArquivoDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\EnvioArquivoDownload.aspx.designer.cs">
+      <DependentUpon>EnvioArquivoDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Imovel.aspx.cs">
+      <DependentUpon>Imovel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Imovel.aspx.designer.cs">
+      <DependentUpon>Imovel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoAtiv.aspx.cs">
+      <DependentUpon>InclusaoAtiv.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoAtiv.aspx.designer.cs">
+      <DependentUpon>InclusaoAtiv.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoTecnico.aspx.cs">
+      <DependentUpon>InclusaoTecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\InclusaoTecnico.aspx.designer.cs">
+      <DependentUpon>InclusaoTecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcAlvaraInicial.aspx.cs">
+      <DependentUpon>ProcAlvaraInicial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcAlvaraInicial.aspx.designer.cs">
+      <DependentUpon>ProcAlvaraInicial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarAlvara.aspx.cs">
+      <DependentUpon>ProcBaixarAlvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarAlvara.aspx.designer.cs">
+      <DependentUpon>ProcBaixarAlvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarTecnico.aspx.cs">
+      <DependentUpon>ProcBaixarTecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcBaixarTecnico.aspx.designer.cs">
+      <DependentUpon>ProcBaixarTecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcIncTecnico.aspx.cs">
+      <DependentUpon>ProcIncTecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcIncTecnico.aspx.designer.cs">
+      <DependentUpon>ProcIncTecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcRevalidar.aspx.cs">
+      <DependentUpon>ProcRevalidar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcRevalidar.aspx.designer.cs">
+      <DependentUpon>ProcRevalidar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcSegundaVia.aspx.cs">
+      <DependentUpon>ProcSegundaVia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\ProcSegundaVia.aspx.designer.cs">
+      <DependentUpon>ProcSegundaVia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Tecnico.aspx.cs">
+      <DependentUpon>Tecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\Tecnico.aspx.designer.cs">
+      <DependentUpon>Tecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\UserControls\AndamentoProcessoVisa.ascx.cs">
+      <DependentUpon>AndamentoProcessoVisa.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\AlvaraSanitario\UserControls\AndamentoProcessoVisa.ascx.designer.cs">
+      <DependentUpon>AndamentoProcessoVisa.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\ConfirmaProcesso\ConfirmaProcesso.aspx.cs">
+      <DependentUpon>ConfirmaProcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\ConfirmaProcesso\ConfirmaProcesso.aspx.designer.cs">
+      <DependentUpon>ConfirmaProcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\Licenca.aspx.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\Licenca.aspx.designer.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\Atos.aspx.cs">
+      <DependentUpon>Atos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\Atos.aspx.designer.cs">
+      <DependentUpon>Atos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\BaixaLicenca.aspx.cs">
+      <DependentUpon>BaixaLicenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\BaixaLicenca.aspx.designer.cs">
+      <DependentUpon>BaixaLicenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\ConclusaoLicenca.aspx.cs">
+      <DependentUpon>ConclusaoLicenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\ConclusaoLicenca.aspx.designer.cs">
+      <DependentUpon>ConclusaoLicenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\InformacoesVeiculo.aspx.cs">
+      <DependentUpon>InformacoesVeiculo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\InformacoesVeiculo.aspx.designer.cs">
+      <DependentUpon>InformacoesVeiculo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\Licenca.aspx.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\Licenca.aspx.designer.cs">
+      <DependentUpon>Licenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaSelecao.aspx.cs">
+      <DependentUpon>LicencaSelecao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaSelecao.aspx.designer.cs">
+      <DependentUpon>LicencaSelecao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporte.master.cs">
+      <DependentUpon>LicencaTransporte.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporte.master.designer.cs">
+      <DependentUpon>LicencaTransporte.master</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporteSelecao.aspx.cs">
+      <DependentUpon>LicencaTransporteSelecao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\LicencaTransporteSelecao.aspx.designer.cs">
+      <DependentUpon>LicencaTransporteSelecao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\RevalidarLicenca.aspx.cs">
+      <DependentUpon>RevalidarLicenca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\RevalidarLicenca.aspx.designer.cs">
+      <DependentUpon>RevalidarLicenca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\SegundaViaLicen.aspx.cs">
+      <DependentUpon>SegundaViaLicen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\LicencaTransporte\SegundaViaLicen.aspx.designer.cs">
+      <DependentUpon>SegundaViaLicen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\ConfirmaProcesso\MultImpressaoItens.aspx.cs">
+      <DependentUpon>MultImpressaoItens.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Peticoes\ConfirmaProcesso\MultImpressaoItens.aspx.designer.cs">
+      <DependentUpon>MultImpressaoItens.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\AtoQuestionario.aspx.cs">
+      <DependentUpon>AtoQuestionario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\AtoQuestionario.aspx.designer.cs">
+      <DependentUpon>AtoQuestionario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\ImpressaoBoleto.aspx.cs">
+      <DependentUpon>ImpressaoBoleto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\ImpressaoBoleto.aspx.designer.cs">
+      <DependentUpon>ImpressaoBoleto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\InscricaoPalestraOnline.aspx.cs">
+      <DependentUpon>InscricaoPalestraOnline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\InscricaoPalestraOnline.aspx.designer.cs">
+      <DependentUpon>InscricaoPalestraOnline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\ResponsavelTecnico.aspx.cs">
+      <DependentUpon>ResponsavelTecnico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\ResponsavelTecnico.aspx.designer.cs">
+      <DependentUpon>ResponsavelTecnico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\VinculoEmpresaContador.aspx.cs">
+      <DependentUpon>VinculoEmpresaContador.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Publico\VinculoEmpresaContador.aspx.designer.cs">
+      <DependentUpon>VinculoEmpresaContador.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Receituario\AutorizacaoReceituario.aspx.cs">
+      <DependentUpon>AutorizacaoReceituario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Receituario\AutorizacaoReceituario.aspx.designer.cs">
+      <DependentUpon>AutorizacaoReceituario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Receituario\ColaboradoresUnidadeSaude.aspx.cs">
+      <DependentUpon>ColaboradoresUnidadeSaude.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Receituario\ColaboradoresUnidadeSaude.aspx.designer.cs">
+      <DependentUpon>ColaboradoresUnidadeSaude.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\Alvara.aspx.cs">
+      <DependentUpon>Alvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\Alvara.aspx.designer.cs">
+      <DependentUpon>Alvara.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticao.aspx.cs">
+      <DependentUpon>FormularioPeticao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticao.aspx.designer.cs">
+      <DependentUpon>FormularioPeticao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoBaixaRt.aspx.cs">
+      <DependentUpon>FormularioPeticaoBaixaRt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoBaixaRt.aspx.designer.cs">
+      <DependentUpon>FormularioPeticaoBaixaRt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoIncRt.aspx.cs">
+      <DependentUpon>FormularioPeticaoIncRt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoIncRt.aspx.designer.cs">
+      <DependentUpon>FormularioPeticaoIncRt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoLT.aspx.cs">
+      <DependentUpon>FormularioPeticaoLT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\FormularioPeticaoLT.aspx.designer.cs">
+      <DependentUpon>FormularioPeticaoLT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Relatorio\TimerEnviaEmail.cs" />
+    <Compile Include="Pages\Visa\Taxas\ImpressaoTaxas.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>ImpressaoTaxas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\Taxas\ImpressaoTaxas.aspx.designer.cs">
+      <DependentUpon>ImpressaoTaxas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\UserControls\UcLogProcesso.ascx.cs">
+      <DependentUpon>UcLogProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\UserControls\UcLogProcesso.ascx.designer.cs">
+      <DependentUpon>UcLogProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\UserControls\UserControlHistoricoEnvioEmail.ascx.cs">
+      <DependentUpon>UserControlHistoricoEnvioEmail.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\UserControls\UserControlHistoricoEnvioEmail.ascx.designer.cs">
+      <DependentUpon>UserControlHistoricoEnvioEmail.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Visa\VisualizarDoc.aspx.cs">
+      <DependentUpon>VisualizarDoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Visa\VisualizarDoc.aspx.designer.cs">
+      <DependentUpon>VisualizarDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="AlterarSenha.aspx.cs">
+      <DependentUpon>AlterarSenha.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AlterarSenha.aspx.designer.cs">
+      <DependentUpon>AlterarSenha.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PageLogin.aspx.cs">
+      <DependentUpon>PageLogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PageLogin.aspx.designer.cs">
+      <DependentUpon>PageLogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaIptu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaIptu.Designer.cs">
+      <DependentUpon>XRCapaIptu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaIPTUSub.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaIPTUSub.Designer.cs">
+      <DependentUpon>XRCapaIPTUSub.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaISS.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Siatu\XRCapaISS.Designer.cs">
+      <DependentUpon>XRCapaISS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\AnaliseDocumentosVisa\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\ServicoRespostaRegin\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\WsEmailLocal\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\WsEmail\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="SolicitacaoAcesso.aspx.cs">
+      <DependentUpon>SolicitacaoAcesso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SolicitacaoAcesso.aspx.designer.cs">
+      <DependentUpon>SolicitacaoAcesso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Teste.aspx.cs">
+      <DependentUpon>Teste.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Teste.aspx.designer.cs">
+      <DependentUpon>Teste.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Utils\JsonItem.cs" />
+    <Compile Include="Utils\MetodosExtensao.cs" />
+    <Compile Include="Web References\RefixoLoginController\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSAlvara\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSDebitoPessoaProdam\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSParcelamento\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSServicoRelatorioConsulta\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\Construir_SelecionarProprietarioImovel.ascx.cs">
+      <DependentUpon>Construir_SelecionarProprietarioImovel.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\Construir_SelecionarProprietarioImovel.ascx.designer.cs">
+      <DependentUpon>Construir_SelecionarProprietarioImovel.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\DetalhesProcesso.ascx.cs">
+      <DependentUpon>DetalhesProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\DetalhesProcesso.ascx.designer.cs">
+      <DependentUpon>DetalhesProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\DocumentosRequeridosProcesso.ascx.cs">
+      <DependentUpon>DocumentosRequeridosProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\DocumentosRequeridosProcesso.ascx.designer.cs">
+      <DependentUpon>DocumentosRequeridosProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\InfDeclaracaoDIF.ascx.cs">
+      <DependentUpon>InfDeclaracaoDIF.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\InfDeclaracaoDIF.ascx.designer.cs">
+      <DependentUpon>InfDeclaracaoDIF.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\LancamentosProcesso.ascx.cs">
+      <DependentUpon>LancamentosProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\LancamentosProcesso.ascx.designer.cs">
+      <DependentUpon>LancamentosProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\LicencasRequeridasProjeto.ascx.cs">
+      <DependentUpon>LicencasRequeridasProjeto.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\LicencasRequeridasProjeto.ascx.designer.cs">
+      <DependentUpon>LicencasRequeridasProjeto.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\Licencas_LP_LI_LO.ascx.cs">
+      <DependentUpon>Licencas_LP_LI_LO.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\Licencas_LP_LI_LO.ascx.designer.cs">
+      <DependentUpon>Licencas_LP_LI_LO.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\ListadeMensagens.ascx.cs">
+      <DependentUpon>ListadeMensagens.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\ListadeMensagens.ascx.designer.cs">
+      <DependentUpon>ListadeMensagens.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\ListaDocsRequeridosProcesso.ascx.cs">
+      <DependentUpon>ListaDocsRequeridosProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\ListaDocsRequeridosProcesso.ascx.designer.cs">
+      <DependentUpon>ListaDocsRequeridosProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\ListaOcorrenciasProcesso.ascx.cs">
+      <DependentUpon>ListaOcorrenciasProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\ListaOcorrenciasProcesso.ascx.designer.cs">
+      <DependentUpon>ListaOcorrenciasProcesso.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\PopupEnvioArquivos.ascx.cs">
+      <DependentUpon>PopupEnvioArquivos.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\PopupEnvioArquivos.ascx.designer.cs">
+      <DependentUpon>PopupEnvioArquivos.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\SelecionarFinalidades.ascx.cs">
+      <DependentUpon>SelecionarFinalidades.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\SelecionarFinalidades.ascx.designer.cs">
+      <DependentUpon>SelecionarFinalidades.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\SolicitacaoIsencao.ascx.cs">
+      <DependentUpon>SolicitacaoIsencao.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\SolicitacaoIsencao.ascx.designer.cs">
+      <DependentUpon>SolicitacaoIsencao.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\UploadArquivosCMSDK.ascx.cs">
+      <DependentUpon>UploadArquivosCMSDK.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\UploadArquivosCMSDK.ascx.designer.cs">
+      <DependentUpon>UploadArquivosCMSDK.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WebUserControls\UploadArquivosProcesso.ascx.cs">
+      <DependentUpon>UploadArquivosProcesso.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebUserControls\UploadArquivosProcesso.ascx.designer.cs">
+      <DependentUpon>UploadArquivosProcesso.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AlterarSenhaNovo.aspx" />
+    <Content Include="App_Offline.html" />
+    <Content Include="App_Themes\Padrao\Default.css" />
+    <Content Include="App_Themes\Padrao\estilo_setup.css" />
+    <Content Include="App_Themes\Padrao\estilo_text.css" />
+    <Content Include="App_Themes\Padrao\Imagens\folder.gif" />
+    <Content Include="App_Themes\Padrao\Imagens\form.png" />
+    <Content Include="App_Themes\Padrao\Imagens\page.gif" />
+    <Content Include="App_Themes\Padrao\Default.skin" />
+    <Content Include="App_Themes\Padrao\Imagens\shadow_top.gif" />
+    <Content Include="App_Themes\Padrao\Imagens\widget-table-bg.jpg" />
+    <Content Include="Controllers\ALVARA_LICENCA_VENCIMENTO_PROXIMO.xml" />
+    <Content Include="Controllers\ATIVIDADE_ECONOMICA_CNAE.xml" />
+    <Content Include="Controllers\ATO.xml" />
+    <Content Include="Controllers\BAIRRO.xml" />
+    <Content Include="Controllers\CAD_PESSOA.xml" />
+    <Content Include="Controllers\LANCAMENTOS_VENCIMENTO_PROXIMO.xml" />
+    <Content Include="Controllers\QUESTIONARIO_QUESTAO.xml" />
+    <Content Include="Controllers\QUESTIONARIOS_ATO.xml" />
+    <Content Include="Controllers\HISTORICO_PROCESSO.xml" />
+    <Content Include="Controllers\VI_PARCELA_PARCELAMENTO.xml" />
+    <Content Include="Controllers\VI_PARCELAMENTO_LANCAMENTO.xml" />
+    <Content Include="Controllers\VI_ALVARA_LICENCA.xml" />
+    <Content Include="Controllers\VI_DOCUMENTOS.xml" />
+    <Content Include="Controllers\VI_LANCAMENTO_TODOS.xml" />
+    <Content Include="Controllers\DES.xml" />
+    <Content Include="Controllers\DES_ATIV_CNAE.xml" />
+    <Content Include="Controllers\DES_PESSOA.xml" />
+    <Content Include="Controllers\ESTADO.xml" />
+    <Content Include="Controllers\VI_PESSOA_PRODAM_ATIV_SERV.xml" />
+    <Content Include="Controllers\IF_DES_DIF.xml" />
+    <Content Include="Controllers\MUNICIPIO.xml" />
+    <Content Include="Controllers\PAISES.xml" />
+    <Content Include="Controllers\PESSOA_SIATU.xml" />
+    <Content Include="Controllers\PESSOA_VISA_PORTAL.xml" />
+    <Content Include="Controllers\SIATUBLU.ATIVIDADE_ECONOMICA_CBO.xml" />
+    <Content Include="Controllers\VI_PESSOA_FISICA_SIATU.xml" />
+    <Content Include="Controllers\VI_PESSOA_SIATU.xml" />
+    <Content Include="Controls\SelecionaClasseProdutosEmpresa.ascx" />
+    <Content Include="Error.aspx" />
+    <Content Include="EsqueciSenha.aspx" />
+    <Content Include="Images\bandebnu.jpg" />
+    <Content Include="Images\Bandeira de Blumenau.jpg" />
+    <Content Include="Images\bandeira.gif" />
+    <Content Include="Images\Bandeira_pmb.jpg" />
+    <Content Include="Images\bandeira_pmb_cor_jpg.jpg" />
+    <Content Include="Images\bg_bullet_arrow.gif" />
+    <Content Include="Images\bg_bullet_full_1.gif" />
+    <Content Include="Images\bg_bullet_full_2.gif" />
+    <Content Include="Images\bg_bullet_half_1.gif" />
+    <Content Include="Images\bg_bullet_half_2.gif" />
+    <Content Include="Images\bg_corner_topleft.gif" />
+    <Content Include="Images\bg_corner_topright.gif" />
+    <Content Include="Images\bg_foot.jpg" />
+    <Content Include="Images\bg_foot2.JPG" />
+    <Content Include="Images\bg_head_bottom_nav.jpg" />
+    <Content Include="Images\bg_head_breadcrumbs.jpg" />
+    <Content Include="Images\bg_head_breadcrumbs2.JPG" />
+    <Content Include="Images\bg_head_middle.jpg" />
+    <Content Include="Images\bg_head_middle2.JPG" />
+    <Content Include="Images\bg_head_top.jpg" />
+    <Content Include="Images\bg_head_top2.JPG" />
+    <Content Include="Images\bg_main_withnav.jpg" />
+    <Content Include="Images\bg_main_withnav2.JPG" />
+    <Content Include="Images\bg_main_withnav_reverse.jpg" />
+    <Content Include="Images\bg_main_withoutnav.jpg" />
+    <Content Include="Images\Blumenau_Brasão.jpg" />
+    <Content Include="Images\brasao-santa-catarina.png" />
+    <Content Include="Images\BrasaoBlumenau.jpg" />
+    <Content Include="Images\btAbrir.gif" />
+    <Content Include="Images\Calendar_scheduleHS.png" />
+    <Content Include="Images\cancelar.gif" />
+    <Content Include="Images\CEF.JPG" />
+    <Content Include="Images\cidade.png" />
+    <Content Include="Images\CodigoDeBarras\b.gif" />
+    <Content Include="Images\CodigoDeBarras\barra.gif" />
+    <Content Include="Images\CodigoDeBarras\BBLogo.gif" />
+    <Content Include="Images\CodigoDeBarras\BradescoLogo.gif" />
+    <Content Include="Images\CodigoDeBarras\CEF.JPG" />
+    <Content Include="Images\CodigoDeBarras\corte.gif" />
+    <Content Include="Images\CodigoDeBarras\HSBC.gif" />
+    <Content Include="Images\CodigoDeBarras\HSBC.jpg" />
+    <Content Include="Images\CodigoDeBarras\p.gif" />
+    <Content Include="Images\CodigoDeBarras\SANTANDER.jpg" />
+    <Content Include="Images\deselecionar.GIF" />
+    <Content Include="Images\excluir.gif" />
+    <Content Include="Images\FAEMA.PNG" />
+    <Content Include="Images\get_adobe_reader.png" />
+    <Content Include="Images\governo_de_sc.jpg" />
+    <Content Include="Images\hsbc.jpg" />
+    <Content Include="Images\icoSelecionar.gif" />
+    <Content Include="Images\Loading - Carregando.gif" />
+    <Content Include="Images\LogoHSBC.bmp" />
+    <Content Include="Images\logo_faema.jpg" />
+    <Content Include="Images\novo.gif" />
+    <Content Include="Images\ok.gif" />
+    <Content Include="Images\Paginamanutencao2.jpg" />
+    <Content Include="Images\SANTANDER.jpg" />
+    <Content Include="Images\selecionar.gif" />
+    <Content Include="Images\siteemManutencao.jpg" />
+    <Content Include="Images\sus.png" />
+    <Content Include="Images\Timoneiro\carta_consulta_ 2009_html_23db435.jpg" />
+    <Content Include="Images\Timoneiro\carta_consulta_ 2009_html_3c8235fb.jpg" />
+    <Content Include="Images\Timoneiro\carta_consulta_ 2009_html_4496b73b.jpg" />
+    <Content Include="Images\Timoneiro\carta_consulta_ 2009_html_m3e7bb0c1.jpg" />
+    <Content Include="Images\Timoneiro\carta_consulta_ 2009_html_m60ff794c.jpg" />
+    <Content Include="Images\Vizualizar.gif" />
+    <Content Include="Images\wait.gif" />
+    <Content Include="Images\white_background.jpg" />
+    <Content Include="Javascript\CallBackFunctions.js" />
+    <Content Include="PageLoginHub.aspx" />
+    <Content Include="PageLoginNovo.aspx" />
+    <Content Include="Pages\AlteracaoEndereco.aspx" />
+    <Content Include="Pages\FAEMA\AbrirProcessoComplementar.aspx" />
+    <Content Include="Pages\ArquivoUpload.aspx" />
+    <Content Include="Pages\ConsultasWeb\MinhasConsultas.aspx" />
+    <Content Include="Pages\FAEMA\AuA\AutorizacaoAmbiental.aspx" />
+    <Content Include="Pages\FAEMA\Averbacao.aspx" />
+    <Content Include="Pages\FAEMA\CertidoesDiversas.aspx" />
+    <Content Include="Pages\FAEMA\CompensacaoReposicaoFlorestal.aspx" />
+    <Content Include="Pages\FAEMA\DispensaLicenciamentoNovo.aspx" />
+    <Content Include="Pages\FAEMA\ImpressaoTaxasFaema.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\CadastrosTipo\CadastroTipoSolicitacaoProcesso.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\Consema.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\ConstrucaoAtividadeEconomica.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\Consulta.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\FormDescricaoAtivRealizada.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\FormularioRequerimento.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\Identificacao.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\RenovacaoLicencaAmbiental.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\TipoLicenciamento.aspx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\TipoSolicitacao.aspx" />
+    <Content Include="Pages\FAEMA\Projetos\ProjetoConstruir.aspx" />
+    <EmbeddedResource Include="Pages\FAEMA\Projetos\ProjetoLicenciamentoAmbiental.aspx" />
+    <Content Include="Pages\FAEMA\RestituicaoPgto.aspx" />
+    <Content Include="Pages\FAEMA\DispensaLicenciamento.aspx" />
+    <Content Include="Pages\FAEMA\ListaLicenciamentos.aspx" />
+    <Content Include="Pages\FAEMA\obterLicenciamentoAmbiental.aspx" />
+    <Content Include="Pages\FAEMA\ResumoProcesso\ImpressaoResumoProcesso.aspx" />
+    <Content Include="Pages\FAEMA\Terraplanagem.aspx" />
+    <Content Include="Pages\CaptchaJpegImage.aspx" />
+    <Content Include="Pages\FAEMA\AuA\AuA.aspx" />
+    <Content Include="Pages\FAEMA\dadosLicenca.aspx" />
+    <Content Include="Pages\FAEMA\obterLicenciamento.aspx" />
+    <Content Include="Pages\FAEMA\Projetos\ProjetoEstabelecer.aspx" />
+    <Content Include="Pages\ITBI\ProcessosITBI.aspx" />
+    <Content Include="Pages\LicencasAmbientais\EmissaoLicenca.aspx" />
+    <Content Include="Pages\ProcessosImobiliarios\Consultas.aspx" />
+    <Content Include="Pages\Siatu\Boleto.aspx" />
+    <Content Include="Pages\Siatu\CND\AutenticidadeCND.aspx" />
+    <Content Include="Pages\Siatu\CND\ConsultaCND.aspx" />
+    <Content Include="Pages\Siatu\CND\EmissaoCND.aspx" />
+    <Content Include="Pages\Siatu\CND\EmissaoCNDImovel.aspx" />
+    <Content Include="Pages\Siatu\CND\PreImpressaoCND.aspx" />
+    <Content Include="Pages\Siatu\DividasISSTLL.aspx" />
+    <Content Include="Pages\Siatu\Dividas\DividasTaxaDiversa.aspx" />
+    <Content Include="Pages\Siatu\Dividas\DividasBoleto.aspx" />
+    <Content Include="Pages\Siatu\Dividas\DividasIPTU.aspx" />
+    <Content Include="Pages\Siatu\Dividas\DividasISSTLL.aspx" />
+    <Content Include="Pages\Siatu\Dividas\DividasTributarias.aspx" />
+    <Content Include="Pages\Siatu\Dividas\NaoDisponivel.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasDA.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasDaDownload.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasISSHomologado.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasISSHomologadoDownload.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasISSTLL.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasIPTU.aspx" />
+    <Content Include="Pages\Siatu\Dividas\novo\DividasTributarias.aspx" />
+    <Content Include="Pages\Siatu\Imobiliario\ConsultaImovel\ConsultaImovel.aspx" />
+    <Content Include="Pages\Siatu\Imobiliario\ConsultaImovel\DadosImovel.aspx" />
+    <Content Include="Pages\Siatu\Imobiliario\ConsultaImovel\RelConsultaImovel.aspx" />
+    <Content Include="Pages\Siatu\Imobiliario\ConsultaImovel\ShowGoogleMap.aspx" />
+    <Content Include="Pages\Siatu\IPTU_ISS\dadoscadastrais.aspx" />
+    <Content Include="Pages\Siatu\IPTU_ISS\Default.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\Alvara.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\CDAProtesto.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\CDAProtestoADM.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\CDAProtestoDistribuidor.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\EmissaoAlvara.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\EmissaoParcelasRefis2013.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\Refis2013.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\RenovacaoAlvara.aspx" />
+    <Content Include="Controls\SelecionaAtos.ascx" />
+    <Content Include="Details.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Blob.ashx" />
+    <Content Include="Export.ashx" />
+    <Content Include="Images\Portal_contribuinte.jpg" />
+    <Content Include="Pages\Siatu\Mobiliario\RevalidaAlvara.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\wfAlvaraISS.aspx" />
+    <Content Include="Pages\Siatu\Mobiliario\wfIptu.aspx" />
+    <Content Include="Pages\Siatu\SimulacaoParcRenovar.aspx" />
+    <Content Include="Pages\Siatu\TermoConfissaoRefis.aspx" />
+    <Content Include="Pages\UsuarioNaoAutorizado.aspx" />
+    <Content Include="Pages\Visa\Cadastro\CadPessoa.aspx" />
+    <Content Include="Pages\Visa\Cadastro\EnvioArquivosSolicitacao.aspx" />
+    <Content Include="Pages\Visa\Cadastro\SolicitacaoCadastroMedico.aspx" />
+    <Content Include="Pages\Visa\Peticoes\Alvara.aspx" />
+    <Content Include="Pages\Visa\Peticoes\Licenca.aspx" />
+    <Content Include="Pages\Visa\Publico\AtoQuestionario.aspx" />
+    <Content Include="Pages\Visa\Publico\ImpressaoBoleto.aspx" />
+    <Content Include="Pages\Visa\Publico\InscricaoPalestraOnline.aspx" />
+    <Content Include="Pages\Visa\Publico\ResponsavelTecnico.aspx" />
+    <Content Include="Pages\Visa\Publico\VinculoEmpresaContador.aspx" />
+    <Content Include="Pages\Visa\Receituario\AutorizacaoReceituario.aspx" />
+    <Content Include="Pages\Visa\Receituario\ColaboradoresUnidadeSaude.aspx" />
+    <Content Include="Pages\Visa\Relatorio\Alvara.aspx" />
+    <Content Include="Pages\Visa\Relatorio\FormularioPeticao.aspx" />
+    <Content Include="Pages\Visa\Taxas\ImpressaoTaxas.aspx" />
+    <Content Include="Reports\Report.rdlc.xslt" />
+    <Content Include="ScriptHost.ashx" />
+    <Content Include="Page.Master" />
+    <Content Include="Teste.aspx" />
+    <Content Include="View.aspx" />
+    <None Include="Controllers\DataAquarium.xsd" />
+    <Content Include="DividasTributarias.master" />
+    <None Include="Export\Help\Manual Portal do Cidadão - Vigilância Sanitária PDF.rar" />
+    <None Include="Web References\WSDebitoPessoaProdam\ConsultaDebito.wsdl" />
+    <Content Include="Web References\WSDebitoPessoaProdam\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </Content>
+    <None Include="Web References\WSParcelamento\Parcela.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSParcelamento\ParcelamentoService.disco" />
+    <Content Include="WebUserControls\Construir_SelecionarProprietarioImovel.ascx" />
+    <Content Include="WebUserControls\DetalhesProcesso.ascx" />
+    <Content Include="WebUserControls\DocumentosRequeridosProcesso.ascx" />
+    <Content Include="WebUserControls\InfDeclaracaoDIF.ascx" />
+    <Content Include="WebUserControls\LancamentosProcesso.ascx" />
+    <Content Include="WebUserControls\LicencasRequeridasProjeto.ascx" />
+    <Content Include="WebUserControls\Licencas_LP_LI_LO.ascx" />
+    <Content Include="WebUserControls\ListadeMensagens.ascx" />
+    <Content Include="WebUserControls\ListaDocsRequeridosProcesso.ascx" />
+    <Content Include="WebUserControls\ListaOcorrenciasProcesso.ascx" />
+    <Content Include="WebUserControls\PopupEnvioArquivos.ascx" />
+    <Content Include="WebUserControls\SelecionarFinalidades.ascx" />
+    <Content Include="WebUserControls\SolicitacaoIsencao.ascx" />
+    <Content Include="WebUserControls\UploadArquivosCMSDK.ascx" />
+    <Content Include="WebUserControls\UploadArquivosProcesso.ascx" />
+    <Content Include="Pages\FAEMA\LicenciamentoAmbiental\LicenciamentoAmbiental.master" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSParcelamento\ParcelamentoService.wsdl" />
+    <None Include="Web References\WSParcelamento\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Pages\Alvaras\Alvara.resx">
+      <DependentUpon>Alvara.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Alvaras\subAlvaraCnaesSecundarios.resx">
+      <DependentUpon>subAlvaraCnaesSecundarios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\FAEMA\AuC\LicencaCorteVegetacao.resx">
+      <DependentUpon>LicencaCorteVegetacao.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\FAEMA\CapaProcesso.resx">
+      <DependentUpon>CapaProcesso.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\LicencasAmbientais\LicencaAmbiental.resx">
+      <DependentUpon>LicencaAmbiental.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Reports\ComprovanteInscricaoPalestra.rdlc" />
+    <EmbeddedResource Include="Reports\FormularioPeticao.rdlc" />
+    <EmbeddedResource Include="Reports\Siatu\ConsultaImovel.rdlc" />
+    <EmbeddedResource Include="Reports\Alvara.rdlc" />
+    <EmbeddedResource Include="Reports\InfoProcesso.rdlc" />
+    <EmbeddedResource Include="Reports\InfoProcessoLicenca.rdlc" />
+    <EmbeddedResource Include="Reports\LicencaTransporte.rdlc" />
+    <EmbeddedResource Include="Reports\Siatu\RelCND.rdlc" />
+    <EmbeddedResource Include="Reports\Siatu\XRCapaIptu.resx">
+      <DependentUpon>XRCapaIptu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Siatu\XRCapaIPTUSub.resx">
+      <DependentUpon>XRCapaIPTUSub.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Siatu\XRCapaISS.resx">
+      <DependentUpon>XRCapaISS.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\..\..\framework\6.0\FEESC.Framework.BLL\FEESC.Framework.BLL.csproj">
+      <Project>{878A5EC7-C64F-412E-8EC8-F21533DCED84}</Project>
+      <Name>FEESC.Framework.BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\feesc\FEESC.Model\FEESC.Model.csproj">
+      <Project>{1145fa3e-db07-4d5c-8f30-75e917cc98ae}</Project>
+      <Name>FEESC.Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\feesc\FEESC.Report\FEESC.Report.csproj">
+      <Project>{61394f31-f14c-4201-a029-5632347293e6}</Project>
+      <Name>FEESC.Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\feesc\FEESC.View\FEESC.View.csproj">
+      <Project>{693d10fd-ddca-491e-91a8-07a30c6bad49}</Project>
+      <Name>FEESC.View</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://localhost:50515/ServicoRelatorioConsulta.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSServicoRelatorioConsulta\</RelPath>
+      <UpdateFromURL>http://localhost:50515/ServicoRelatorioConsulta.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>FEESC_Web_App_WSServicoRelatorioConsulta_ServicoRelatorioConsulta</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:51410/ParcelamentoService.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSParcelamento\</RelPath>
+      <UpdateFromURL>http://localhost:51410/ParcelamentoService.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>FEESC_Web_App_WSParcelamento_ParcelamentoService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:52994/services/alvara.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSAlvara\</RelPath>
+      <UpdateFromURL>http://localhost:52994/services/alvara.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>FEESC_Web_App_WSAlvara_Alvara</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://www.blumenau.sc.gov.br/refixoteste/Ws/Token.asmx%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\RefixoLoginController\</RelPath>
+      <UpdateFromURL>http://www.blumenau.sc.gov.br/refixoteste/Ws/Token.asmx%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>FEESC_Web_App_RefixoLoginController_Token</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://www.blumenau.sc.gov.br/wsife/ConsultaDebito.asmx%3fop=ConsultaDebitoPessoa">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSDebitoPessoaProdam\</RelPath>
+      <UpdateFromURL>http://www.blumenau.sc.gov.br/wsife/ConsultaDebito.asmx%3fop=ConsultaDebitoPessoa</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>FEESC_Web_App_WSDebitoPessoaProdam_ConsultaDebito</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Bradesco\Certificado\" />
+    <Folder Include="Import\" />
+    <Folder Include="Pages\FAEMA\LicenciamentoAmbiental\CssLicenciamentoAmbiental\" />
+    <Folder Include="Pages\REGIM\" />
+    <Folder Include="Pages\Siatu\EmissaoBoletoDelphi\" />
+    <Folder Include="Pages\Siatu\Imobiliario\Logradouro\Relatorio\" />
+    <Folder Include="Properties\PublishProfiles\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\AnaliseDocumentosVisa\" />
+    <WCFMetadataStorage Include="Service References\ServicoRespostaRegin\" />
+    <WCFMetadataStorage Include="Service References\WsEmailLocal\" />
+    <WCFMetadataStorage Include="Service References\WsEmail\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>58830</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52992/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <PropertyGroup>
+    <PreBuildEvent>DEL /F /Q /S "$(ProjectDir)\UserControl\*"
+for /D %25%25i in ("$(ProjectDir)\UserControl\*") do RD /S /Q "%25%25i"
+C:\Windows\System32\xcopy "$(SolutionDir)\feesc\FEESC.View\*.ascx" "$(ProjectDir)\UserControl" /s /i /y</PreBuildEvent>
+    <PostBuildEvent>IF NOT $(ConfigurationName) == Release GOTO :END
+  "C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\aspnet_compiler.exe" -f -fixednames -p  $(ProjectDir) -v / $(SolutionDir)\release_tmp"
+:END</PostBuildEvent>
+  </PropertyGroup>
+</Project>

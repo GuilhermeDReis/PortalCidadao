@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscAgendaCDL" table="FEESC.BSC_AGENDA" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_AGENDA</param>
+      </generator>
+    </id>
+    <property name="IdAgendaIndicador" column="ID_AGENDA_INDICADOR" type="System.Int32" />
+    <property name="DataInicio" column="DATA_INICIO" type="System.DateTime" />
+    <property name="DataFim" column="DATA_FIM" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

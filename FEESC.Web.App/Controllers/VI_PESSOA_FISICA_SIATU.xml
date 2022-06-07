@@ -1,0 +1,150 @@
+<dataController name="VI_PESSOA_FISICA_SIATU" conflictDetection="overwriteChanges" label="Pessoa Física Siatu" xmlns="urn:schemas-codeontime-com:data-aquarium" 
+				actionHandlerType="FEESC.Web.App.VI_PESSOA_FISICA_SIATU, FEESC.Web.App">
+  <commands>        
+    <command id="select" type="Text">
+      <text>
+  <![CDATA[
+select
+ VPFS.ID_PESSOA
+, VPFS.CPF_CNPJ
+, VPFS.CPF_CNPJ_PESQUISA CPF_CNPJ_FORM
+, VPFS.RAZAO_SOCIAL
+, VPFS.ID_LOGRADOURO
+, L_IL.DESCRICAO L_IL_DESCRICAO
+, L_IL.DESCRICAO DESCRICAO_LOGRAD_BLU
+, VPFS.NUMERO
+, VPFS.COMPLEMENTO
+, VPFS.CEP
+, VPFS.ID_BAIRRO
+, B_IB.DESCRICAO B_IB_DESCRICAO
+, VPFS.ID_ESTADO
+, E_IE.SIGLA E_IE_SIGLA
+, VPFS.ID_MUNICIPIO
+, M_IM.DESCRICAO M_IM_DESCRICAO
+, VPFS.TELEFONE
+, VPFS.EMAIL
+, VPFS.DATA_NASC
+, VPFS.RG
+, VPFS.NOME_MAE 
+, VPFS.LOGRADOURO LOGRAD_FORA_BLU
+, VPFS.NUM_LOGRAD NUM_LOGRAD_FORA_BLU
+, VPFS.BAIRRO BAIRO_FORA_BLU
+, VPFS.CEP_LOGRAD CEP_FORA_BLU
+  
+from VI_PESSOA_FISICA_SIATU VPFS
+
+left join SIATUBLU.LOGRADOURO L_IL on L_IL.ID_LOGRADOURO = VPFS.ID_LOGRADOURO
+left join SIATUBLU.BAIRRO B_IB on B_IB.ID_BAIRRO = VPFS.ID_BAIRRO
+left join SIATUBLU.ESTADO E_IE on E_IE.ID_ESTADO = VPFS.ID_ESTADO
+left join SIATUBLU.MUNICIPIO M_IM on M_IM.ID_MUNICIPIO = VPFS.ID_MUNICIPIO
+
+order by VPFS.CPF_CNPJ
+]]></text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PESSOA" label="Id Pessoa" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="LOGRAD_FORA_BLU" label="Logradouro (Fora de Blumenau)" type="String" allowNulls="true"/>
+    <field name="NUM_LOGRAD_FORA_BLU" label="Num. Logradouro (Fora de Blumenau)" type="String" allowNulls="true"/>
+    <field name="BAIRO_FORA_BLU" label="Bairro (Fora de Blumenau)" type="String" allowNulls="true"/>
+    <field name="CEP_FORA_BLU" label="Cep (Fora de Blumenau)" type="String" allowNulls="true"/>   
+    <field name="CPF_CNPJ" label="CPF" type="String" allowNulls="false" />
+    <field name="CPF_CNPJ_FORM" label="CPF (Somente num.)" type="String" allowNulls="false" />
+    <field name="CPF_CNPJ_PESQUISA" label="CPF/CNPJ Pesquisa" type="String" readOnly="true" />
+    <field name="RAZAO_SOCIAL" label="Nome" type="String" allowNulls="false" />
+    <field name="L_IL_DESCRICAO" label="Logradouro" type="String" readOnly="false" />
+    <field name="DESCRICAO_LOGRAD_BLU" label="Logradouro (SOMENTE BLUMENAU) " type="String" readOnly="true" />
+    <field name="ID_LOGRADOURO" label="Logradouro" type="Int32" allowNulls="true">
+      <items style="Lookup" dataController="LOGRADOURO"/>
+    </field>
+    <field name="NUMERO" label="Num." type="Int32" allowNulls="false" />    
+    <field name="COMPLEMENTO" label="Complemento" type="String" allowNulls="true" />
+    <field name="CEP" label="Cep" type="String" allowNulls="false" />
+    <field name="B_IB_DESCRICAO" label="Bairro (SOMENTE BLUMENAU)" type="String" readOnly="false" />
+    <field name="ID_BAIRRO" label="Bairro" type="Int32" allowNulls="true">
+      <items style="Lookup" dataController="BAIRRO" />
+    </field>
+    <field name="E_IE_SIGLA" label="Estado" type="String" readOnly="true" />
+    <field name="ID_ESTADO" label="Estado" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="ESTADO"/>
+    </field>
+    <field name="M_IM_DESCRICAO" label="Município" type="String" readOnly="true" />
+    <field name="ID_MUNICIPIO" label="Município" type="Int32" allowNulls="false">
+      <items style="Lookup" dataController="MUNICIPIO"/>
+    </field>
+    <field name="TELEFONE" label="Telefone" type="String" allowNulls="true"/>
+    <field name="EMAIL" label="E-mail" type="String" allowNulls="true"/>
+    <field name="DATA_NASC" label="Data Nascimento" type="DateTime" allowNulls="false"/>
+    <field name="RG" label="Rg" type="String" allowNulls="false" />
+    <field name="NOME_MAE" label="Nome da mãe" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de Pessoa Física Siatu">
+      <headerText><![CDATA[Essa é a lista de registros de Pessoa Física Siatu]]></headerText>
+      <dataFields>
+        <dataField fieldName="CPF_CNPJ" columns="25" />
+        <dataField fieldName="RAZAO_SOCIAL" />
+        <dataField fieldName="ID_LOGRADOURO" aliasFieldName="L_IL_DESCRICAO" />
+        <dataField fieldName="NUMERO" />        
+        <dataField fieldName="COMPLEMENTO" />
+        <dataField fieldName="CEP" />
+        <dataField fieldName="ID_BAIRRO" aliasFieldName="B_IB_DESCRICAO" />
+        <dataField fieldName="ID_ESTADO" aliasFieldName="E_IE_SIGLA" />
+        <dataField fieldName="ID_MUNICIPIO" aliasFieldName="M_IM_DESCRICAO" />
+        <dataField fieldName="TELEFONE" />
+        <dataField fieldName="EMAIL" />
+        <dataField fieldName="DATA_NASC" />
+        <dataField fieldName="RG" />
+        <dataField fieldName="NOME_MAE" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Pessoa Física Siatu">
+      <headerText><![CDATA[Esse é o cadastro de Pessoa Física Siatu]]></headerText>
+      <categories>
+        <category headerText="Pessoa Física Siatu">
+          <description><![CDATA[Para pessoa da cidade de Blumenau selecione o bairro e logradou já cadastrados. 
+                                Caso o logradou não estiver cadastrado entrar em contato com o setor de cadastro técnico da prefeitura <br/>
+                                Atentar para que o CEP esteja cadastrado na rua.
+                                ]]></description>
+          <dataFields>
+            <dataField fieldName="CPF_CNPJ_FORM" />
+            <dataField fieldName="RAZAO_SOCIAL" />
+            <dataField fieldName="ID_ESTADO" aliasFieldName="E_IE_SIGLA" />
+            <dataField fieldName="ID_MUNICIPIO" aliasFieldName="M_IM_DESCRICAO" />
+            <dataField fieldName="ID_BAIRRO" aliasFieldName="B_IB_DESCRICAO" />
+            <dataField fieldName="BAIRO_FORA_BLU"/>
+            <dataField fieldName="ID_LOGRADOURO" aliasFieldName="DESCRICAO_LOGRAD_BLU" />
+            <dataField fieldName="LOGRAD_FORA_BLU"/>            
+            <dataField fieldName="NUMERO" />            
+            <dataField fieldName="COMPLEMENTO" />
+            <dataField fieldName="CEP" columns="15" />                       
+            <dataField fieldName="TELEFONE" columns="15" />
+            <dataField fieldName="EMAIL" />
+            <dataField fieldName="DATA_NASC" columns="25"/>
+            <dataField fieldName="RG" columns="25" />
+            <dataField fieldName="NOME_MAE" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Novo">
+      -<!--<action commandName="New" headerText="Novo" commandArgument="form" />-->
+      <action commandName="Navigate" commandArgument="javascript:window.parent.CreateWindow('win_cad_pess','Cadastro de pessoa física ','Pages/CadastroPessoa.aspx')" headerText="Cadastrar nova pessoa"/>
+    </actionGroup>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+      <action commandName="Edit" headerText="Alterar" commandArgument="form"/>
+      
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />
+      <action commandName="Edit" headerText="Editar" whenLastCommandName="Select" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />      
+    </actionGroup>
+  </actions>
+</dataController>

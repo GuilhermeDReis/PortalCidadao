@@ -1,0 +1,61 @@
+<dataController name="ATIVIDADE_ECONOMICA_CNAE" conflictDetection="overwriteChanges" label="Atividade Econômica CNAE" xmlns="urn:schemas-codeontime-com:data-aquarium">
+	<commands>			
+		<command id="select" type="Text">
+			<text>
+				<![CDATA[
+SELECT   AEC.ID_ATIVIDADE_ECONOMICA_CNAE, AEC.CODIGO, AEC.DESCRICAO,
+         AEC.ATIVO, AEC.ID_FISCALIZ_SERVICO, FISSER.ALIQUOTA
+    FROM SIATUBLU.ATIVIDADE_ECONOMICA_CNAE AEC,
+         SIATUBLU.FISCALIZ_SERVICO FISSER
+   WHERE AEC.ID_FISCALIZ_SERVICO = FISSER.ID_FISCALIZ_SERVICO
+     AND AEC.ID_FISCALIZ_SERVICO IS NOT NULL
+     AND AEC.ATIVO = 'S'
+ORDER BY AEC.DESCRICAO
+]]>
+			</text>
+		</command>
+	</commands>
+	<fields>
+		<field name="ID_ATIVIDADE_ECONOMICA_CNAE" label="Código" type="Int32" allowNulls="false" isPrimaryKey="true" />
+		<field name="CODIGO" label="Código" type="Int32" allowNulls="false" />
+		<field name="DESCRICAO" label="Descrição" type="String" allowNulls="false" />
+		<field name="ATIVO" label="Ativo" type="String" allowNulls="false" />
+    <field name="ID_FISCALIZ_SERVICO" label="Fiscaliz Servico" type="Int32" allowNulls="false" />
+    <field name="ALIQUOTA" label="Alíquota" type="Double" allowNulls="false" />
+  </fields>
+	<views>
+		<view id="grid" type="Grid" commandId="select" label="Lista de Atividade Econômica CNAE Ativas">
+			<headerText><![CDATA[Essa é a lista de registros de Atividade Econômica CNAE Ativos]]></headerText>
+			<dataFields>
+				<dataField fieldName="CODIGO" />
+				<dataField fieldName="DESCRICAO" />
+				<dataField fieldName="ATIVO" hidden="true" />
+        <dataField fieldName="ID_FISCALIZ_SERVICO" hidden="true" />
+        <dataField fieldName="ALIQUOTA" />
+      </dataFields>
+		</view>
+		<view id="form" type="Form" commandId="select" label="Formulário de Atividade Econômica CNAE">
+			<headerText><![CDATA[Esse é o cadastro de AtividadeS Econômica CNAE]]></headerText>
+			<categories>
+				<category headerText="Atividade Econômica CNAE">
+					<description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+					<dataFields>
+						<dataField fieldName="CODIGO" />
+						<dataField fieldName="DESCRICAO" />
+						<dataField fieldName="ATIVO" hidden="true" />
+            <dataField fieldName="ID_FISCALIZ_SERVICO" hidden="true" />
+            <dataField fieldName="ALIQUOTA" />
+          </dataFields>
+				</category>
+			</categories>
+		</view>
+	</views>
+	<actions>
+		<actionGroup scope="Grid" headerText="Ações Grid">
+			<action commandName="Select" headerText="Selecionar" commandArgument="form" />
+		</actionGroup>
+		<actionGroup scope="Form" headerText="Ações Grid">
+			<action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+		</actionGroup>
+	</actions>
+</dataController>

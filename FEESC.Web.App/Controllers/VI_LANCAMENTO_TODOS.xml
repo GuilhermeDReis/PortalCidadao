@@ -1,0 +1,93 @@
+<dataController name="VI_LANCAMENTO_TODOS" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.VI_LANCAMENTO_TODOS, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.VI_LANCAMENTO_TODOS, FEESC.Web.App">
+
+
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   ID_LANCAMENTO, TRIBUTO, DATA_EMISSAO,DATA_ACEITE, VALOR_SALDO, NUM_PROCESSO,VALOR_LANCAMENTO, 
+         NUM_ALVARA_LICENCA, TIPO_PROCESSO, ID_PESSOA,SITUACAO,DESCRICAO_TAXA,EXERCICIO,ID_TRIBUTO
+    FROM siatublu.VI_LANCAMENTO_TODOS 
+    order by tributo,DATA_EMISSAO DESC
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_LANCAMENTO" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true"  />
+    <field name="TRIBUTO" label="Tributo" type="String" allowNulls="false" />
+    <field name="DATA_EMISSAO" label="Data Emissão" type="DateTime" allowNulls="false" />
+    <field name="DATA_ACEITE" label="Data Aceite" type="DateTime" allowNulls="false" />
+    <field name="VALOR_SALDO" label="Saldo Devedor Atualiz." type="Double" allowNulls="false" />
+    <field name="VALOR_LANCAMENTO" label="Valor Lançamento" type="Double" allowNulls="false" />
+    <field name="NUM_PROCESSO" label="Processo" type="String" allowNulls="false" />
+    <field name="NUM_ALVARA_LICENCA" label="Nº Alvára/Licença" type="String" allowNulls="false" />
+    <field name="TIPO_PROCESSO" label="Tipo Processo" type="String" allowNulls="false" />
+    <field name="ID_PESSOA" label="id pessoa" type="Int32" allowNulls="false" />
+    <field name="SITUACAO" label="Situação" type="String" allowNulls="false" />
+    <field name="DESCRICAO_TAXA" label="Descrição" type="String" allowNulls="false" />
+    <field name="EXERCICIO" label="Exercício" type="Int32" allowNulls="false" />
+    <field name="ID_TRIBUTO" label="ID_TRIBUTO" type="Int32" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lançamentos">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_TRIBUTO" hidden="true" />
+        <dataField fieldName="ID_LANCAMENTO" hidden="true" />
+        <dataField fieldName="EXERCICIO" />
+        <dataField fieldName="TRIBUTO" />
+        <dataField fieldName="DESCRICAO_TAXA" />
+        <dataField fieldName="DATA_EMISSAO" />
+        <dataField fieldName="DATA_ACEITE" />
+        <dataField fieldName="VALOR_LANCAMENTO" />
+        <dataField fieldName="VALOR_SALDO" />
+        <dataField fieldName="SITUACAO" />
+        <dataField fieldName="NUM_PROCESSO" />
+        <dataField fieldName="NUM_ALVARA_LICENCA" />
+        <dataField fieldName="TIPO_PROCESSO" />
+        <dataField fieldName="ID_PESSOA"  hidden="true"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Lançamentos">
+      <headerText><![CDATA[Lançamentos]]></headerText>
+      <categories>
+        <category headerText="Lançamentos">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_TRIBUTO" hidden="true" />
+            <dataField fieldName="ID_LANCAMENTO" hidden="true" />
+            <dataField fieldName="EXERCICIO" />
+            <dataField fieldName="TRIBUTO" />
+            <dataField fieldName="DESCRICAO_TAXA" />
+            <dataField fieldName="DATA_EMISSAO" />
+            <dataField fieldName="DATA_ACEITE" />
+            <dataField fieldName="VALOR_LANCAMENTO" />
+            <dataField fieldName="VALOR_SALDO" />
+            <dataField fieldName="SITUACAO" />
+            <dataField fieldName="NUM_PROCESSO" />
+            <dataField fieldName="NUM_ALVARA_LICENCA" />
+            <dataField fieldName="TIPO_PROCESSO" />
+            <dataField fieldName="ID_PESSOA"  hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+      <action commandName="Custom" headerText="Emitir" commandArgument="Emitir"/>
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

@@ -1,0 +1,238 @@
+<dataController name="GN_DOC_PROCESSO" conflictDetection="overwriteChanges"
+                label="Gn Doc Processo"
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.GN_DOC_PROCESSO, FEESC.Web.App">
+  <commands>
+    <command id="GetSequence" type="Text" event="Inserting">
+      <text><![CDATA[select SQ_GN_DOC_PROCESSO.NEXTVAL from dual]]></text>
+      <output>
+        <fieldOutput fieldName="ID" />
+      </output>
+    </command>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+select
+  NOR.ID
+, NOR.ID_GN_PROCESSO
+, NOR.ID_DOCUMENTO
+, NVL(NOR.ID_ARQUIVO,0) ID_ARQUIVO
+, NOR.DATA_RECEBIMENTO
+, NOR.DEFERIDO
+, A.ARQUIVO
+, DC.DESCRICAO
+, DC.FISICO
+, '' PARECER 
+, (P.NUMERO || '/'|| P.EXERCICIO) PROCESSO
+, NOR.SOLICITADO_NOVA_COPIA
+, NOR.SOLICITADO_PORTAL
+, FA.ID AS ID_FM_ANALISE_PROCESSO
+, FA.DESCRICAO ANALISE
+, NOR.ID_SECRETARIA
+, NOR.SITUACAO
+from GN_DOC_PROCESSO NOR  
+  INNER JOIN FM_ANALISE_PROCESSO FA ON FA.ID = NOR.ID_FM_ANALISE_PROCESSO 
+  LEFT JOIN SIATUBLU.ARQUIVO A ON A.ID_ARQUIVO = NOR.ID_ARQUIVO  
+  INNER JOIN FEESC.VS_DOCUMENTO DC ON DC.ID = NOR.ID_DOCUMENTO
+  LEFT JOIN GN_SECRETARIA GS ON GS.ID = NOR.ID_SECRETARIA
+  INNER JOIN GN_PROCESSO GP ON GP.ID = NOR.ID_GN_PROCESSO 
+  INNER JOIN SIATUBLU.PROCESSO P ON P.ID_PROCESSO = GP.ID_PROCESSO
+
+order by NOR.ID DESC
+]]>
+      </text>
+    </command>
+    <command id="selectERP" type="Text">
+      <text>
+        <![CDATA[
+select
+  NOR.ID
+, NOR.ID_GN_PROCESSO
+, NOR.ID_DOCUMENTO
+, NVL(NOR.ID_ARQUIVO,0) ID_ARQUIVO
+, NVL(du.documentid, 0) documentid
+, NOR.DATA_RECEBIMENTO
+, NOR.DEFERIDO
+, DU.CONTENT ARQUIVO
+, DC.DESCRICAO
+, DC.FISICO
+, '' PARECER 
+, (P.NUMERO || '/'|| P.EXERCICIO) PROCESSO
+, NOR.SOLICITADO_NOVA_COPIA
+, NOR.SOLICITADO_PORTAL
+, FA.ID AS ID_FM_ANALISE_PROCESSO
+, FA.DESCRICAO ANALISE
+, NOR.ID_SECRETARIA
+, NOR.SITUACAO
+from GN_DOC_PROCESSO NOR  
+  INNER JOIN FM_ANALISE_PROCESSO FA ON FA.ID = NOR.ID_FM_ANALISE_PROCESSO 
+  LEFT JOIN erp.doc$_documento_upload du ON du.documentid = NOR.id_arquivo  AND du.documentid > 0
+  INNER JOIN FEESC.VS_DOCUMENTO DC ON DC.ID = NOR.ID_DOCUMENTO
+  LEFT JOIN GN_SECRETARIA GS ON GS.ID = NOR.ID_SECRETARIA
+  INNER JOIN GN_PROCESSO GP ON GP.ID = NOR.ID_GN_PROCESSO 
+  INNER JOIN SIATUBLU.PROCESSO P ON P.ID_PROCESSO = GP.ID_PROCESSO
+
+order by NOR.ID DESC
+]]>
+      </text>
+    </command>
+    <command id="selectDocFisico" type="Text">
+      <text>
+        <![CDATA[
+select
+  NOR.ID
+, NOR.ID_GN_PROCESSO
+, NOR.ID_DOCUMENTO
+, NVL(NOR.ID_ARQUIVO,0) ID_ARQUIVO
+, NVL(du.documentid, 0) documentid
+, NOR.DATA_RECEBIMENTO
+, NOR.DEFERIDO
+, DU.CONTENT ARQUIVO
+, DC.DESCRICAO
+, DC.FISICO
+, '' PARECER 
+, (P.NUMERO || '/'|| P.EXERCICIO) PROCESSO
+, NOR.SOLICITADO_NOVA_COPIA
+, NOR.SOLICITADO_PORTAL
+, FA.ID AS ID_FM_ANALISE_PROCESSO
+, FA.DESCRICAO ANALISE
+, NOR.ID_SECRETARIA
+, NOR.SITUACAO
+from GN_DOC_PROCESSO NOR  
+  left JOIN FM_ANALISE_PROCESSO FA ON FA.ID = NOR.ID_FM_ANALISE_PROCESSO 
+  LEFT JOIN erp.doc$_documento_upload du ON du.documentid = NOR.id_arquivo  AND du.documentid > 0
+  INNER JOIN FEESC.VS_DOCUMENTO DC ON DC.ID = NOR.ID_DOCUMENTO AND DC.FISICO = 1
+  LEFT JOIN GN_SECRETARIA GS ON GS.ID = NOR.ID_SECRETARIA
+  INNER JOIN GN_PROCESSO GP ON GP.ID = NOR.ID_GN_PROCESSO 
+  INNER JOIN SIATUBLU.PROCESSO P ON P.ID_PROCESSO = GP.ID_PROCESSO
+
+order by NOR.ID DESC
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="ID_GN_PROCESSO" label="Gn Processo" type="Int32" allowNulls="true" />
+    <field  name="ID_FM_ANALISE_PROCESSO" label="Análise" type="Int32"/>
+    <field name="ID_DOCUMENTO" label="Documento" type="Int32" allowNulls="false"/>
+    <field name="ID_ARQUIVO" label="Arquivo" type="Int32" allowNulls="false" readOnly="true" />
+    <field name="DATA_RECEBIMENTO" label="Data Recebimento" type="DateTime" allowNulls="true" dataFormatString="dd/MM/yyyy HH:mm:ss" readOnly="true" />
+    <field name="DOCUMENTID" label="DOCUMENTID" type="String" />
+    <field name="ARQUIVO" type="Byte[]" onDemand="true" readOnly="true"
+        sourceFields="DOCUMENTID"
+        onDemandHandler="ArquivosBlobERP" onDemandStyle="Link" 
+        allowQBE="false" allowSorting="false" label="Arquivo PDF" 
+    />
+    <field name="DESCRICAO" label="Documento" type="String" allowNulls="true" />
+    <field name="FISICO" label="Doc. Físico" type="Boolean" allowNulls="true" />
+    <field name="DEFERIDO" label="Deferido" type="String" allowNulls="true" >
+      <items style="DropDownList" >
+        <item value="S" text="Sim"/>
+        <item value="N" text="Não"/>
+      </items>
+    </field>
+    <field name="PARECER" label="Em caso de indeferiemento preencher campo abaixo." type="String" />
+    <field name="PROCESSO" label="Processo" type="String"/>
+    <field name="SOLICITADO_NOVA_COPIA" label="Nova Copia" type="Boolean" allowNulls="true" />
+    <field name="SOLICITADO_PORTAL" label="Doc. Portal" type="Boolean" allowNulls="false" />
+    <field name="ANALISE" label="Análise" type="String"/>
+    <field name="ID_SECRETARIA" label="Secretaria" type="Int32">
+      <items style="DropDownList" dataController="GN_SECRETARIA" dataTextField="DESCRICAO" dataValueField="ID"/>
+    </field>
+    <field name="SITUACAO" label="Situação" type="String" allowNulls="true">
+      <items style="DropDownList">
+        <item value="0" text="Inativo"/>
+        <item value="1" text="Ativo"/>
+        <item value="2" text="Cancelado"/>
+      </items>
+    </field>
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="selectERP" label="Lista Documentos">
+      <headerText><![CDATA[Essa é a lista de registros de Gn Doc Processo]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID" hidden="true"/>
+        <dataField fieldName="ID_GN_PROCESSO" hidden="true" />
+        <dataField fieldName="ID_FM_ANALISE_PROCESSO" />
+        <dataField fieldName="ID_SECRETARIA"/>
+        <dataField fieldName="ID_DOCUMENTO" hidden="true" />
+        <dataField fieldName="DOCUMENTID" hidden="true"/>
+        <dataField fieldName="ANALISE" hidden="false"/>
+        <dataField fieldName="DESCRICAO" />
+        <dataField fieldName="ARQUIVO"  />
+        <dataField fieldName="FISICO"/>
+        <dataField fieldName="ID_ARQUIVO" hidden="true" />        
+        <dataField fieldName="DATA_RECEBIMENTO" />
+        <dataField fieldName="DEFERIDO" />        
+        <dataField fieldName="SOLICITADO_NOVA_COPIA" hidden="true"  />
+        <dataField fieldName="SOLICITADO_PORTAL" />
+        <dataField fieldName="PROCESSO" hidden="true"/>
+        <dataField fieldName="SITUACAO"/>
+      </dataFields>
+    </view>
+    <view id="gridFisico" type="Grid" commandId="selectDocFisico" label="Documentos físicos">
+      <headerText><![CDATA[Documentos físicos do processo]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID" hidden="true"/>
+        <dataField fieldName="ID_GN_PROCESSO" hidden="true" />
+        <dataField fieldName="ID_FM_ANALISE_PROCESSO" />
+        <dataField fieldName="ID_SECRETARIA"/>
+        <dataField fieldName="ID_DOCUMENTO" hidden="true" />
+        <dataField fieldName="DOCUMENTID" hidden="true"/>
+        <dataField fieldName="ANALISE" hidden="false"/>
+        <dataField fieldName="DESCRICAO" />
+        <dataField fieldName="ARQUIVO"  />
+        <dataField fieldName="FISICO"/>
+        <dataField fieldName="ID_ARQUIVO" hidden="true" />
+        <dataField fieldName="DATA_RECEBIMENTO" />
+        <dataField fieldName="DEFERIDO" />
+        <dataField fieldName="SOLICITADO_NOVA_COPIA" hidden="true"  />
+        <dataField fieldName="SOLICITADO_PORTAL" />
+        <dataField fieldName="PROCESSO" hidden="true"/>
+        <dataField fieldName="SITUACAO"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="selectERP" label="Formulário de Gn Doc Processo">
+      <headerText><![CDATA[Esse é o cadastro de Gn Doc Processo]]></headerText>
+      <categories>
+        <category headerText="Gn Doc Processo">
+          <description><![CDATA[Informe os dados para Gn Doc Processo]]></description>
+          <dataFields>
+            <dataField fieldName="ID" hidden="true"/>
+            <dataField fieldName="ID_FM_ANALISE_PROCESSO" hidden="true" aliasFieldName="ANALISE" />
+            <dataField fieldName="ID_GN_PROCESSO" hidden="true" />           
+            <dataField fieldName="DESCRICAO" readOnly="true" />
+            <dataField fieldName="FISICO" readOnly="true" />
+            <dataField fieldName="DOCUMENTID" aliasFieldName="ARQUIVO" hidden="true"/>
+            <dataField fieldName="ARQUIVO" />
+            <dataField fieldName="DATA_RECEBIMENTO" />
+            <dataField fieldName="DEFERIDO" />
+            <dataField fieldName="SOLICITADO_NOVA_COPIA" />            
+            <dataField fieldName="PARECER" textMode="RichText" rows="5" columns="100"/>
+            <dataField fieldName="SITUACAO" hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>  
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Novo">
+      <!--<action commandName="New" headerText="Novo" commandArgument="form" />
+      <action commandName="Navigate" commandArgument="javascript:window.parent.CreateModalWindow('win_manu_ag_{ID}', 'Adiciona documentos - {ID}', 'View.aspx?est=1738&amp;ID={ID}')" headerText="Adiciona documetos"/>
+      -->
+    </actionGroup>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+      <action commandName="Edit" headerText="Editar/Deferir" commandArgument="form"  />      
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />     
+      <action commandName="Edit" headerText="Editar" whenLastCommandName="Select" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />
+    </actionGroup>
+  </actions>
+</dataController>

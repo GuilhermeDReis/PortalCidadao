@@ -1,0 +1,16 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcComentarioCDL" table="OC_COMENTARIO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_COMENTARIO</param>
+      </generator>
+    </id>
+    <many-to-one class="OcOcorrenciaCDL" name="Ocorrencia" column="ID_OCORRENCIA" />
+    <property name="Comentario" column="COMENTARIO" type="AnsiString" />
+    <property name="DataComentario" column="DATA_COMENTARIO" type="System.DateTime" />
+    <property name="Liberado" column="LIBERADO" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" />
+    <property name="LiberadoSolic" column="LIBERADO_SOLIC" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" />
+    <property name="DataLiberacao" column="DATA_LIBERACAO" type="System.DateTime" />
+    <many-to-one class="FEESC.Framework.CDL.SisUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+  </class>
+</hibernate-mapping>

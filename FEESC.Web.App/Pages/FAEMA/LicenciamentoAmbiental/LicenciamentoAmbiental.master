@@ -1,0 +1,29 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Page.Master" AutoEventWireup="true" CodeBehind="LicenciamentoAmbiental.master.cs"
+    Inherits="FEESC.Web.App.Pages.FAEMA.LicenciamentoAmbiental.LicenciamentoAmbiental" %>
+
+<%@ MasterType VirtualPath="~/Page.Master" %>
+<%@ Register Assembly="FEESC.Componentes" Namespace="FEESC.Componentes" TagPrefix="cc1" %>
+<%@ Register Assembly="DevExpress.Web.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+
+
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentBody" runat="server">
+    <div style="padding: 10px; margin-left: 200px">
+        <dx:ASPxLoadingPanel ID="lpCancelar" ClientInstanceName="lpCancelar" runat="server" Theme="Office2010Silver" Modal="true" Text="Cancelando processo, por favor aguarde...&lt;br /&gt;Você será redirecionado automaticamente."></dx:ASPxLoadingPanel>
+        <cc1:FPopupAvisoCallback ID="FPopupAvisoCallback1" runat="server"></cc1:FPopupAvisoCallback>
+        <asp:ContentPlaceHolder ID="contentLicenciamentoAmbiental" runat="server">
+        </asp:ContentPlaceHolder>
+        <br />
+        <br />
+        <dx:ASPxButton ID="btnCancelarBottom" runat="server" Text="Cancelar abertura do processo" Theme="Office2010Silver" AutoPostBack="False" ClientInstanceName="btnCancelar" OnClick="btnCancelar_Click">
+            <ClientSideEvents Click="function(s, e) {
+		e.processOnServer = false;
+	if (confirm('Tem certeza que deseja cancelar todo o processo?')){
+		lpCancelar.Show();
+		e.processOnServer = true;
+} 
+}" />
+        </dx:ASPxButton>
+    </div>
+</asp:Content>

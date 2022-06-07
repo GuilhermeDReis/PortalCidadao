@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+  <siteMapNode url="" title="">
+    <siteMapNode url="~/AlterarSenha.aspx" title="Cadastro e alteração de Senhas" />
+    <siteMapNode url="~/App_Offline.html" title=" SIATU WEB - Sistema indisponível" />
+    <siteMapNode url="~/Controllers/" title="Controllers">
+      <siteMapNode url="~/Controllers/ALVARA_LICENCA_VENCIMENTO_PROXIMO.xml" title="ALVARA_LICENCA_VENCIMENTO_PROXIMO.xml" />
+      <siteMapNode url="~/Controllers/ATIVIDADE_ECONOMICA_CNAE.xml" title="ATIVIDADE_ECONOMICA_CNAE.xml" />
+      <siteMapNode url="~/Controllers/ATO.xml" title="ATO.xml" />
+      <siteMapNode url="~/Controllers/BAIRRO.xml" title="BAIRRO.xml" />
+      <siteMapNode url="~/Controllers/CAD_PESSOA.xml" title="CAD_PESSOA.xml" />
+      <siteMapNode url="~/Controllers/DES.xml" title="DES.xml" />
+      <siteMapNode url="~/Controllers/DES_ATIV_CNAE.xml" title="DES_ATIV_CNAE.xml" />
+      <siteMapNode url="~/Controllers/DES_PESSOA.xml" title="DES_PESSOA.xml" />
+      <siteMapNode url="~/Controllers/ESTADO.xml" title="ESTADO.xml" />
+      <siteMapNode url="~/Controllers/HISTORICO_PROCESSO.xml" title="HISTORICO_PROCESSO.xml" />
+      <siteMapNode url="~/Controllers/IF_DES_DIF.xml" title="IF_DES_DIF.xml" />
+      <siteMapNode url="~/Controllers/LANCAMENTOS_VENCIMENTO_PROXIMO.xml" title="LANCAMENTOS_VENCIMENTO_PROXIMO.xml" />
+      <siteMapNode url="~/Controllers/MUNICIPIO.xml" title="MUNICIPIO.xml" />
+      <siteMapNode url="~/Controllers/PAISES.xml" title="PAISES.xml" />
+      <siteMapNode url="~/Controllers/PESSOA_SIATU.xml" title="PESSOA_SIATU.xml" />
+      <siteMapNode url="~/Controllers/PESSOA_VISA_PORTAL.xml" title="PESSOA_VISA_PORTAL.xml" />
+      <siteMapNode url="~/Controllers/QUESTIONARIO_QUESTAO.xml" title="QUESTIONARIO_QUESTAO.xml" />
+      <siteMapNode url="~/Controllers/QUESTIONARIOS_ATO.xml" title="QUESTIONARIOS_ATO.xml" />
+      <siteMapNode url="~/Controllers/SIATUBLU.ATIVIDADE_ECONOMICA_CBO.xml" title="SIATUBLU.ATIVIDADE_ECONOMICA_CBO.xml" />
+      <siteMapNode url="~/Controllers/VI_ALVARA_LICENCA.xml" title="VI_ALVARA_LICENCA.xml" />
+      <siteMapNode url="~/Controllers/VI_DOCUMENTOS.xml" title="VI_DOCUMENTOS.xml" />
+      <siteMapNode url="~/Controllers/VI_LANCAMENTO_TODOS.xml" title="VI_LANCAMENTO_TODOS.xml" />
+      <siteMapNode url="~/Controllers/VI_PARCELA_PARCELAMENTO.xml" title="VI_PARCELA_PARCELAMENTO.xml" />
+      <siteMapNode url="~/Controllers/VI_PARCELAMENTO_LANCAMENTO.xml" title="VI_PARCELAMENTO_LANCAMENTO.xml" />
+      <siteMapNode url="~/Controllers/VI_PESSOA_FISICA_SIATU.xml" title="VI_PESSOA_FISICA_SIATU.xml" />
+      <siteMapNode url="~/Controllers/VI_PESSOA_PRODAM_ATIV_SERV.xml" title="VI_PESSOA_PRODAM_ATIV_SERV.xml" />
+      <siteMapNode url="~/Controllers/VI_PESSOA_SIATU.xml" title="VI_PESSOA_SIATU.xml" />
+    </siteMapNode>
+    <siteMapNode url="~/Default.aspx" title="Principal" />
+    <siteMapNode url="~/Details.aspx" title="Details" />
+    <siteMapNode url="~/Error.aspx" title="Untitled Page" />
+    <siteMapNode url="~/PageLogin.aspx" title="Autenticação" />
+    <siteMapNode url="~/Pages/" title="Pages">
+      <siteMapNode url="~/Pages/AlteracaoEndereco.aspx" title="AlteracaoEndereco.aspx" />
+      <siteMapNode url="~/Pages/ArquivoUpload.aspx" title="Arquivo Upload" />
+      <siteMapNode url="~/Pages/CaptchaJpegImage.aspx" title="JpegImage" />
+      <siteMapNode url="~/Pages/ConsultasWeb/" title="ConsultasWeb">
+        <siteMapNode url="~/Pages/ConsultasWeb/MinhasConsultas.aspx" title="MinhasConsultas.aspx" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/FAEMA/" title="FAEMA">
+        <siteMapNode url="~/Pages/FAEMA/AbrirProcessoComplementar.aspx" title="AbrirProcessoComplementar.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/AuA/" title="AuA">
+          <siteMapNode url="~/Pages/FAEMA/AuA/AuA.aspx" title="AuA.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/AuA/AutorizacaoAmbiental.aspx" title="AutorizacaoAmbiental.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/FAEMA/Averbacao.aspx" title="Averbacao.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/CertidoesDiversas.aspx" title="CertidoesDiversas.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/CompensacaoReposicaoFlorestal.aspx" title="CompensacaoReposicaoFlorestal.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/CorteVegetacao.aspx" title="CorteVegetacao.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/dadosLicenca.aspx" title="dadosLicenca.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/DispensaLicenciamento.aspx" title="DispensaLicenciamento.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/DispensaLicenciamentoNovo.aspx" title="DispensaLicenciamentoNovo.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/ImpressaoTaxasFaema.aspx" title="Portal Cidadão - Impressão de documentos de arrecadação" />
+        <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/" title="LicenciamentoAmbiental">
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/CadastrosTipo/" title="CadastrosTipo">
+            <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/CadastrosTipo/CadastroTipoSolicitacaoProcesso.aspx" title="CadastroTipoSolicitacaoProcesso.aspx" />
+          </siteMapNode>
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/Consema.aspx" title="Consema.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/ConstrucaoAtividadeEconomica.aspx" title="ConstrucaoAtividadeEconomica.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/Consulta.aspx" title="Consulta.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/FormDescricaoAtivRealizada.aspx" title="FormDescricaoAtivRealizada.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/FormularioRequerimento.aspx" title="FormularioRequerimento.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/Identificacao.aspx" title="Identificacao.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/Licenca.aspx" title="Licenca.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/RenovacaoLicencaAmbiental.aspx" title="RenovacaoLicencaAmbiental.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/TipoLicenciamento.aspx" title="TipoLicenciamento.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/LicenciamentoAmbiental/TipoSolicitacao.aspx" title="Tipo de solicitação" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/FAEMA/ListaLicenciamentos.aspx" title="ListaLicenciamentos.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/obterLicenciamento.aspx" title="Obter Licenciamento" />
+        <siteMapNode url="~/Pages/FAEMA/obterLicenciamentoAmbiental.aspx" title="Obter Licenciamento" />
+        <siteMapNode url="~/Pages/FAEMA/Projetos/" title="Projetos">
+          <siteMapNode url="~/Pages/FAEMA/Projetos/ProjetoConstruir.aspx" title="ProjetoConstruir.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/Projetos/ProjetoEstabelecer.aspx" title="ProjetoEstabelecer.aspx" />
+          <siteMapNode url="~/Pages/FAEMA/Projetos/ProjetoLicenciamentoAmbiental.aspx" title="ProjetoLicenciamentoAmbiental.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/FAEMA/RestituicaoPgto.aspx" title="RestituicaoPgto.aspx" />
+        <siteMapNode url="~/Pages/FAEMA/ResumoProcesso/" title="ResumoProcesso">
+          <siteMapNode url="~/Pages/FAEMA/ResumoProcesso/ImpressaoResumoProcesso.aspx" title="ImpressaoResumoProcesso.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/FAEMA/Terraplanagem.aspx" title="Terraplanagem.aspx" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/ITBI/" title="ITBI">
+        <siteMapNode url="~/Pages/ITBI/ProcessosITBI.aspx" title="ProcessosITBI.aspx" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/LicencasAmbientais/" title="LicencasAmbientais">
+        <siteMapNode url="~/Pages/LicencasAmbientais/EmissaoLicenca.aspx" title="EmissaoLicenca.aspx" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/ProcessosImobiliarios/" title="ProcessosImobiliarios">
+        <siteMapNode url="~/Pages/ProcessosImobiliarios/Consultas.aspx" title="Consultas.aspx" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/Siatu/" title="Siatu">
+        <siteMapNode url="~/Pages/Siatu/Boleto.aspx" title="Impressão de boletos" />
+        <siteMapNode url="~/Pages/Siatu/CND/" title="CND">
+          <siteMapNode url="~/Pages/Siatu/CND/AutenticidadeCND.aspx" title="Confirmação de Autenticidade de Certidão" />
+          <siteMapNode url="~/Pages/Siatu/CND/ConsultaCND.aspx" title="Consulta de Certidão" />
+          <siteMapNode url="~/Pages/Siatu/CND/EmissaoCND.aspx" title="Emissão de Certidão" />
+          <siteMapNode url="~/Pages/Siatu/CND/EmissaoCNDImovel.aspx" title="Emissão de Certidão Exclusiva de Imóvel" />
+          <siteMapNode url="~/Pages/Siatu/CND/PreImpressaoCND.aspx" title="Impressão da Certidão" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Siatu/Dividas/" title="Dividas">
+          <siteMapNode url="~/Pages/Siatu/Dividas/DividasBoleto.aspx" title="Impressão de boletos" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/DividasIPTU.aspx" title="DividasIPTU.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/DividasISSTLL.aspx" title="DividasISSTLL.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/DividasTaxaDiversa.aspx" title="DividasTaxaDiversa.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/DividasTributarias.aspx" title="DividasTributarias.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/NaoDisponivel.aspx" title="NaoDisponivel.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Dividas/novo/" title="novo">
+            <siteMapNode url="~/Pages/Siatu/Dividas/novo/DividasIPTU.aspx" title="DividasIPTU.aspx" />
+            <siteMapNode url="~/Pages/Siatu/Dividas/novo/DividasISSTLL.aspx" title="DividasISSTLL.aspx" />
+            <siteMapNode url="~/Pages/Siatu/Dividas/novo/DividasTributarias.aspx" title="DividasTributarias.aspx" />
+          </siteMapNode>
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Siatu/DividasISSTLL.aspx" title="DividasISSTLL.aspx" />
+        <siteMapNode url="~/Pages/Siatu/Imobiliario/" title="Imobiliario">
+          <siteMapNode url="~/Pages/Siatu/Imobiliario/ConsultaImovel/" title="ConsultaImovel">
+            <siteMapNode url="~/Pages/Siatu/Imobiliario/ConsultaImovel/ConsultaImovel.aspx" title="Consulta de Imóvel" />
+            <siteMapNode url="~/Pages/Siatu/Imobiliario/ConsultaImovel/DadosImovel.aspx" title="Dados do Imóvel" />
+            <siteMapNode url="~/Pages/Siatu/Imobiliario/ConsultaImovel/RelConsultaImovel.aspx" title="RelConsultaImovel.aspx" />
+            <siteMapNode url="~/Pages/Siatu/Imobiliario/ConsultaImovel/ShowGoogleMap.aspx" title="Localização no Google Maps" />
+          </siteMapNode>
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Siatu/IPTU_ISS/" title="IPTU_ISS">
+          <siteMapNode url="~/Pages/Siatu/IPTU_ISS/dadoscadastrais.aspx" title="dadoscadastrais.aspx" />
+          <siteMapNode url="~/Pages/Siatu/IPTU_ISS/Default.aspx" title="Default.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Siatu/Mobiliario/" title="Mobiliario">
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/Alvara.aspx" title="Untitled Page" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/CDAProtesto.aspx" title="CDAProtesto.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/CDAProtestoADM.aspx" title="CDAProtestoADM.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/CDAProtestoDistribuidor.aspx" title="CDAProtestoDistribuidor.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/EmissaoAlvara.aspx" title="Obter Licenciamento" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/EmissaoParcelasRefis2013.aspx" title="EmissaoParcelasRefis2013.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/Refis2013.aspx" title="Refis2013.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/RenovacaoAlvara.aspx" title="RenovacaoAlvara.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/RevalidaAlvara.aspx" title="RevalidaAlvara.aspx" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/wfAlvaraISS.aspx" title="Impressão de boletos on-line II" />
+          <siteMapNode url="~/Pages/Siatu/Mobiliario/wfIptu.aspx" title="Untitled Page" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Siatu/SimulacaoParcRenovar.aspx" title="Untitled Page" />
+        <siteMapNode url="~/Pages/Siatu/TermoConfissaoRefis.aspx" title="Untitled Page" />
+      </siteMapNode>
+      <siteMapNode url="~/Pages/UsuarioNaoAutorizado.aspx" title="UsuarioNaoAutorizado.aspx" />
+      <siteMapNode url="~/Pages/Visa/" title="Visa">
+        <siteMapNode url="~/Pages/Visa/Cadastro/" title="Cadastro">
+          <siteMapNode url="~/Pages/Visa/Cadastro/CadPessoa.aspx" title="Informações Pessoais" />
+          <siteMapNode url="~/Pages/Visa/Cadastro/EnvioArquivosSolicitacao.aspx" title="EnvioArquivosSolicitacao.aspx" />
+          <siteMapNode url="~/Pages/Visa/Cadastro/SolicitacaoCadastroMedico.aspx" title="SolicitacaoCadastroMedico.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Visa/Peticoes/" title="Peticoes">
+          <siteMapNode url="~/Pages/Visa/Peticoes/Alvara.aspx" title="Petição Alvará Sanitário" />
+          <siteMapNode url="~/Pages/Visa/Peticoes/Licenca.aspx" title="Petição Alvará Sanitário" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Visa/Publico/" title="Publico">
+          <siteMapNode url="~/Pages/Visa/Publico/AtoQuestionario.aspx" title="AtoQuestionario.aspx" />
+          <siteMapNode url="~/Pages/Visa/Publico/ImpressaoBoleto.aspx" title="Impresão de boletos on-line" />
+          <siteMapNode url="~/Pages/Visa/Publico/InscricaoPalestraOnline.aspx" title="Inscrição de Palestra Online" />
+          <siteMapNode url="~/Pages/Visa/Publico/ResponsavelTecnico.aspx" title="Baixa de responsável técnico" />
+          <siteMapNode url="~/Pages/Visa/Publico/VinculoEmpresaContador.aspx" title="VinculoEmpresaContador.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Visa/Receituario/" title="Receituario">
+          <siteMapNode url="~/Pages/Visa/Receituario/AutorizacaoReceituario.aspx" title="AutorizacaoReceituario.aspx" />
+          <siteMapNode url="~/Pages/Visa/Receituario/ColaboradoresUnidadeSaude.aspx" title="ColaboradoresUnidadeSaude.aspx" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Visa/Relatorio/" title="Relatorio">
+          <siteMapNode url="~/Pages/Visa/Relatorio/Alvara.aspx" title="Untitled Page" />
+          <siteMapNode url="~/Pages/Visa/Relatorio/FormularioPeticao.aspx" title="Untitled Page" />
+        </siteMapNode>
+        <siteMapNode url="~/Pages/Visa/Taxas/" title="Taxas">
+          <siteMapNode url="~/Pages/Visa/Taxas/ImpressaoTaxas.aspx" title="Portal Cidadão - Impressão de documentos de arrecadação" />
+        </siteMapNode>
+      </siteMapNode>
+    </siteMapNode>
+    <siteMapNode url="~/Teste.aspx" title="Teste.aspx" />
+    <siteMapNode url="~/View.aspx" title="Visão" />
+  </siteMapNode>
+</siteMap>

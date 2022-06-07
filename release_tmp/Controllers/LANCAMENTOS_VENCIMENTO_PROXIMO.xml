@@ -1,0 +1,73 @@
+<dataController name="LANCAMENTOS_VENCIMENTO_PROXIMO" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.LANCAMENTOS_VENCIMENTO_PROXIMO, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.LANCAMENTOS_VENCIMENTO_PROXIMO, FEESC.Web.App">
+
+
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT 
+  vi.ID_TRIBUTO
+  ,ID_PESSOA
+  ,VALOR_ORIGINAL
+  ,VALOR_ATUAL
+  ,VENCIMENTO_DOC
+  ,tributo.sigla desc_tributo
+FROM VI_LCTO_VENCIMENTO_PROXIMO vi
+inner join siatublu.tributo
+  on tributo.id_tributo = vi.id_tributo
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_TRIBUTO" label="Tributo" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="desc_tributo" label="Tributo" type="String" />
+    <field name="ID_PESSOA" label="id pessoa" type="Int32" allowNulls="false" />
+    <field name="VALOR_ORIGINAL" label="Valor Original" type="Double" allowNulls="false" />
+    <field name="VALOR_ATUAL" label="Valor Atual" type="Double" allowNulls="false" />
+    <field name="VENCIMENTO_DOC" label="Vencimento" type="DateTime" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lançamentos">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_TRIBUTO" aliasFieldName="desc_tributo" hidden="false" />
+        <dataField fieldName="ID_PESSOA"  hidden="true"/>
+        <dataField fieldName="VALOR_ORIGINAL" />
+        <dataField fieldName="VALOR_ATUAL" />
+        <dataField fieldName="VENCIMENTO_DOC" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Lançamentos">
+      <headerText><![CDATA[Lançamentos]]></headerText>
+      <categories>
+        <category headerText="Lançamentos">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_TRIBUTO" aliasFieldName="desc_tributo" hidden="false" />
+            <dataField fieldName="ID_PESSOA"  hidden="false"/>
+            <dataField fieldName="VALOR_ORIGINAL" />
+            <dataField fieldName="VALOR_ATUAL" />
+            <dataField fieldName="VENCIMENTO_DOC" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+      <!--<action commandName="Custom" headerText="Emitir" commandArgument="Emitir"/>-->
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

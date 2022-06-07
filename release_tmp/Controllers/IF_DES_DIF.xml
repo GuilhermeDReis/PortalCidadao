@@ -1,0 +1,111 @@
+﻿<dataController name="IF_DES_DIF" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"                
+                handler="FEESC.Web.App.IF_DES_DIF, FEESC.Web.App">
+  <commands>
+    <command id="GetSequence" type="Text" event="Inserting">
+      <text><![CDATA[select SIATUBLU.SQ_IF_DES_DIF.NEXTVAL from dual]]></text>
+      <output>
+        <fieldOutput fieldName="ID_IF_DES_DIF" />
+      </output>
+    </command>
+    
+        <command id="select" type="Text">
+      <text>
+        <![CDATA[
+select idd.ID_IF_DES_DIF, 
+       idd.ID_PESSOA,
+       idd.TIPO,
+       idd.SUBSTITUICAO,
+       idd.NUMERO_DECLARACAO,
+       idd.MES_REFERENCIA,       
+       idd.DATA_CADASTRO,
+       idd.ANO_REFERENCIA
+  from SIATUBLU.if_des_dif idd
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_IF_DES_DIF" label="Identificação" type="Int32" isPrimaryKey="true" allowNulls="false" />
+    <field name="ID_PESSOA" label="Pessoa" type="Int32" readOnly="false" allowNulls="false" />        
+    <field name="SUBSTITUICAO" label="Substituição" type="String" />
+    <field name="NUMERO_DECLARACAO" label="Nro Declaração" type="String" readOnly="false"/>
+    <field name="DATA_CADASTRO" label="Data de Cadastro" type="DateTime" readOnly="false"/>
+    <field name="TIPO" label="Tipo de Pessoa" type="Int32" allowNulls="false">
+      <items style="DropDownList" >
+        <item text="Tomador/Prestador" value="2"/>
+        <item text="Tomador" value="1"/>               
+      </items>
+    </field>
+    <field name="MES_REFERENCIA" label="Mês de Referência" type="Int32" allowNulls="false" >
+      <items style="DropDownList"  >
+        <item value="1" text="Janeiro" />
+        <item value="2" text="Fevereiro" />
+        <item value="3" text="Março" />
+        <item value="4" text="Abril" />
+        <item value="5" text="Maio" />
+        <item value="6" text="Junho" />
+        <item value="7" text="Julho" />
+        <item value="8" text="Agosto" />
+        <item value="9" text="Setembro" />
+        <item value="10" text="Outubro" />
+        <item value="11" text="Novembro" />
+        <item value="12" text="Dezembro" />
+      </items>      
+    </field>
+    <field name="ANO_REFERENCIA" label="Ano de Referência" type="Int32" allowNulls="false" >
+      <items style="DropDownList">
+        <item value="2012" text="2012"/>
+        <item value="2011" text="2011"/>
+        <item value="2010" text="2010"/>
+        <item value="2009" text="2009"/>
+      </items>
+    </field>
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista">
+      <headerText><![CDATA[Declaração de Serviços]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_PESSOA" hidden="true" />
+        <dataField fieldName="SUBSTITUICAO"  />
+        <dataField fieldName="ID_IF_DES_DIF" hidden="true" />
+        <dataField fieldName="NUMERO_DECLARACAO" />
+        <dataField fieldName="DATA_CADASTRO" />        
+        <dataField fieldName="TIPO" />        
+        <dataField fieldName="MES_REFERENCIA" />
+        <dataField fieldName="ANO_REFERENCIA" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário">
+      <headerText><![CDATA[Documento DES]]></headerText>
+      <categories>
+        <category headerText="">
+          <description><![CDATA[ ]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PESSOA" hidden="true" />
+            <dataField fieldName="ID_IF_DES_DIF" hidden="true"/>
+            <dataField fieldName="SUBSTITUICAO" hidden="true" />
+            <dataField fieldName="NUMERO_DECLARACAO" hidden="true" />
+            <dataField fieldName="DATA_CADASTRO" hidden="true" />            
+            <dataField fieldName="TIPO" />
+            <dataField fieldName="MES_REFERENCIA" />
+            <dataField fieldName="ANO_REFERENCIA" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Novo">
+      <action commandName="New" headerText="Novo" commandArgument="form" />      
+    </actionGroup>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />      
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />     
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />           
+    </actionGroup>
+  </actions>
+</dataController>

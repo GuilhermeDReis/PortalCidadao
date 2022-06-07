@@ -1,0 +1,51 @@
+﻿<dataController name="QUESTIONARIO_QUESTAO" conflictDetection="overwriteChanges"
+                label="Questões" xmlns="urn:schemas-codeontime-com:data-aquarium" >
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   vqq.id_questionario, vqq.id_questao, vq.texto
+    FROM vs_questionario_questao vqq, vs_questao vq
+   WHERE vqq.id_questao = vq.ID AND vq.ativo = 1
+ORDER BY texto
+		]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_QUESTAO" label="Código" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="ID_QUESTIONARIO" label="IdQuestionario" type="Int32" allowNulls="false" />
+    <field name="TEXTO" label="Descrição" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de Questão">
+      <headerText><![CDATA[Essa é a lista de registros de Questão]]></headerText>
+      <dataFields>
+       <dataField fieldName="ID_QUESTIONARIO" hidden="true"/>
+        <dataField fieldName="ID_QUESTAO" />
+        <dataField fieldName="TEXTO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de Questão">
+      <headerText><![CDATA[Esse é o cadastro de Questão]]></headerText>
+      <categories>
+        <category headerText="Questão">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="ID_QUESTIONARIO" hidden="true"/>
+            <dataField fieldName="ID_QUESTAO" />
+            <dataField fieldName="TEXTO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

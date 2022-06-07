@@ -1,0 +1,14 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.MicroFilmagem" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="MfRelatoriosDrhCDL" table="FEESC.MF_RELATORIOS_DRH" lazy="false">
+    <id name="Id" column="ID_MF_RELATORIOS_DRH" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">no_sequence</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Referencia" column="REFERENCIA" type="System.Int32" />
+    <property name="Empresa" column="EMPRESA" type="System.String" />
+    <property name="Fotograma" column="FOTOGRAMA" type="System.Int32" />
+    <property name="Filme" column="FILME" type="System.Int32" />
+  </class>
+</hibernate-mapping>

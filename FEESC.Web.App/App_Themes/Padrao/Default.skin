@@ -1,0 +1,38 @@
+<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+
+<asp:GridView runat="server" BorderStyle="Solid" BorderWidth="1px" AutoGenerateColumns="False" CellPadding="3" ForeColor="#333333" Width="100%" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="11px">
+        <RowStyle BackColor="#eeeeee" ForeColor="#333333" Font-Size="10px"/>
+        <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" /> 
+        <HeaderStyle BackColor="#094e92" Font-Bold="True" ForeColor="White" />
+        <FooterStyle BackColor="#094e92" Font-Bold="True" ForeColor="White" />
+        <SelectedRowStyle BackColor="#FFFFC0" Font-Size="10px"/>
+</asp:GridView>
+<asp:DetailsView BackColor="White" BorderColor="#DDDDDD" BorderWidth="1px" CellPadding="3" runat="server" Width="100%" Font-Names="Tahoma" Font-Size="11px">
+    <FieldHeaderStyle BackColor="White"/>
+    <EditRowStyle BackColor="#EEEEEE" />
+    <FieldHeaderStyle HorizontalAlign="Right" BackColor="#EEEEEE"/>
+</asp:DetailsView>
+<asp:Label runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:CheckBoxList runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:LinkButton runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:Button runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:TextBox runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:CheckBox runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:DropDownList runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:RadioButton runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" />
+<asp:RadioButtonList runat="server" Font-Names="Tahoma, Helvetica, Arial, Verdana" Font-Size="12px" /> 
+
+--%>

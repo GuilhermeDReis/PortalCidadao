@@ -1,0 +1,10 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscViTendenciaCDL" table="FEESC.VI_BSC_TENDENCIA" lazy="false">
+    <id name="Id" column="ID">
+      <generator class="assigned"/>
+    </id>
+    <property name="IdFrequencia" column="ID_FREQUENCIA" type="System.Int32" />
+    <property name="Valor" column="VALOR" type="System.Double" />
+    <property name="Data" column="DATA" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

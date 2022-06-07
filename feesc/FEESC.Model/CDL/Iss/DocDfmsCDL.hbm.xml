@@ -1,0 +1,29 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Iss" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="DocDfmsCDL" table="siatublu.doc_dfms" lazy="false" mutable="false">
+    <id name="Id" column="ID_DOC_DFMS">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_DOC_DFMS</param>
+      </generator>
+    </id>
+    <property name="IdPessoa" column="ID_PESSOA" type="System.Int32" />
+    <property name="DataEmissao" column="DATA_EMISSAO" type="System.DateTime" />
+    <property name="AnoReferencia" column="ANO_REFERENCIA" type="System.String" />
+    <property name="MesReferencia" column="MES_REFERENCIA" type="System.String" />
+    <property name="IdUsuario" column="ID_USUARIO" type="System.Int32" />
+    <property name="DataVencimento" column="DATA_VENCIMENTO" type="System.DateTime" />
+    <property name="ValorDocumento" column="VALOR_DOCUMENTO" type="System.Double" />
+    <property name="ValorPago" column="VALOR_PAGO" type="System.Double" />
+    <property name="DataPagamento" column="DATA_PAGAMENTO" type="System.DateTime" />
+    <property name="NumDocumento" column="NUM_DOCUMENTO" type="System.Int32" />
+    <property name="CodigoDeBarras" column="COD_BARRAS" type="System.String" />
+    <property name="TipoBoleto" column="TIPO_BOLETO" type="System.String" />
+    <property name="LinhaDigitavel" column="LINHA_DIGITAVEL" type="System.String" />
+    <property name="Status" column="STATUS" type="System.String" />
+    <property name="DataDescarte" column="DATA_DESCARTE" type="System.DateTime" />
+    <property name="UsuarioDescarte" column="USUARIO_DESCARTE" type="System.String" />
+    <property name="DescricaoDescarte" column="DESCRICAO_DESCARTE" type="System.String" />
+    <property name="TimeStamp" column="TIMESTAMP" type="System.DateTime" />
+    <property name="Chave" column="CHAVE" type="System.String" />
+    <property name="IdLancamento" column="ID_LANCAMENTO" type="System.Int32" />
+  </class>
+</hibernate-mapping>

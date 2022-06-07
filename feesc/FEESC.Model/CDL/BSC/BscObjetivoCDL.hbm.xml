@@ -1,0 +1,15 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscObjetivoCDL" table="FEESC.BSC_OBJETIVO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_OBJETIVO</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" type="System.String" />
+    <property name="Nivel" column="NIVEL" type="System.Int32" />
+    <property name="IdPerspectiva" column="ID_PERSPECTIVA" />
+    <property name="IdEixoDirecionador" column="ID_EIXO_DIRECIONADOR" />
+    <property name="IdObjetivoPai" column="ID_OBJETIVO_PAI" type="System.Int32" />
+    <property name="IdArquivo" column="ID_ARQUIVO" />
+  </class>
+</hibernate-mapping>

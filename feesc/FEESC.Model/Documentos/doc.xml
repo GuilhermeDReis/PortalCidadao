@@ -1,0 +1,3292 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FEESC.Model</name>
+    </assembly>
+    <members>
+        <member name="T:FEESC.Model.CDL.Cartografia.Consultas.CaQuestaoRespostaInterCnaeCDL">
+            <summary>
+            Classe responsável por armazenar os questionamentos dos layers que representam uma zona de interferência
+            e possuem alguma restrição ligada ao CNAE
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.PenalidadeItemBLL.SelectByPenalidade(System.Int32)">
+            <summary>
+            Retorna os itens de uma penalidade
+            </summary>
+            <param name="idPenalidade">Chave da penalidade</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecIntimacaoBLL.EscreveLog(System.Text.StringBuilder,System.String)">
+            <summary>
+            Método padrão para geração do log durante a comunicação com TJSC
+            </summary>
+            <param name="sb"></param>
+            <param name="mensagem"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecIntimacaoBLL.EfetuaLogon(System.Net.CookieContainer)">
+            <summary>
+            Efetua login durante a chamada de algum serviço do TJSC
+            </summary>
+            <param name="cookieContainer"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FEESC.Model.BLL.SiatuWeb.SwExecIntimacaoBLL.StatusWS">
+            <summary>
+            Classe para manter o estado do web service
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaAtividadeSeplanBLL.RetornaAtividadeIndustriaSEPLAN">
+            <summary>
+            Retorna tipo de uso Industrial
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ServicoPJ">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.#ctor">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.confirmaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.confirmaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.confirmaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAutoConfirmada(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getClasseTpParte">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getClasseTpParteAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getClasseTpParteAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAto(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAtoAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAtoAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediaria(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getComarcas">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getComarcasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getComarcasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterDocumentoAnexoAoAto(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterDocumentoAnexoAoAtoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterDocumentoAnexoAoAtoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroUnificadoDoProcesso(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroUnificadoDoProcessoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroUnificadoDoProcessoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoQtdIntimacoes(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoQtdIntimacoesAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoQtdIntimacoesAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getCategoriasEClasses">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getCategoriasEClassesAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getCategoriasEClassesAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaDiversa(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaDiversaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaDiversaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTodosAssuntos">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTodosAssuntosAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTodosAssuntosAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.logon(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.logonAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.logonAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitacaoDocCienciaAto(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitacaoDocCienciaAtoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.solicitacaoDocCienciaAtoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDocDigital">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDocDigitalAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDocDigitalAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaIntimacoesAguardandoCiencia(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAssuntos(System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAssuntosAsync(System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAssuntosAsync(System.Nullable{System.Int32},System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaCitacoesAguardandoCiencia(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDiversas">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDiversasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDiversasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAto(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAtoAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAtoAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoCiencia(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoCienciaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoCienciaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConsultaPeticao(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConsultaPeticaoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConsultaPeticaoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasClassesEAssuntos(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasClassesEAssuntosAsync(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasClassesEAssuntosAsync(System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasEClasses(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasEClassesAsync(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasEClassesAsync(System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getForosEVaras">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getForosEVarasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.getForosEVarasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAutoConfirmada(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroSajDoProcesso(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroSajDoProcessoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroSajDoProcessoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoCiencia(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoCienciaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoCienciaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConfirmaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConfirmaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ConfirmaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ajuizar(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ajuizarAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.ajuizarAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC.ServicoPJ.CancelAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.solicitaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.confirmaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getClasseTpParteCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getComarcasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.obterDocumentoAnexoAoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroUnificadoDoProcessoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoQtdIntimacoesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getCategoriasEClassesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.peticionarIntermediariaDiversaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getTodosAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.logonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.solicitacaoDocCienciaAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDocDigitalCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getTiposDiversasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.ConsultaPeticaoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasClassesEAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getAreasCompetenciasEClassesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.getForosEVarasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.obterNumeroSajDoProcessoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.SolicitacaoCitacaoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.ConfirmaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC.ServicoPJ.ajuizarCompleted">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.solicitaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.solicitaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.solicitaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.confirmaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.confirmaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.confirmaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAutoConfirmadaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAutoConfirmadaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAutoConfirmadaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getClasseTpParteCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getClasseTpParteCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getClasseTpParteCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.peticionarIntermediariaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.peticionarIntermediariaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.peticionarIntermediariaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getComarcasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getComarcasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getComarcasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterDocumentoAnexoAoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterDocumentoAnexoAoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.obterDocumentoAnexoAoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterNumeroUnificadoDoProcessoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterNumeroUnificadoDoProcessoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.obterNumeroUnificadoDoProcessoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoQtdIntimacoesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoQtdIntimacoesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoQtdIntimacoesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getCategoriasEClassesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getCategoriasEClassesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getCategoriasEClassesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.peticionarIntermediariaDiversaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.peticionarIntermediariaDiversaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.peticionarIntermediariaDiversaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTodosAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTodosAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getTodosAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.logonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.logonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.logonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.solicitacaoDocCienciaAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.solicitacaoDocCienciaAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.solicitacaoDocCienciaAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTiposDocDigitalCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTiposDocDigitalCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getTiposDocDigitalCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaListaIntimacoesAguardandoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaListaIntimacoesAguardandoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitaListaIntimacoesAguardandoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaListaCitacoesAguardandoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitaListaCitacoesAguardandoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitaListaCitacoesAguardandoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTiposDiversasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getTiposDiversasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getTiposDiversasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ConsultaPeticaoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ConsultaPeticaoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.ConsultaPeticaoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAreasCompetenciasClassesEAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAreasCompetenciasClassesEAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getAreasCompetenciasClassesEAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAreasCompetenciasEClassesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getAreasCompetenciasEClassesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getAreasCompetenciasEClassesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getForosEVarasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.getForosEVarasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.getForosEVarasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAutoConfirmadaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAutoConfirmadaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoIntimacaoAutoConfirmadaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterNumeroSajDoProcessoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.obterNumeroSajDoProcessoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.obterNumeroSajDoProcessoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.SolicitacaoCitacaoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ConfirmaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ConfirmaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.ConfirmaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ajuizarCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC.ajuizarCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC.ajuizarCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.Consultas.CaAdequacaoAtivZonaCDL.DescricaoTipoProcesso">
+            <summary>
+            Resultado da consulta FAEMA
+            Listagem dos tipos de processo que serão necessários para realizar o projeto
+            </summary>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.Consultas.CaAdequacaoAtivZonaCDL.DocumentacaoNecessaria">
+            <summary>
+            Listagem dos documentos necessários de acordo com o tipo de processo
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AutoPenalidadeBLL.GravaPenalidade(System.String,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.PenalidadeItemCDL},System.Collections.Generic.IList{FEESC.Model.CDL.Siatu.FiscalizDispositivoLegalCDL},FEESC.Model.CDL.Siatu.ProcessoCDL,FEESC.Model.CDL.Visa.AutoInfracaoCDL,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.FiscalCDL})">
+            <summary>
+            Procedimento para gravar o auto de penalidade
+            </summary>
+            <param name="data">Data da penalidade</param>
+            <param name="txtEspecificacao">Descrição técnica</param>
+            <param name="itens">Itens da penalidade ( multas, etc... )</param>
+            <param name="dispositivos">Dispositivo legal para aplicação da penalidade</param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.UsuarioBLL.ValidaUsuario(System.String,System.String)">
+            <summary>
+            Valida a senha do SisUsuarioCDL com a senha do Siatublu.
+            </summary>
+            <param name="login"></param>
+            <param name="senha"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.UsuarioBLL.RetornaUsuarioSiatuLogado(FEESC.Framework.CDL.SisUsuarioCDL)">
+            <summary>
+            Retorna o usuário do Siatu a partir de um usuário logado.
+            </summary>
+            <param name="usuario"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwPessoaRegistroImovelBLL.GravaHistoricoHSiau(System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Gera histórico no HSiatu devido a mudança no cadastro de imóvel (matricula_cartorio)
+            </summary>
+            <param name="pIdImovel"></param>
+            <param name="pIdPessoa"></param>
+            <param name="transacao"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaQuestionarioRespostaBLL.RetornaCnaeQuestaoResposta(System.Int32,System.Int32)">
+            <summary>
+            Método que retora o registro que correspode a resposta de uma questão relacionada ao CNAE
+            </summary>
+            <param name="idCnae"></param>
+            <param name="idSeplan"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmItemAnaliseBLL.ItensAnaliseSolicitacaoProcSetor(System.Int32)">
+            <summary>
+            Item(s) da analise dfo tipo SOLICITAÇÃO de um processo setor
+            </summary>
+            <param name="idGnProcessoSetor"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmItemAnaliseBLL.ItensAnaliseSolicitacao(System.Int32)">
+            <summary>
+            Seleciona todos o Itens do tipo solicitação de uma análise já finalizada.
+            </summary>
+            <param name="idGnProcesso"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaConstruirUsoSeplanBLL.PossuiAtividadeIndustria(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirUsoSeplanCDL})">
+            <summary>
+            Verifica se há atividade de indústria selecionada.
+            </summary>
+            <param name="pAtividades"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaConstruirUsoSeplanBLL.VerificaExistenciaAtividadeSeplan(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirUsoSeplanCDL},System.String)">
+            <summary>
+            Retorna verdadeiro se encontrar o código da atividade passada como parâmetro
+            na lista
+            </summary>
+            <param name="pAtividades">Lista de atividades registradas na consulta</param>
+            <param name="pCdAtividade">Código da atividade que está verificando</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaInterferenciaBLL.RetornaInterferenciaPorNomeLayer(System.String)">
+            <summary>
+            Retorna um zona de interferência 
+            </summary>
+            <param name="idLayer">ID do layer no banco de dados da cartografia</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaInterferenciaBLL.RetornaZonasInterferenciaSecretaria(System.Int32)">
+            <summary>
+            Retorna as zonas de interferência por secretaria
+            </summary>
+            <param name="idSecretaria"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaInterferenciaBLL.PermiteZonaInterferenciaConstruir(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.Geral.ZonaInterferenciaLote},System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="pInterferencias">id/detalhe da interferência</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaCampoBLL.RetornaValoreInformadoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL,System.Int32,System.Int32,System.Nullable{System.Boolean})">
+            <summary>
+            Recupera os valores que foram informados em uma consulta já gravada
+            </summary>
+            <param name="consulta">Objeto da consulta</param>
+            <param name="idSecretaria">Id da secretaria</param>
+            <param name="criterio">Id do critério</param>
+            <param name="criterioAtivo">Filtrar por critério ativo</param>        
+            <returns></returns>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL.EstabeleceLocalConsulta">
+            <summary>
+            Verdadeiro caso esta atividades for fisicamente estabelecida no endereço escolhido na consulta.
+            Falso caso a empresa exerça a atividade porém não está estabelendo no endereço escolhido na consulta.
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Fluxo.SwFiscTipoProcessoBLL.RetornaProcessoDispensaFaema">
+            <summary>
+            Retorna o tipo de processo de Dispensa de licenciamento ambiental
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Fluxo.SwFiscTipoProcessoBLL.listaDocumentosLicenca(FEESC.Model.CDL.Fluxo.SwFiscTipoProcessoCDL,FEESC.Model.CDL.Faema.GnClassificacaoCDL,System.Collections.Generic.List{FEESC.Model.CDL.Faema.GnNormaCDL})">
+            <summary>
+            Lista os documentos requeridos por uma licença ambiental de acordo com tipo, classificação e normas
+            </summary>
+            <param name="tipoProcesso"></param>
+            <param name="classificacao">Opcional</param>
+            <param name="normas">Opcional</param>
+            <returns>Lista de documentos requeridos</returns>
+        </member>
+        <member name="M:FEESC.Model.EnviaEmailBLL.ConfiguraEmailCartografia(FEESC.Framework.Util.Email.ConfiguracaoEmail)">
+            <summary>
+            Configura o envio de e-mail para a conta da cartografia.
+            Descriptografa a senha
+            </summary>
+            <param name="email"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCampoBLL.RetornaIdentificaCampo(System.Int32)">
+            <summary>
+            Retorna identificação do campo 
+            </summary>
+            <param name="idcampo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCampoBLL.RetornaCamposIndustriaFaema">
+            <summary>
+            Retorna os campos ativos, dos critérios ativos, do tipo FAEMA Indústria.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaAtividadeLayerBLL.ValidaCnaesNoLayer(FEESC.Model.CDL.Cartografia.EdicaoWeb.CaEdicaoLayerCDL,System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL},System.String@)">
+            <summary>
+            Verifica se os CNAEs selecionados possuem permissão para estabelecer no layer.
+            Valida a regra Exceto. Se exceto for true, então aquele CNAE não pode estabelecer, todos os outros podem.
+            Caso exceto for false, somente estes CNAEs podem estabelecer no layer.
+            </summary>
+            <param name="idLayer"></param>
+            <param name="idTipoConsulta"></param>
+            <param name="CnaesConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaAtividadeLayerBLL.VerificaRestricaoNoLayer(FEESC.Model.CDL.Cartografia.EdicaoWeb.CaEdicaoLayerCDL,System.Int32)">
+            <summary>
+            Verifica se existe restrição em um layer para determinado tipo de consulta
+            </summary>
+            <param name="idLayer"></param>
+            <param name="idTipoConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.BbAtividadeSefazBLL.RetornaInformacoesAdicionaisConsulta(System.Int32)">
+            <summary>
+            Retorna uma lista das infomações adicionais informadas em uma consulta
+            </summary>
+            <param name="numeroConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.Consultas.CaZonaInterferenciaCDL.PesoAvaliacao">
+            <summary>
+            Propriedade usada pra definir o peso que a zona de interferência terá na avaliação da adequação 
+            de uma consulta para estabelecer. Sempre será considerada a zona de interferência de maior peso.
+            </summary>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.ClasseBase.BaseCampoValorPadrao.IdRegistroOrigemCampo">
+            <summary>
+            Id do registro que originou o campo. 
+            Exemplo: ID do registro da CA_CAMPO
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Fluxo.SwFiscFiscalizacaoBLL.CriaAndamentoDepartamento(System.Int32,System.Int32,System.Int32,System.String,System.Int32,System.DateTime,System.String)">
+            <summary>
+            Cria andamento e finaliza processo
+            </summary>
+            <param name="IdProcesso"></param>
+            <param name="depart_origem"></param>
+            <param name="depart_destino"></param>
+            <param name="obs"></param>
+            <param name="tipoProtocolo"></param>
+            <param name="dataEncerramento"></param>
+            <param name="situacao"></param> 13=Arquivo, 14=Em Tramite, 94=Encerrado / Atendido
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnClassificacaoBLL.listaClassificacaoesZonaTipoProcesso(System.Int32,System.Int32)">
+            <summary>
+            Lista as classificações para a zona informada como parâmetro, 
+            e também as classificações que são comuns as duas zonas (rural e urbana)
+            </summary>
+            <param name="zona">Informe 1 para rural, e 2 para urbana</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCriterioBLL.RetornaCriteriosFaemaIndustria(System.Int32)">
+            <summary>
+            Retorna somente os critérios de indústria conforme o porte passado como parâmetro
+            </summary>
+            <param name="idPorte"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCriterioBLL.ExisteCriteriosCnaeVisa(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Método tem por objetivo verificar se algum CNAE selecionado na consulta possui critério para avaliação e 
+            uma adequeção para o mesmo. 
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.GravaDadosVisa(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Grava os atos selecionados na consulta(VISA).
+            </summary>
+            <param name="_consulta"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.OficializaConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            o retorno é o ID_LANCAMENTO da consulta de viabilidade
+            </summary>
+            <param name="_consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.GeraLancamentoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Gera o lançamento da consulta de viabilidade para estabelecer.
+            o retorno é o ID_LANCAMENTO.
+            </summary>
+            <param name="_consulta"></param>
+            <param name="transacao"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.GeraProcessoELancamentoConsulta(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Gera o processo da consulta efetivada, gerando o lançamento e a guia para cobrança 
+            da taxa de expediente da prefeitura.
+            </summary>
+            <param name="chaveERP"></param>
+            <param name="obs"></param>
+            <param name="sintese"></param>
+            <param name="idPessoa"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.GeraTaxasDiversasConsulta(System.Int32,System.Int32,System.String)">
+            <summary>
+            Gera o lançamento para a cobrança da consulta para estabelecer
+            </summary>
+            <param name="idProcesso"></param>
+            <param name="idPessoa"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.RetornaMinhasConsultas(System.Int32)">
+            <summary>
+            Retorna todas as consultas de uma pessoa independente da situação
+            </summary>
+            <param name="id_pessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.retornaConsultasEstabelecer">
+            <summary>
+            Método usado para recuperar todas as consultas para estabelecer.
+            Criada para a tela de acompanhamento de consultas
+            </summary>
+            <returns>Retorna lista de consultas para estabelecer</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.VerificaNecessidadeDocDispensa(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Verfica a necessidade de dispensa da FAEMA, caso atividades passíveis de licenciamento 
+            que foram  marcados como somente escritorio
+            </summary>
+            <param name="consulta"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaBLL.RetornaConsultaViabilidade(System.String)">
+            <summary>
+            Retorna a consulta de viabilidade a partir do número de consulta CNAE.
+            </summary>
+            <param name="numeroConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.CDL.Cartografia.ClasseBase.ConsultaCDL.retornaListaConsultaPorId(System.Collections.Generic.IList{System.Int32})">
+            <summary>
+            Retorna uma lista contendo a instância das consultas 
+            </summary>
+            <param name="pListaId">ID das consultas a serem instânciadas</param>
+            <returns>lista CaConsultaCDL</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnOcorrenciaProcessoBLL.inserirOcorrencia(FEESC.Model.CDL.Faema.GnProcessoCDL,FEESC.Model.CDL.Faema.TipoOcorrenciaProcesso,System.Nullable{System.Int32},System.String)">
+            <summary>
+            
+            </summary>
+            <param name="processo"></param>
+            <param name="tipoOcorrencia"></param>
+            <param name="Usuario">Informar "null" caso a inserção não seja via portal</param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmFiscLaudoVistoriaBLL.InsertLaudo(FEESC.Model.CDL.FaemaDevice.FmFiscLaudoVistoriaDCDL,System.Collections.Generic.List{FEESC.Model.CDL.Faema.FmFiscalizacaoRespostaDCDL})">
+            <summary>
+            Insere Laudos de Vistoria
+            </summary>
+            <param name="v"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.BbAtividadeBLL.RetornaAtividadePorDescricao(System.String)">
+            <summary>
+            Retorna a atividade pro descrição da atividade
+            </summary>
+            <param name="descricao"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ServicoPJ">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.#ctor">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ajuizar(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ajuizarAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ajuizarAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.confirmaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.confirmaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.confirmaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getClasseTpParte">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getClasseTpParteAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getClasseTpParteAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaDiversa(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaDiversaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaDiversaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediaria(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasClassesEAssuntos(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasClassesEAssuntosAsync(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasClassesEAssuntosAsync(System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAssuntos(System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAssuntosAsync(System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAssuntosAsync(System.Nullable{System.Int32},System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAto(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAtoAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAtoAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitacaoDocCienciaAto(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitacaoDocCienciaAtoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitacaoDocCienciaAtoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConfirmaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConfirmaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConfirmaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoCiencia(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoCienciaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoCienciaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.logon(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.logonAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.logonAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoCiencia(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoCienciaAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoCienciaAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasEClasses(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasEClassesAsync(System.Nullable{System.Int32})">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasEClassesAsync(System.Nullable{System.Int32},System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitaLogon(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitaLogonAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitaLogonAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getCategoriasEClasses">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getCategoriasEClassesAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getCategoriasEClassesAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDocDigital">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDocDigitalAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDocDigitalAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAutoConfirmada(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTodosAssuntos">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTodosAssuntosAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTodosAssuntosAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getComarcas">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getComarcasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getComarcasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaIntimacoesAguardandoCiencia(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaCitacoesAguardandoCiencia(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getForosEVaras">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getForosEVarasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getForosEVarasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDiversas">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDiversasAsync">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDiversasAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAto(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAtoAsync(System.String,System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAtoAsync(System.String,System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAutoConfirmada(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroUnificadoDoProcesso(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroUnificadoDoProcessoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroUnificadoDoProcessoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroSajDoProcesso(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroSajDoProcessoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroSajDoProcessoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoQtdIntimacoes(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoQtdIntimacoesAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoQtdIntimacoesAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterDocumentoAnexoAoAto(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterDocumentoAnexoAoAtoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterDocumentoAnexoAoAtoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConsultaPeticao(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConsultaPeticaoAsync(System.String)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConsultaPeticaoAsync(System.String,System.Object)">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.CancelAsync(System.Object)">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ajuizarCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.confirmaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getClasseTpParteCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaDiversaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.peticionarIntermediariaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasClassesEAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitacaoDocCienciaAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConfirmaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.logonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getAreasCompetenciasEClassesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.solicitaLogonCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getCategoriasEClassesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDocDigitalCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoIntimacaoAutoConfirmadaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTodosAssuntosCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getComarcasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaIntimacoesAguardandoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitaListaCitacoesAguardandoCienciaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getForosEVarasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.getTiposDiversasCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoCitacaoAutoConfirmadaCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroUnificadoDoProcessoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterNumeroSajDoProcessoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.SolicitacaoQtdIntimacoesCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.obterDocumentoAnexoAoAtoCompleted">
+            <remarks/>
+        </member>
+        <member name="E:FEESC.Model.WebRefTJSC_Producao.ServicoPJ.ConsultaPeticaoCompleted">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ajuizarCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ajuizarCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.ajuizarCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.confirmaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.confirmaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.confirmaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getClasseTpParteCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getClasseTpParteCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getClasseTpParteCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaDiversaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaDiversaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaDiversaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.peticionarIntermediariaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasClassesEAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasClassesEAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasClassesEAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.solicitacaoDocCienciaAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.solicitacaoDocCienciaAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.solicitacaoDocCienciaAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ConfirmaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ConfirmaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.ConfirmaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.logonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.logonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.logonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasEClassesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasEClassesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getAreasCompetenciasEClassesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.solicitaLogonCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.solicitaLogonCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.solicitaLogonCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getCategoriasEClassesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getCategoriasEClassesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getCategoriasEClassesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTiposDocDigitalCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTiposDocDigitalCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getTiposDocDigitalCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAutoConfirmadaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAutoConfirmadaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoIntimacaoAutoConfirmadaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTodosAssuntosCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTodosAssuntosCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getTodosAssuntosCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getComarcasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getComarcasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getComarcasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaListaIntimacoesAguardandoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaListaIntimacoesAguardandoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitaListaIntimacoesAguardandoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaListaCitacoesAguardandoCienciaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitaListaCitacoesAguardandoCienciaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitaListaCitacoesAguardandoCienciaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getForosEVarasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getForosEVarasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getForosEVarasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTiposDiversasCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.getTiposDiversasCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.getTiposDiversasCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAutoConfirmadaCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAutoConfirmadaCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoCitacaoAutoConfirmadaCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterNumeroUnificadoDoProcessoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterNumeroUnificadoDoProcessoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.obterNumeroUnificadoDoProcessoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterNumeroSajDoProcessoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterNumeroSajDoProcessoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.obterNumeroSajDoProcessoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoQtdIntimacoesCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.SolicitacaoQtdIntimacoesCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.SolicitacaoQtdIntimacoesCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterDocumentoAnexoAoAtoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.obterDocumentoAnexoAoAtoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.obterDocumentoAnexoAoAtoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ConsultaPeticaoCompletedEventHandler">
+            <remarks/>
+        </member>
+        <member name="T:FEESC.Model.WebRefTJSC_Producao.ConsultaPeticaoCompletedEventArgs">
+            <remarks/>
+        </member>
+        <member name="P:FEESC.Model.WebRefTJSC_Producao.ConsultaPeticaoCompletedEventArgs.Result">
+            <remarks/>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.UltimoProcessoBaixa(FEESC.Model.CDL.Siatu.ViPessoaTodasCDL)">
+            <summary>
+            Verifica se o ultimo processo é esta baixado
+            </summary>
+            <param name="idPessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.InsereTecnicoAlvara(System.Collections.Generic.IList{FEESC.Model.CDL.Visa.ResponsavelTecnicoCDL},FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.ResponsavelTecnicoCDL)">
+            <summary>
+            Insere os responsáveis técnicos de um alvará excluindo o responsável técnico que foi dado baixa.
+            É usado para criar um alvará com o tipo de processo "Baixa do responsável técnico"
+            </summary>
+            <param name="listaTecnico"></param>
+            <param name="alvara"></param>
+            <param name="TecnicoBaixado"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.ValidaAlvaraParaBaixaRespTecnico(FEESC.Model.CDL.Visa.AlvaraSanitarioCDL)">
+            <summary>
+            Verifica a situação atual do alvará, com o intúito de verificar se é possível
+            dar baixa no responsável técnico do alvará.
+            </summary>
+            <param name="pUltimoAlvara"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.BaixaResposavelTecnicoAlvara(FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.ResponsavelTecnicoCDL,System.String@,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL@)">
+            <summary>
+            Realiza a baixa de um responsável técnico
+            </summary>
+            <param name="pAlvara"></param>
+            <param name="pResponsavel"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.RetornaAlvarasDoTecnico(System.String)">
+            <summary>
+            Retorna os alvarás vigentes em que o responsável técnico está
+            </summary>
+            <param name="CPF">CFP do responsável técnico</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AlvaraSanitarioBLL.CriaProcessoBaixaRespTec(FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.ResponsavelTecnicoCDL,NHibernate.ITransaction,System.String@,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL@)">
+            <summary>
+            Cria processo de baixa de responsável técnico. Cria um novo alvará para este 
+            processo com base nos dados do último alvará
+            </summary>
+            <param name="pAlvara"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazCnaeSelecionadoBLL.recuperaCnaeSecPorCodCnae(System.String,System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Pesquisa em uma lista o objeto que possui o código CNAE passado como parâmetro
+            </summary>
+            <param name="codigo">CNAE a ser pesquisado</param>
+            <param name="lista"> Lista a pesquisar </param>
+            <returns>CaSefazCnaeSecundarioCDL encontrado</returns>
+        </member>
+        <member name="T:FEESC.Model.BLL.Cartografia.Consultas.ResultadoAvaliacaoFaema">
+            <summary>
+            Resultado da avaliação da Faema obtido atráves da validação da atividade
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Geral.GeraLancamentoConsulta.GeraProcessoELancamentoConsulta(System.Int32,System.Int32,System.String,System.Int32,System.Int32,System.Int32,System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Gera o processo da consulta efetivada, gerando o lançamento e a guia para cobrança 
+            da taxa de expediente da prefeitura.
+            </summary>
+            <param name="chaveERP"></param>
+            <param name="idPessoa"></param>
+            <param name="DescricaoConsulta"></param>
+            <param name="_grupoErp"></param>
+            <param name="_assuntoErp"></param>
+            <param name="qtdTaxasCobradas">Quantas taxas de expediente serão cobradas na consulta</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Geral.GeraLancamentoConsulta.GeraTaxasDiversasConsulta(System.Int32,System.Int32,System.String,System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Gera o lançamento para a cobrança da consulta para estabelecer
+            </summary>
+            <param name="idProcesso"></param>
+            <param name="idPessoa"></param>
+        </member>
+        <member name="M:FEESC.Model.CDL.Cartografia.Consultas.CaAtividadeCampoBLL.RetornaAjuda(System.Int32,System.Int32)">
+            <summary>
+            Retorna o campo de help
+            </summary>
+            <param name="idAtividade"></param>
+            <param name="idCampo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.GravaRenovacaoAlvaraPFC(FEESC.Model.CDL.Siatu.PessoaPfContribuinteCDL,FEESC.Model.CDL.SiatuWeb.SwRenovaAlvaraCDL)">
+            <summary>
+            Grava a renovação da pessoa física (Deverá ser retirado, pois no PHP não é feito alteração na PFC)
+            </summary>
+            <param name="pPFC"></param>
+            <param name="log"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.GravaRenovacaoAlvaraPJC(FEESC.Model.CDL.Siatu.PessoaPjContribuinteCDL,FEESC.Model.CDL.SiatuWeb.SwRenovaAlvaraCDL)">
+            <summary>
+            Grava a renovação da pessoa jurídica
+            </summary>
+            <param name="pPJC"></param>
+            <param name="log"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.VerificaAlvaraRenovado(System.Int32,System.Int32)">
+            <summary>
+            Verifica se o contribuinte já renovou o alvará no exercício
+            </summary>
+            <param name="idPessoa"></param>
+            <param name="Exercicio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.VerificaCancelamentoRenovacao(System.Int32)">
+            <summary>
+            Verifica se houve cancelamento da renovação. 
+            Caso haja, o contador poderá renovar novamente o alvará.
+            </summary>
+            <param name="idPessoa"></param>
+            <returns>Pode realizar a renovação do alvará</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.CancelaRenovacaoAlvara(System.Int32)">
+            <summary>
+            Cancelamento de renovação de Alvará
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.SelectByCpfCnpj(System.String)">
+            <summary>
+            Retorna lista de renovações de alvara de um CPF/CNPJ
+            </summary>
+            <param name="CpfCnpj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.GravaHistoricoHSiau(System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Gera histórico no HSiatu devido a mudança no cadastro de pessoas
+            </summary>
+            <param name="pIdPessoa"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwRenovaAlvaraBLL.SelectByExercicioAreas(System.Int32,System.Double,System.Double)">
+            <summary>
+            Retorna lista de renovações de alvara de um Exercicio e intervalo de Área
+            </summary>
+            <param name="Exercicio"></param>
+            <param name="Area1"></param>
+            <param name="Area2"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.EnviaLoteTJ(System.Collections.Generic.IList{System.Int32},System.String,System.Net.CookieContainer,System.Text.StringBuilder,FEESC.Model.CDL.SiatuWeb.SwExecFiscLogonCDL,System.Collections.Generic.Dictionary{System.String,System.Int32})">
+            <summary>
+            Método chamado pelo WebService para realizar o envio dos lotes para o TJSC
+            </summary>
+            <param name="lotesAEnviar"></param>
+            <param name="caminhoRetorno"></param>
+            <param name="cookieContainer"></param>
+            <param name="sb"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.EnviaLoteTJIntermediaria(System.Collections.Generic.IList{System.Int32},System.String,System.Net.CookieContainer,System.Text.StringBuilder,FEESC.Model.CDL.SiatuWeb.SwExecFiscLogonCDL,System.Collections.Generic.Dictionary{System.String,System.Int32})">
+            <summary>
+            Método chamado pelo WebService para realizar o envio dos lotes para o TJSC
+            </summary>
+            <param name="lotesAEnviar"></param>
+            <param name="caminhoRetorno"></param>
+            <param name="cookieContainer"></param>
+            <param name="sb"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.LeRetornoTj(System.String@,System.Text.StringBuilder,FEESC.Model.CDL.Siatu.DaCdaArquivoLoteCDL,FEESC.Model.CDL.SiatuWeb.SwExecFiscLogonCDL,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)">
+            <summary>
+            Método para leitura e tratamento dos arquivos de retorno do TJSC
+            </summary>
+            <param name="xmlRetorno"></param>
+            <param name="sb"></param>
+            <param name="lote"></param>
+            <param name="logon"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.LeRetornoTjIntermediaria(System.String,System.Text.StringBuilder,FEESC.Model.CDL.Siatu.DaCdaArquivoLoteCDL,FEESC.Model.CDL.SiatuWeb.SwExecFiscLogonCDL,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)">
+            <summary>
+            Método para leitura e tratamento dos arquivos de retorno do TJSC
+            </summary>
+            <param name="xmlRetorno"></param>
+            <param name="sb"></param>
+            <param name="lote"></param>
+            <param name="logon"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.AtualizaLoteEnviado(FEESC.Model.CDL.Siatu.DaCdaArquivoLoteCDL,System.String,System.Text.StringBuilder,System.DateTime,System.String)">
+            <summary>
+            No caso de lotes enviados com sucesso
+            </summary>
+            <param name="lote"></param>
+            <param name="caminhoArquivoRetTJ">Caminho do arquivo de retorno descompactado</param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.AtualizaLoteEnviadoInter(FEESC.Model.CDL.Siatu.DaCdaArquivoLoteCDL,System.String,System.Text.StringBuilder,System.DateTime,System.String)">
+            <summary>
+            No caso de lotes enviados com sucesso
+            </summary>
+            <param name="lote"></param>
+            <param name="caminhoArquivoRetTJ">Caminho do arquivo de retorno descompactado</param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.GravaLoteComErro(FEESC.Model.CDL.Siatu.DaCdaArquivoLoteCDL,System.String,System.String,System.String,System.Text.StringBuilder)">
+            <summary>
+            Método para controlar a recusa de lotes
+            </summary>
+            <param name="lote"></param>
+            <param name="xmlErro"></param>
+            <param name="codigo"></param>
+            <param name="descricao"></param>
+            <param name="sb"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.CriaDiretorioLote(System.String@,System.String)">
+            <summary>
+            Cria o diretório aonde os dados de retorno serão armazenados
+            </summary>
+            <param name="caminhoRetorno"></param>
+            <param name="NomeLote"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.EscreveLog(System.Text.StringBuilder,System.String)">
+            <summary>
+            Método padrão para geração do log durante a comunicação com TJSC
+            </summary>
+            <param name="sb"></param>
+            <param name="mensagem"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.EfetuaLogon(System.Net.CookieContainer)">
+            <summary>
+            Efetua login durante a chamada de algum serviço do TJSC
+            </summary>
+            <param name="cookieContainer"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FEESC.Model.BLL.SiatuWeb.SwExecFiscPeticaoBLL.StatusWS">
+            <summary>
+            Classe para manter o estado do web service
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmGrupoPotencialSonoroBLL.PesquisaGrupoPorDescEquipamento(System.String)">
+            <summary>
+            Método usado para localizar um grupo de equipamentos através da descrição
+            </summary>
+            <param name="desc">Descrição do equipamento</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Sim.SnAtoBLL.RetornaAtoPorCnae(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Lista todos os atos conforme os CNAEs selecionados na consulta
+            </summary>
+            <param name="listaCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Sim.SnAtoBLL.VerificaNecessidadeSim(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Atravez dos CNAEs passados como parâmetro identifica a necessidade de avaliação do SIM
+            </summary>
+            <param name="listaCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Sim.SnAtoBLL.retornaAtosRelacionadosAoSeplan(System.Collections.Generic.List{System.Int32})">
+            <summary>
+            Retorna uma lista de atos relacionadas a CNAEs, que por sua vez esteja relacionadas a atividades do SEPLAN
+            </summary>
+            <param name="idUsoSeplan">Lista com os ids das atividades do SEPLAN</param>
+            <returns>Retorna uma lista de AtoCDL</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaBLL.GeraMulta(FEESC.Model.CDL.Siatu.ViPessoaTodasCDL,FEESC.Model.CDL.Siatu.ViEnderecoCDL,FEESC.Model.CDL.Siatu.MultaMotivoCDL,FEESC.Model.CDL.Siatu.MultaNivelCDL,FEESC.Model.CDL.Siatu.FiscaisCDL,FEESC.Model.CDL.Siatu.ViImovelCDL,FEESC.Model.CDL.Siatu.LancamentoSituacaoMotivoCDL,System.String,System.DateTime,System.Int32,System.Int32,System.DateTime,System.Double,System.Int32,System.DateTime,FEESC.Model.CDL.Siatu.ProcessoCDL,FEESC.Model.CDL.Siatu.TributoCDL,System.Int32,FEESC.Model.CDL.Siatu.UsuarioCDL,System.Collections.Generic.IList{FEESC.Model.CDL.Siatu.FiscalizDispositivoLegalCDL},System.DateTime)">
+            <summary>
+            Método para gravação da multa.
+            </summary>
+            <param name="pessoa">Pessoa que sofre a penalidade</param>
+            <param name="endereco">Endereço de cobrança</param>
+            <param name="motivo">Motido da multa</param>
+            <param name="nivel">Nível da multa</param>
+            <param name="fiscalizacao">Tipo de fiscalização</param>
+            <param name="imovel">Imovel</param>
+            <param name="siatuacaoMotivo">Situação da multa</param>
+            <param name="Observacao">Texto sobre a multa</param>
+            <param name="dataEmissao">Data de emissão</param>
+            <param name="nroMulta">Número da multa</param>
+            <param name="nroNotificacao">Número da notificação</param>
+            <param name="dataAceite">Data de aceite da multa</param>
+            <param name="valor">Valor da multa</param>
+            <param name="exercicio">Ano da multa</param>
+            <param name="dataNotificacao">Data da noticação</param>
+            <returns>Retorna a multa criada</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaBLL.GeraLancamentoMulta(System.DateTime,System.Int32,System.Double,System.Int32,System.Int32,System.Int32,FEESC.Model.CDL.Siatu.MultaCDL,NHibernate.ITransaction)">
+            <summary>
+            Método padrão para gerar lançamento de multas 
+            </summary>
+            <param name="dtEmissao"></param>
+            <param name="exercicio"></param>
+            <param name="valorLanc"></param>
+            <param name="idPessoa"></param>
+            <param name="idProcesso"></param>
+            <param name="idTributo"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaBLL.GeraLancamentoComponente(System.Int32,System.Double,System.Double,System.String,System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Gera um lançamento componente com o % informado
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.LancamentoBLL.GeraLancamentoSiatu(System.DateTime,System.Int32,System.Double,System.Int32,System.Int32,System.Int32,System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Override do método de geração de lançamento, adicionado o parâmetro idMulta
+            Autor: Diego Paulin
+            </summary>
+            <param name="dataEmissao"></param>
+            <param name="exercicio"></param>
+            <param name="valorLancamento"></param>
+            <param name="idPessoa"></param>
+            <param name="idProcesso"></param>
+            <param name="idTributo"></param>
+            <param name="idMulta"></param>
+            <param name="transc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.LancamentoBLL.GeraLancamentoSiatu(System.DateTime,System.Int32,System.Double,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,NHibernate.ITransaction)">
+            <summary>
+            Override do método de geração de lançamento, adicionado o parâmetro idTribTxDiversa
+            Autor: Diego Paulin
+            </summary>
+            <param name="dataEmissao"></param>
+            <param name="exercicio"></param>
+            <param name="valorLancamento"></param>
+            <param name="idPessoa"></param>
+            <param name="idProcesso"></param>
+            <param name="idTributo"></param>
+            <param name="idMulta"></param>
+            <param name="idTribTxDiversa"></param>
+            <param name="transc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LancamentoVisaBLL.GeraLancamentoLicencaTranspVisa(FEESC.Model.CDL.Visa.TipoProcessoCDL,System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.AtoCDL},System.Int32,FEESC.Model.CDL.Visa.LicencaTransporteCDL,FEESC.Model.CDL.Visa.LicencaTransporteCDL,NHibernate.ITransaction,System.String@,System.Boolean)">
+            <summary>
+            gera lancamento de licenca de transporte
+            </summary>
+            <param name="tipoProcesso"></param>
+            <param name="idProcesso"></param>
+            <param name="atos"></param>
+            <param name="idPessoa"></param>
+            <param name="licenca"></param>
+            <param name="ultimaLicenca"></param>
+            <param name="transc"></param>
+            <param name="msg"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LancamentoVisaBLL.GeraLancamentoTaxaDiversas(FEESC.Model.CDL.Visa.TipoProcessoCDL,System.Int32,System.Int32,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.LicencaTransporteCDL,NHibernate.ITransaction,System.String@)">
+            <summary>
+            gera lancamento de taxas diversas
+            </summary>
+            <param name="tipoProcesso"></param>
+            <param name="idProcesso"></param>
+            <param name="idPessoa"></param>
+            <param name="alvara"></param>
+            <param name="licenca"></param>
+            <param name="transacao"></param>
+            <param name="msg"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LancamentoVisaBLL.GeraLancamentoVisaVisa(FEESC.Model.CDL.Visa.TipoProcessoCDL,System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.AtoCDL},System.Int32,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,NHibernate.ITransaction,System.String@,System.Int32,System.Boolean)">
+            <summary>
+            gera lancamento para processos de alvará
+            </summary>
+            <param name="tipoProcesso"></param>
+            <param name="idProcesso"></param>
+            <param name="atos"></param>
+            <param name="idPessoa"></param>
+            <param name="alvara"></param>
+            <param name="ultimoAlvara"></param>
+            <param name="transc"></param>
+            <param name="msg"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LancamentoVisaBLL.GeraLancamentoVisaPortal(FEESC.Model.CDL.Visa.TipoProcessoCDL,System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.AtoCDL},System.Int32,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,FEESC.Model.CDL.Visa.AlvaraSanitarioCDL,NHibernate.ITransaction,System.String@,System.Int32,System.Boolean)">
+            <summary>
+            gera lancamento para processos de alvará
+            </summary>
+            <param name="tipoProcesso"></param>
+            <param name="idProcesso"></param>
+            <param name="atos"></param>
+            <param name="idPessoa"></param>
+            <param name="alvara"></param>
+            <param name="ultimoAlvara"></param>
+            <param name="transc"></param>
+            <param name="msg"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViPessoaTodasBLL.ValidaPessoaERP(System.Int32,System.String)">
+            <summary>
+            Somente valida usuário e senha do ERP ( usado no RevalidaAlvará )
+            </summary>
+            <param name="inscricao"></param>
+            <param name="senha"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.SelecionaImovelPorIC(System.String)">
+            <summary>
+            Seleciona todas as unidades de um imovel passando a Inscrição Cadastral (0.0.00.0000.0000.000) 
+            Método criado para ser usado no sistema CARTOGRAFIA. Diego Paulin
+            </summary>
+            <param name="iq">campo Trdsiq, separado por - e sem zeros a esquerda nos números</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.SelecionaImovelLotePorIC(System.String)">
+            <summary>
+            Seleciona todas as unidades de um imovel passando a Inscrição Cadastral (0.0.00.0000.0000.000) 
+            Método criado para ser usado no sistema CARTOGRAFIA. 
+            Traz a unidade 000 (Lote)
+            </summary>
+            <param name="iq">campo Trdsiq, separado por - e sem zeros a esquerda nos números</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaImovelporEndereco(System.Int32,System.String)">
+            <summary>
+            Retorna UM imóvel do lote conforme o endereço informado pelo usuário
+            Estem método é valido para a consulta para estabelecer, aonde 
+            existe um imóvel no lote, portante, possui número de parede.
+            Método usado no sistema CARTOGRAFIA. Diego Paulin
+            </summary>
+            <param name="idLogradouro"></param>
+            <param name="numero"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.SelectByTRDSIQ(System.String)">
+            <summary>
+            Usado na cartografia. Diego Paulin
+            </summary>
+            <param name="Trdsiq"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.PesquisaImovel(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            Pesquisa de imóvel 
+            </summary>
+            <param name="cpf_cnpj"></param>
+            <param name="bairro"></param>
+            <param name="logradouro"></param>
+            <param name="numero"></param>
+            <param name="cep"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaListaImoveisCartografia">
+            <summary>
+            Retorna uma lista com bairro, endereço e número para a cartografia
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaImovelporEnderecoCartografia(System.Int32,System.String)">
+            <summary>
+            Retorna UM imóvel do lote conforme o endereço informado pelo usuário
+            Estem método é valido para a consulta para estabelecer, aonde 
+            existe um imóvel no lote, portante, possui número de parede.
+            Método usado no sistema CARTOGRAFIA. Diego Paulin
+            </summary>
+            <param name="idLogradouro"></param>
+            <param name="numero"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaImovelDoLote(System.Int32,System.String)">
+            <summary>
+            Retorna UM imóvel do lote conforme o endereço informado pelo usuário
+            Estem método é valido para a consulta para estabelecer, aonde 
+            existe um imóvel no lote, portante, possui número de parede.
+            Método usado no sistema CARTOGRAFIA. Diego Paulin
+            </summary>
+            <param name="idLogradouro"></param>
+            <param name="numero"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaImovelLotePorEndereco(System.Int32,System.String)">
+            <summary>
+            Retorna o imóvel que representa o lote pelo endereço.
+            Somente quando existe edificação no lote (tem número de parede).
+            </summary>
+            <param name="idLogradouro"></param>
+            <param name="numero"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RetornaImovelCorrespondenteAoLote(FEESC.Model.CDL.Siatu.ViLoteCDL)">
+            <summary>
+            Retorna o imóvel que representa o Lote
+            </summary>
+            <param name="lote"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.ValidaInscricaoCadastralLote(System.String)">
+            <summary>
+            Valida o IC no formato que está salvo na FeatureClass Lote
+            e transformando o que for . em -
+            </summary>
+            <param name="IC">IC informado pelo usuário</param>
+            <returns>IC do lote na base de dados da cartografia</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ViImovelBLL.RecuperaImoveisDoLote(System.Int32)">
+            <summary>
+            Semelhante ao método SelectImovelUnidadeByIdLote porém sem Criteria
+            Para fins de teste de performance.
+            </summary>
+            <param name="idLote"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ExecucaoPeticaoBLL.FiltraExecucaoFiscal(FEESC.Model.CDL.Siatu.FuncionarioCDL,System.String,System.Nullable{System.DateTime},FEESC.Model.CDL.Siatu.ViPessoaTodasCDL,FEESC.Model.CDL.Siatu.DaCdaSituacaoCDL,FEESC.Model.CDL.Siatu.DaCdaSituacaoMotivoCDL,System.Boolean,System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <summary>
+            Filtro para consulta das execuções fiscais para ajuizamento das CDAs
+            </summary>
+            <param name="func"></param>
+            <param name="titularExecucao"></param>
+            <param name="dataCadastro"></param>
+            <returns></returns>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.Consultas.CaConsultaInterferenciasCDL.JaAvaliada">
+            <summary>
+            Propriedade usada somene durante a consulta.
+            Identifica se uma zona de interefência já foi avaliada.
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.ExecucaoFiscalBLL.FiltraExecucaoFiscal(FEESC.Model.CDL.Siatu.FuncionarioCDL,System.String,System.Nullable{System.DateTime},System.String,FEESC.Model.CDL.Siatu.ViPessoaTodasCDL,System.String,FEESC.Model.CDL.Siatu.DaCdaSituacaoCDL,FEESC.Model.CDL.Siatu.DaCdaSituacaoMotivoCDL,System.Boolean)">
+            <summary>
+            Filtro para consulta das execuções fiscais para ajuizamento das CDAs
+            </summary>
+            <param name="func"></param>
+            <param name="titularExecucao"></param>
+            <param name="dataCadastro"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmTabelaValoresBLL.GetValorTabelaPetencialByTipoProcesso(System.Int32,System.String,System.Int32)">
+            <summary>
+            Retorna o valor da atividade FAEMA com maior "POTENCIAL" e seu valor de uma consulta. 
+            </summary>
+            <param name="idFmTabela"></param>
+            <param name="Potencial"></param>
+            <param name="idTipoProcesso"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmTabelaValoresBLL.GetTabelaValorMaiorPetencialByConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Retorna o valor do tipo de processo de acordo com a tabela e potencial
+            </summary>
+            <param name="consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.RetornaCnaeConsema(System.String,System.Boolean)">
+            <summary>
+            Método traz todos os consemas relacionados a um CNAE
+            </summary>
+            <param name="idsCNAE"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.RetornaCnaeConsemaIndustria(System.String)">
+            <summary>
+            Retorna somente os consemas classificados como indústra.
+            Método criado para ser usado na primeira etapa da consulta, aonde 
+            é definido o porte da indústria.
+            </summary>
+            <param name="idsCNAE"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.RetornaCnaeConsemaIndustriaPeloSEPLAN(System.String)">
+            <summary>
+            Conforme Tiago(FAEMA), o CNAE de inddústria deve ser identificado da mesma forma que 
+            o SEPLAN 
+            </summary>
+            <param name="idsCNAE"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.RetornaConsemaPorUsoSeplan(System.Collections.Generic.List{System.Int32})">
+            <summary>
+            Retorna a lista de consemas de acordo com o uso do Seplan
+            </summary>
+            <param name="pListIdUsoSeplan"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.ExisteUsoSeplanParaConsema(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirUsoSeplanCDL})">
+            <summary>
+            Retorna a lista de consemas de acordo com o uso do Seplan
+            </summary>
+            <param name="pListIdUsoSeplan"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmConsemaCnaeBLL.RetornaConsemaTransportePerigoso">
+            <summary>
+            Retorna o consema que se refere ao transporte de materiais perigosos
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaObservacaoBLL.RetornaListaCondicionantesAmbientais(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.CaConsultaAtivFaemaCDL})">
+            <summary>
+            Retorna todas as condicionantes ambientais dos consemas passados como parâmetro.
+            </summary>
+            <param name="listaConsemas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaObservacaoBLL.RetornaRestricoesPorSecretaria(System.Int32,System.Int32)">
+            <summary>
+            Retorna as restrições gerais de uma determinada secretaria por tipo de consulta.
+            </summary>
+            <param name="idSecretaria"></param>
+            <param name="idTipoConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaObservacaoBLL.RetornaObservacoesPorSecretariaTipoObservacao(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Retorna as observações por secretaria e tipo de observação
+            </summary>
+            <param name="idSecretaria"></param>
+            <param name="idTipoConsulta"></param>
+            <param name="idTipoObservacao"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FEESC.Model.CDL.Cartografia.ConsultaAnaliseSeplan">
+            <summary>
+            Análise das consulta sem desenho cartografico
+            </summary>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.ClasseBase.BaseTipoCampo.DetalheValor">
+            <summary>
+            Lista deve ser usada da seguinte forma:
+            Para implementar lista de par valor, 
+            ex: ListItem: new String[]{ "Texto", "Valor" }
+            
+            Grid, especificando os campos da classe
+            ex: GridView: new String[]{ "Campo A", "Campo B", "Campo C", "Campo D" }
+            </summary>
+        </member>
+        <member name="P:FEESC.Model.CDL.Cartografia.ClasseBase.BaseTipoCampo.TipoValor">
+            <summary>
+            Tipo do valor, no caso, pode ser a classe de um objeto para
+            preencher um datasource de uma lista de itens que deve ser
+            escolhidos.
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LoteReceituarioBLL.ReiniciaNumeracao">
+            <summary>
+            Classe responsável por zerar a sequence usada para a numeração dos receituários emitidos.
+            A cada mudança de lote, este método deve ser chamado.
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.LoteReceituarioBLL.CriaLoteExercicioCorrente">
+            <summary>
+            Geração automárica de lote (ainda não está sendo usado!!!!!)
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.PessoaPjContribuinteBLL.RetornaPessoaPJ(System.Int32)">
+            <summary>
+            Retorna a pessoa jurídica conforme o ID pessoa do Siatu
+            </summary>
+            <param name="idPessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaInterferenciasBLL.retornaIdsConsultasInterferenciaEmAnalise(FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta)">
+            <summary>
+            Retorna as consultas que possui interferências na situação passada como parâmetro
+            </summary>
+            <param name="pSituacao"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaInterferenciasBLL.ConsultasRiscoGeologico">
+            <summary>
+            Retorna as consultasque devem ser avaliadas pela geologia.
+            Somente as consultas oficiais(aprovadas pelo regin)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaInterferenciasBLL.AvaliaInterferencia(System.Collections.Generic.IList{System.Int32},System.Boolean,System.String,System.String)">
+            <summary>
+            Atualiza as restrições conforme avaliação
+            </summary>
+            <param name="IdsConsultas">Consultas as serem atualizadas</param>
+            <param name="Adequada">Resposta da adequação</param>
+            <param name="NomeLayer">Layer que pertence a interferência</param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaInterferenciasBLL.RemoveInterferenciaDoQuestionario(FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirCDL)">
+            <summary>
+            Método que remove somente as zonas de interferências que foram adicionadas
+            através de questionário preenchidos. NÃO remove as interferências da consulta
+            cartográfica
+            </summary>
+            <param name="pInterferencia"></param>
+            <param name="pConsulta"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaInterferenciasBLL.RetornaTodasInterferenciasConsulta(System.Int32)">
+            <summary>
+            Retorna todas as interferencias de todos os lotes da consulta.
+            </summary>
+            <param name="pIdConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.ViPessoaPfPjSiatuBLL.RetornaPessoaCpfCnpj(System.String)">
+            <summary>
+            Retorna a(s) pessoas com base em seu CPF/CNPJ
+            </summary>
+            <param name="CpfCnpj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.ViPessoaPfPjSiatuBLL.RetornaPessoasAtivasPorCpfCnpj(System.String)">
+            <summary>
+            Método similar ao  SelectByCPFCNPJAtivos, porém sem Criteria, pois o mesmo estava muito lento.
+            </summary>
+            <param name="CpfCnpj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.ViPessoaPfPjSiatuBLL.InseriPessoa(System.Boolean,System.Int32,System.String,System.String,System.String,System.Int32,System.String,System.Int32,System.String,System.Int32,System.Int32,System.Int32,System.String,System.String,System.Int32,System.DateTime,System.String,System.String,System.String,System.String,System.DateTime,System.Decimal,System.Int32,System.String)">
+            <summary>
+            Insere Pessoa no SIATU
+            </summary>
+            <param name="insercao"></param>
+            <param name="PidPessoa"></param>
+            <param name="Pcpf"></param>
+            <param name="Pcnpj"></param>
+            <param name="Pnome"></param>
+            <param name="PidLogradouro"></param>
+            <param name="PdescLogradouro">PASSAR NULL</param> 
+            <param name="PNumero"></param>
+            <param name="Pcomplemento"></param>
+            <param name="PidBairro"></param>
+            <param name="PidEstado">18=SC</param>
+            <param name="PidMunicipio">4345=BLUMENAU</param>
+            <param name="PTelefone"></param>
+            <param name="Pemail"></param>
+            <param name="PCep"></param>
+            <param name="PdataNascimento"></param>
+            <param name="Prg"></param>
+            <param name="PnomeMae"></param>
+            <param name="PdescBairro">PASSAR NULL</param>
+            <param name="PinscEstadual"></param>
+            <param name="PdataAbertura"></param>
+            <param name="PareaUtilizada"></param>
+            <param name="PidContador"></param>
+            <param name="Pretorno"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.ViPessoaPfPjSiatuBLL.RetornaContadores">
+            <summary>
+            Retorna todos os contadores
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.ViPessoaPfPjSiatuBLL.RetornaContadoresPorCpfCnpj_PFPJ(System.String)">
+            <summary>
+            Retorna o contador fazendo uma pesquinsa na pessoa pf_contribuinte e na pj_cont_ativ_cnae
+            </summary>
+            <param name="cpgCnpj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.AtividadeEconomicaCNAEBLL.RetornaCNAEporZoneamento(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.CaZonaCDL})">
+            <summary>
+            Retorna somente os CNAEs adqueados para construção do zoneamento passado como parâmetro
+            </summary>
+            <param name="zona">Zona a ser pesquisada</param>
+            <returns>CNAEs adqueados</returns>
+        </member>
+        <member name="M:FEESC.Model.CDL.Faema.GnTramitaDocFisicaProcBLL.TramitaProcesso(System.String,System.String,System.String,System.String,System.Int32,System.String,System.String,System.Boolean,System.Boolean,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="encaminhamento"></param>
+            <param name="TramitaDocFisica"></param>
+            <param name="idProcessoSetor"></param>
+            <param name="idSetor"></param>
+            <param name="idSetorDestino"></param>
+            <param name="idGnProcesso"></param>
+            <param name="idsDocProcesso"></param>
+            <param name="finalAnaliseInicial"></param>
+            <param name="guardaDocPraca"></param>
+            <param name="StatuEnvio"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaLoteBLL.RetornaListaImoveisConsultaComInterferencia(System.Int32,System.Int32)">
+            <summary>
+            Retorna somente os lotes (unidade 000 do imóvel) que possuem interferência na consulta
+            </summary>
+            <param name="idConsulta">consulta</param>
+            <param name="pIdInterferencia">id da interferencia</param>
+            <returns>lista de imóveis</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaBLL.RetornaListaZonasPorCodigo(System.Collections.Generic.IList{System.String})">
+            <summary>
+            Lista de Zonas conforme o código
+            </summary>
+            <param name="zonas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaBLL.RetornaListaIdZonasPorCodigo(System.Collections.Generic.IList{System.String})">
+            <summary>
+            Lista de Zonas conforme o código
+            </summary>
+            <param name="zonas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaBLL.RetornaZonaPeloCodigo(System.String)">
+            <summary>
+            Retora o zoneamento
+            </summary>
+            <param name="cdZona"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaBLL.TrataRegraZoneamento(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Consultas.CaZonaCDL})">
+            <summary>
+            Verifica se o lote é tocado pelo layer de Corredor de Serviço. Se sim, somente
+            será levado em consideração para avaliação das secretarias CS.
+            </summary>
+            <param name="listaZonas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaZonaBLL.TrataRegraZoneamentoEstabelecer(System.Collections.Generic.IList{System.Int32})">
+            <summary>
+            Verifica se o lote é tocado pelo layer de Corredor de Serviço. Se sim, somente
+            será levado em consideração para avaliação das secretarias CS.
+            </summary>
+            <param name="listaZonas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaAtivSeplanBLL.CriaAtividadesSeplan(FEESC.Model.CDL.Cartografia.Consultas.CaAtividadeSeplanCDL,System.Boolean,FEESC.Model.CDL.Cartografia.Consultas.CaPorteCDL)">
+            <summary>
+            Cria uma lista contendo as repostas das atividades da secretaria conforme regras do plano diretor
+            </summary>
+            <param name="pAtividades">Lista das atividades da SEPLAN</param>
+            <param name="pAdequacao">Se Adequado ou Inadequado</param>
+            <param name="pPorte">Porte enquandrado conforme plano diretor</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaAtivFaemaBLL.CriaAtividadesFaema(FEESC.Model.CDL.Faema.FmConsemaCDL,System.Boolean,FEESC.Model.CDL.Cartografia.Consultas.CaPorteCDL)">
+            <summary>
+            Cria uma lista contendo as repostas das atividades da secretaria conforme regras do plano diretor
+            </summary>
+            <param name="pAtividades">Lista das atividades da FAEMA</param>
+            <param name="pAdequacao">Se Adequado ou Inadequado</param>
+            <param name="pPorte">Porte enquandrado conforme plano diretor</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaAtivFaemaBLL.GetMaiorPorteFaemaByConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Retorna a atividae FAEMA com maior porte da consulta. Dessa atividade
+            será a(s) licença(s) requerida(s) para o projeto.
+            </summary>
+            <param name="consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.retornaListaIdsSefazDeUmaConsulta(System.Int32)">
+            <summary>
+            Retorna cosultas CNAE de uma consulta de viabilidade
+            </summary>
+            <param name="pIdConsultaViabilidade"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.instanciaListaPorId(System.Collections.Generic.IList{System.Int32})">
+            <summary>
+            Retorna instância dos objetos
+            </summary>
+            <param name="pListaId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RecuperaSefazPorNroConsulta(System.String)">
+            <summary>
+            Recupera a consulta sefaz de acordo com o numero de aprovação da consulta.        
+            </summary>
+            <param name="nroConsulta">Número de aprovação da consulta</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaConsultasPreviasPorPessoa(System.Int32)">
+            <summary>
+            Retorna todas as consultas prévias de uma pessoa
+            </summary>
+            <param name="id_pessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaSefazFiltro(System.String,System.String,System.String,System.String,System.DateTime,System.DateTime)">
+            <summary>
+            Retorna as consultas CNAE conforme filtro passado como parâmetro
+            </summary>
+            <param name="idPessoa"></param>
+            <param name="idCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaConsultasJaAvaliadasSEFAZ">
+            <summary>
+            Retorna as consultas que já foram avaliadas pelo menos uma vez pelo SEFAZ
+            </summary>
+            <param name="nroRegistros"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaConsultasNovasSEFAZ">
+            <summary>
+            Retorna as consultas que estão disponiveis para avaliação pela primeira vez
+            </summary>
+            <param name="nroRegistros"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.ConfiguraEmailCartografia(FEESC.Framework.Util.Email.ConfiguracaoEmail)">
+            <summary>
+            Configura o envio de e-mail para a conta da cartografia.
+            Descriptografa a senha
+            </summary>
+            <param name="email"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.AlteraConfiguracaoEmailCartografia(System.String,System.String,System.String,System.String)">
+            <summary>
+            Altera as configurações de e-mail. Criptografa a senha
+            </summary>
+            <param name="remetente"></param>
+            <param name="host"></param>
+            <param name="usuario"></param>
+            <param name="senha"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaConsultaCNAE(System.Nullable{System.Int32})">
+            <summary>
+            Retorna as consultas SEFAZ conforme os parâmetros informados.
+            Caso for necessário, insira os parâmetros necessários para fazer a consulta.
+            </summary>
+            <param name="pIdPessoaRequerente"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.RetornaCnaesSelecionadosSQL(System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Retorna os IDs dos cnaes selecionados separados por virgula para utilizar em um SQL IN
+            </summary>
+            <param name="listaCnaesSelecionados"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Secretaria.CaSefazBLL.GeraProcessoELancamentoConsultaCNAE(System.Int32,System.Int32)">
+            <summary>
+            Gera o processo da consulta efetivada, gerando o lançamento e a guia para cobrança 
+            da taxa de expediente da prefeitura.
+            </summary>
+            <param name="chaveERP"></param>
+            <param name="obs"></param>
+            <param name="sintese"></param>
+            <param name="idPessoa"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCnaeObservacaoBLL.RetornaListaObservacoesPorSecretaria(System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCnaeSelecionadoCDL})">
+            <summary>
+            Retorna uma lista das observações por cnae conforme secretaria
+            </summary>
+            <param name="id_secretaria"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.UfirBLL.ConverteRealParaUfir(System.Double,System.Int32)">
+            <summary>
+            Converte valores em reais para UFIR (Usado para gravar valores na base do Siatu)
+            </summary>
+            <param name="valor"></param>
+            <param name="exercicio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.UfirBLL.ConverteUfirParaReal(System.Double,System.Int32)">
+            <summary>
+            Converte valor de Ufir para Real
+            </summary>
+            <param name="valorUfir"></param>
+            <param name="exercicio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.PessoaPfContribuinteBLL.RetornaPessoaPF(System.Int32)">
+            <summary>
+            Retorna a pessoa física conforme o ID pessoa do Siatu
+            </summary>
+            <param name="idPessoa"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.CnaeEstaIntegrado(System.Int32)">
+            <summary>
+            Verifica se o cnae está relacionado na integração de secretarias
+            </summary>
+            <param name="codigo_cnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.CnaeSecundarioEhIndustria(System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Siatu.AtividadeEconomicaCNAECDL})">
+            <summary>
+            Verifica se o cnae principal é industria, se não for, e o secundário for industria, exige que o principal seja industria.
+            </summary>
+            <param name="cnaePrincipal"></param>
+            <param name="cnaeSecundario"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.ConverteCnaeSeplan(FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL,System.String,System.Collections.Generic.Dictionary{System.Int32,System.Int32})">
+            <summary>
+            Encontra a atividade SEPLAN correspondente ao CNAE passado como parâmetro        
+            </summary>
+            <param name="cdCNAE"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.TodosCNAEsTemPergunta(System.Collections.Generic.Dictionary{System.Int32,System.Int32},FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL)">
+            <summary>
+            Caso todos os CNAEs selecinados tenham questões que possam mudar a conversão para atividade seplan
+            então este método retorna true. Caso um CNAE não tenha pergunta atrelada a ele, retorna false.
+            </summary>
+            <param name="respostasSeplan"></param>
+            <param name="sefaz"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.RetornaListaCnaeConsemaIndustria(FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL,System.String)">
+            <summary>
+            Lista de CONSEMAS de indústria estabelecidos no local
+            </summary>
+            <param name="sefaz"></param>
+            <param name="CnaeSomenteEscritorio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.RetornaListaCnaeConsema(FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL,System.String,System.Boolean)">
+            <summary>
+            Lista de todos os CONSEMAS  estabelecidos no local 
+            </summary>
+            <param name="sefaz"></param>
+            <param name="CnaeSomenteEscritorio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.RetornaIdsCnaeEstabeleceLocalFAEMA(FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL,System.String)">
+            <summary>        
+            Retorna uma string contendo a lista de ID CNAEs separados por vírgula.
+            Somente CNAEs selecionados para estabelecer no local
+            (Exerce a atividade econômica e produtiva no local da consulta)
+            </summary>
+            <param name="sefaz">Objeto que contém os CNAEs previamente selecionados pelo usuário</param>
+            <returns>CNAES estabelecidos no local da consulta</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.RetornaAtoByAtividadeAdequacao(System.Int32)">
+            <summary>
+            Retorna os atos relacionados ao CNAE na adequação
+            </summary>
+            <param name="id_cnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.RetornaAtividadeSomenteEstritorio">
+            <summary>
+            Método para retornar a atividade Comércio e Serviço nos casos de empresa que for somente escritório
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Integracao.GnIntegraCnaeSecretariaBLL.VerificaCnaePossuiConsema(FEESC.Model.CDL.Cartografia.Secretaria.CaSefazCDL)">
+            <summary>
+            Método para verificar se os CNAEs selecionados possuem relação com CONSEMA
+            </summary>
+            <param name="objSefaz"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnResponsaveisProcessoBLL.UsuarioRespProcSecretaria(System.Int32,System.Int32,FEESC.Framework.CDL.SisUsuarioCDL)">
+            <summary>
+            Verifica se o usuario é responsável pelo processo 
+            </summary>        
+        </member>
+        <member name="T:FEESC.Model.BLL.Cartografia.Consultas.ResultadoAvaliacaoSeplan">
+            <summary>
+            Resultado da avaliação do Seplan obtido atráves da validação da atividade
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaQuestionarioBLL.CriaQuestionarioConformeCNAE(FEESC.Model.CDL.Siatu.AtividadeEconomicaCNAECDL)">
+            <summary>
+            Retorna uma lista contendo todas as questões que estão relacionadas a um CNAE
+            </summary>
+            <param name="cnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaQuestionarioBLL.RetornaCnaeComQuestionario(System.String)">
+            <summary>
+            Retorna uma lista contendo os cnaes que possuem questões.
+            </summary>
+            <param name="listaCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaQuestionarioBLL.VerificaCnaeComQuestionario(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="listaCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaPortePotSonoroBLL.AvaliaPotencialSonoro(System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Faema.FmGrupoPotencialSonoroCDL},System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="idPorte">Porte em que a industria se enquadrou durante a avaliação</param>
+            <param name="gruposSelecionadosPotSonoro">Grupo de equipamentos</param>
+            <param name="msgPotSonoro">Mensagem de saída </param>
+            <returns>true = adequado / false = inadequado</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaFaemaAdequacaTipoProcBLL.RecuperaAdequacaoDispensa">
+            <summary>
+            Método usado para as atividades que foram usadas como somente escritório que são 
+            passíveis de licensiamento. Necessitam da solicitação de dispensa
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCriterioPorteAtividadeBLL.RetornaCnaeCriterio(System.Int32)">
+            <summary>
+            Retorna uma lista de objetos com o CNAE e o critério
+            </summary>
+            <param name="idCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCriterioPorteAtividadeBLL.RetornaCnaeCriterioPorSecretaria(System.Int32,System.Int32)">
+            <summary>
+            Retorna uma lista de objetos com o CNAE e o critério
+            </summary>
+            <param name="idCnae"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaCriterioPorteAtividadeBLL.ExecutaApagaDuplicidadeAltoRisco">
+            <summary>
+            Método usado para corrigir dados duplicados de alto risco
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SessaoListaCnaesVisaAvaliados">
+            <summary>
+            Possui uma lista de Cnaes/Visa 
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SessaoListaCNAEConsemas">
+            <summary>        
+            Armazena uma lista de Cnaes únicos , relacionados aos consemas da segunda etapa da consulta da FAEMA
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SessaoListaCnaesUnicosVisa">
+            <summary>
+            Armazena uma lista de Cnaes únicos, relacionados aos atos da VISA
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.ConstanteCNAEsomenteEscritorio">
+            <summary>
+            Comércio atacadista de tecidos. Pode ser qualquer CNAE que, ao ser convertivo para uma atividade SEPLAN, 
+            resulta em CS (Comércio e Serviço). Quando uma empresa for estabelecer em algum endereço, porém somente 
+            atividades de escritório, será considerado CS, conforme Fedato, Ewerton e Tarcísio
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.ParametroExistePessoaDuplicada">
+            <summary>
+            Indica se existe no cadastro do Siatu pessoa Cpf/Cnpj em duplicidade
+            </summary>
+        </member>
+        <member name="T:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta">
+            <summary>
+            Indica a situação em que uma consulta se encontra
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AnalisePMB">
+            <summary>
+            Indica que a Consulta CNAE foi enviada para análise do SEFAZ
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AprovadaPMB">
+            <summary>
+            Indica que a Consulta CNAE foi aprovada pela Prefeitura Municipal de Blumenau.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AnaliseRegin">
+            <summary>
+            Indica que a Consulta CNAE foi enviada para análise do sistema REGIN.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AprovadaRegin">
+            <summary>
+            Indica que a Consulta CNAE foi aprovada pelo REGIN.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.CorrecaoUsuario">
+            <summary>
+            Indica que a Consulta CNAE foi reprovada pela PMB ou pelo REGIN e está para correção dos dados pelo usuário.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AprovadaConsultaCnae">
+            <summary>
+            Indica que a Consulta CNAE foi aprovada pela PMB e pelo REGIN.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.ConsultaAdequada">
+            <summary>
+            Indica que a Consulta Estabelecer  está adequada.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.ConsultaEstabelecerInadequada">
+            <summary>
+            Indica que a Consulta Estabelecer está inadequada.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.Inadequada">
+            <summary>
+            Indica que a Consulta Estabelecer está inadequada.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.ConsultaEstabelecerEmAnalise">
+            <summary>
+            Indica que a Consulta Estabelecer está suspensa aguardando análise.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.ConsultaEstabelecerInformativa">
+            <summary>
+            Indica que uma Consulta Estabelecer é expeculativa.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AlteracaoNome">
+            <summary>
+            Indica que é uma alteração de nome na consulta CNAE (Inclui alteração de quadro societário).
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AlteracaoEndereco">
+            <summary>
+            Indica que é uma alteração de endereço na Consulta CNAE.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AlteracaoNomeEndereco">
+            <summary>
+            Indica que uma alteração de endereço e nome na Consulta CNAE.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.EmAnaliseSeplan_DesenhoNaoProduzido">
+            <summary>
+            Indica que foi enviado para o SEPLAN fazer uma análise do endereço de uma consulta viabilidade, criada a partit de uma consulta CNAE, caso em que não existe desenho na cartografia.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.EmAnaliseSeplan_ExpeculativaDesenhoNaoProduzido">
+            <summary>
+            Indica que foi enviado para o SEPLAN fazer uma análise do endereço de uma consulta expeculativa, caso em que não existe desenho na cartografia.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.AprovadoZoneamentoSeplan">
+            <summary>
+            Indica que o SEPLAN aprovou o zonemanento do endereço informado na Consulta CNAE, caso em que não existe desenho na cartografia.
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.ReprovadoZoneamentoSeplan">
+            <summary>
+            Indica que o SEPLAN reprovou o zoneamento do endereço informado na Consulta CNAE, caso em que não existe desenho na cartografia
+            </summary>
+        </member>
+        <member name="F:FEESC.Model.CDL.Cartografia.CartografiaConstantes.SituacaoConsulta.NaoEnviaDadosRegin">
+            <summary>
+            Somente usado para avaliação da área do SEFAZ da prefeitura de Blumenau não sendo usado pelo REGIn
+            </summary>
+        </member>
+        <member name="T:FEESC.Model.CDL.Bombeiro.ListaAtividadesSefaz">
+            <summary>
+            Usada para armazenar a lista de itens que existem nos bombbeiros da consulta CNAE
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.RetornaExigencias(System.String,System.Nullable{System.Int32})">
+            <summary>
+            Retorna uma lista somente com a descrição das observações a partir dos Ids de vários atos
+            </summary>
+            <param name="Ids"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.RetornaOrientacoes(System.Int32)">
+            <summary>
+            Retorna as orientações a partir do id de um determinado ato
+            </summary>
+            <param name="idAto"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.RetornaOrientacoes(System.String,System.Nullable{System.Int32})">
+            <summary>
+            Retorna uma lista somente com a descrição das observações a partir dos Ids de vários atos
+            </summary>
+            <param name="Ids"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.RetornaOrientacoes(System.String)">
+            <summary>
+            Retorna Orientacoes a partir do código do ato
+            </summary>
+            <param name="codigoAto"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.RetornaAtosSelecionadosSQL(System.Collections.Generic.IList{FEESC.Model.CDL.Visa.AtoCDL})">
+            <summary>
+            Retorna os IDs dos atos selecionados separados por virgula para utilizar em um SQL IN
+            </summary>
+            <param name="listaCnaesSelecionados"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Visa.AtoBLL.retornaAtosRelacionadosAoSeplan(System.Collections.Generic.List{System.Int32})">
+            <summary>
+            Retorna uma lista de atos relacionadas a CNAEs, que por sua vez esteja relacionadas a atividades do SEPLAN
+            </summary>
+            <param name="idUsoSeplan">Lista com os ids das atividades do SEPLAN</param>
+            <returns>Retorna uma lista de AtoCDL</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.VImovelBLL.PesquisaImovel(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            Pesquisa de imóvel 
+            </summary>
+            <param name="cpf_cnpj"></param>
+            <param name="bairro"></param>
+            <param name="logradouro"></param>
+            <param name="numero"></param>
+            <param name="cep"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaNivelBLL.NivelPorFiscal(System.Int32)">
+            <summary>
+            Recupera os niveis de multa para uma fiscalização
+            </summary>
+            <param name="ficalizacao">Tipo de fiscalização</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaNivelBLL.MultaPorNroNivel(System.Int32)">
+            <summary>
+            Retonar a instância do nível da multa
+            </summary>
+            <param name="nro"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaNivelBLL.ValidaValorMulta(FEESC.Model.CDL.Siatu.FiscaisCDL,FEESC.Model.CDL.Siatu.MultaNivelCDL,System.Decimal,System.String@)">
+            <summary>
+            Valida o valor informado para a multa de acordo com o seu nível e fiscalização
+            </summary>
+            <param name="fiscal"></param>
+            <param name="nivel"></param>
+            <param name="valor"></param>
+            <param name="msgRetorno"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.MultaMotivoBLL.MotivoPorFiscal(System.Int32)">
+            <summary>
+            Retorna os motivos para multas conforme a fiscalização.
+            </summary>
+            <param name="idFiscal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.FuncionarioBLL.RetornaFuncionarios">
+            <summary>
+            Retorna lista ordenadsa 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.SiatuWeb.SwExecFiscLogonBLL.InsereLogonEFE(System.Int32,System.String,System.DateTime)">
+            <summary>
+            Este método de inserção se faz necessário devido a problemas com NHibernate ao salvar strings grandes.
+            </summary>
+        </member>
+        <member name="M:FEESC.Model.BLL.Fluxo.SwFiscStatusFiscalizacaoBLL.listaStatusPorTipo(System.Char)">
+            <summary>
+            Lista os status de acordo com o tipo
+            </summary>
+            <param name="tipo">"R" para requerente ou "P" para prefeitura</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Erp.PessoaErpBLL.VerificaIntegracaoERP_Siatu(System.String)">
+            <summary>
+            Verifica se existe registro na tabela de integração do Siatu com o ERP
+            </summary>
+            <param name="pChaveErp">Chave do ERP</param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Erp.PessoaErpBLL.SelectIdPessoaSiatuByChaveErp(System.Int32)">
+            <summary>
+            Verifica se existe cadastro no Siatu a partir de uma chave ERP
+            </summary>
+            <param name="pChaveErp"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.CaHistoricoConsultaBLL.RegistraHistorico(FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirCDL,System.Nullable{System.Int32})">
+             <summary>
+            
+             </summary>
+             <param name="pConsulta"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaConstruirBLL.GeraLancamentoConsultaConstruir(FEESC.Model.CDL.Cartografia.Consultas.Construir.CaConsultaConstruirCDL,NHibernate.ITransaction)">
+            <summary>
+            Gera o lançamento da consulta de viabilidade para estabelecer.
+            o retorno é o ID_LANCAMENTO.
+            </summary>
+            <param name="_consulta"></param>
+            <param name="transacao"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaConstruirAtivVisaBLL.excluiTodosAtosVisaConsulta(System.Int32,System.Boolean,NHibernate.ITransaction)">
+            <summary>
+            
+            </summary>
+            <param name="idConsulta"></param>
+            <param name="somenteObrigatorios">Excluir somente os atos marcados como obrigatório</param>
+            <param name="trans"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.Construir.CaConsultaConstruirAtivVisaBLL.excluiAtosVisaConsultaComIdDiferenteDe(System.Int32,System.Collections.Generic.IList{System.Int32},NHibernate.ITransaction)">
+            <summary>
+            Exclui os atos de uma consulta que NÃO estão listados na lista de IDs passados pelo parâmetro "idsQueNaoSeraoExcluidos"
+            </summary>
+            <param name="idConsulta">ID da consulta</param>
+            <param name="idsQueNaoSeraoExcluidos">Lista de IDs dos atos que NÃO serão excluídos</param>
+            <param name="trans"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaOcorrenciaBLL.RetornaOcorrenciasConsultaCnae(System.String)">
+            <summary>
+            Retorna todas as ocorrências de uma consulta CNAE
+            </summary>
+            <param name="pNroConsulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaResultSecretariaBLL.RecuperaResultadoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Retorna o resultado de uma determinada consulta;
+            </summary>
+            <param name="consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaResultSecretariaBLL.MontaResultadoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Configura o resultado da consulta. Estes objetos serão usados para apresentação do relatório
+            </summary>
+            <param name="consulta"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaResultSecretariaBLL.RetornaAdequacaoRiscoGeologico(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Valida as zonas de inteferências que podem alterar o resultado da consulta
+            Se a consulta for Inadequada grava nos resultados o parecer;
+            </summary>
+            <param name="consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaResultSecretariaBLL.ConsultaAdequacaoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@,System.Boolean@)">
+            <summary>
+            Retorna a adequação de cada uma das secretarias e zonas de interferências da consulta
+            </summary>
+            <param name="consulta"></param>
+            <param name="adequacaoSeplan"></param>
+            <param name="adequacaoInterAIA"></param>
+            <param name="adequacaoInterZEIS"></param>
+            <param name="adequacaoInterCota10"></param>
+            <param name="adequacaoAPP"></param>
+            <param name="adequacaoCityFigueiras"></param>
+            <param name="adequacaoGeologia"></param>
+            <param name="adequacaoSefazRegin"></param>
+            <param name="adequacaoFaema"></param>
+            <param name="adequacaoVisa"></param>
+            <param name="adequacaoSim"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Cartografia.Consultas.CaConsultaResultSecretariaBLL.ConsultaAdequacaoConsulta(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL)">
+            <summary>
+            Retorna somente a o resumo da adequação da consulta.
+            </summary>
+            <param name="consulta"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.TributoBLL.TributoPorCodigo(System.Int32)">
+            <summary>
+            Retorna a instância da multa conforme o código do Siatu passado como parâmetro. 
+            Autor: Diego Paulin
+            </summary>
+            <param name="cdTributo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.DaCdaArquivoLoteBLL.GravaLote(System.String,FEESC.Framework.CDL.SisUsuarioCDL,System.String,System.Collections.Generic.IList{FEESC.Model.CDL.Siatu.DaCdaArquivoCDL},FEESC.Model.CDL.Siatu.ExecucaoFiscalCDL)">
+            <summary>
+            Grava o lote em um diretório específico da aplicação. 
+            </summary>
+            <param name="nomeLote"></param>
+            <param name="usuario"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.DaCdaArquivoLoteBLL.GravaLote(System.String,FEESC.Framework.CDL.SisUsuarioCDL,System.String,System.Collections.Generic.IList{FEESC.Model.CDL.Siatu.DaCdaArquivoCDL},FEESC.Model.CDL.Siatu.ExecucaoPeticaoCDL)">
+            <summary>
+            Grava o lote em um diretório específico da aplicação. 
+            </summary>
+            <param name="nomeLote"></param>
+            <param name="usuario"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.DaCdaArquivoLoteBLL.RetornaArquivoZip(System.Int32)">
+            <summary>
+            Retorna a string do arquivo compactado no formato zip codificado na base64
+            </summary>
+            <param name="idLote"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.DaCdaArquivoLoteBLL.RetornaArquivoXML(System.Int32)">
+            <summary>
+            Retorna a string do arquivo XML 
+            </summary>
+            <param name="idLote"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Siatu.DaCdaArquivoLoteBLL.FiltraLotesExecucaoFiscalEletronica(FEESC.Model.CDL.Siatu.FuncionarioCDL,System.String,System.String,FEESC.Model.CDL.Siatu.ViPessoaTodasCDL,System.Boolean,FEESC.Model.CDL.Siatu.DaCdaArquivoLoteSitCDL,System.Object,System.Object,System.Object,System.Object,System.Object,System.String@)">
+            <summary>
+            Filtro para pesquisa dos lotes
+            </summary>
+            <param name="func"></param>
+            <param name="titularExecucao"></param>
+            <param name="dataCadastro"></param>
+            <param name="exercicio"></param>
+            <param name="pessoa"></param>
+            <param name="numero"></param>
+            <param name="situacao"></param>
+            <param name="motivo"></param>
+            <param name="loteAtivo"></param>
+            <param name="situacaoLote"></param>
+            <param name="dtInicioCadastro"></param>
+            <param name="dtFimCadastro"></param>
+            <param name="DtInicioEnvio"></param>
+            <param name="DtFimEnvio"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnProcessoBLL.inserirProcesso(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL,FEESC.Model.CDL.Faema.GnProcessoTipo,System.Int32,FEESC.Model.CDL.Siatu.ViPessoaTodasCDL,FEESC.Model.CDL.Faema.GnClassificacaoCDL,System.Collections.Generic.List{FEESC.Model.CDL.Faema.GnFinalidadeCDL},System.String,NHibernate.ITransaction)">
+            <summary>
+            Insere um processo em GN_PROCESSO, bem como no ERP via integração
+            </summary>
+            <param name="idConsulta">ID da consulta com os dados para a criação do processo</param>
+            <returns>ID do processo em GN_PROCESSO</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnProcessoBLL.insereGnProcessoByFicalizacao(FEESC.Model.CDL.Visa.ViPessoaPfPjSiatuCDL,FEESC.Model.CDL.Fluxo.SwFiscTipoProcessoCDL,FEESC.Model.CDL.Siatu.ProcessoCDL,System.String,FEESC.Model.CDL.Fluxo.SwFiscSetorCDL,System.Collections.Generic.IList{FEESC.Framework.CDL.SisUsuarioCDL},System.Int32,System.Int32,System.Collections.Generic.IList{FEESC.Model.CDL.Faema.FmFiscGrupoQuestionarioCDL},System.Boolean,NHibernate.ITransaction)">
+            <summary>
+            Cria o GN_PROCESSO como origem em um processo aberto pelo ERP.
+            </summary>
+            <param name="pessoa"></param>
+            <param name="TipoProcesso"></param>
+            <param name="processo_siatu"></param>
+            <param name="descricao"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnProcessoBLL.insereDocumentosGnProcesso(FEESC.Model.CDL.Faema.GnProcessoCDL,NHibernate.ITransaction,System.Collections.Generic.IList{FEESC.Model.CDL.Visa.DocumentoCDL},FEESC.Model.CDL.Fluxo.SwFiscSetorCDL)">
+            <summary>
+            Insere os documentos do processo. Este método deve ser usado apenas via portal em função do campo SolicitadoPortal.
+            </summary>
+            <param name="processo"></param>
+            <param name="transc"></param>
+            <param name="documentos"></param>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnProcessoBLL.getPreviaValorTaxaLicAmbiental(FEESC.Model.CDL.Cartografia.Consultas.CaConsultaCDL,FEESC.Model.CDL.Fluxo.SwFiscTipoProcessoCDL,System.Boolean,System.Boolean)">
+            <summary>
+            Gera uma prévia do valor da taxa de licenciamento ambiental.
+            Utilizada antes de gerar o licenciamento.
+            </summary>
+            <param name="consulta"></param>
+            <param name="tipoProcesso"></param>
+            <param name="equivaleLP"></param>
+            <param name="equivaleLI"></param>
+            <returns>Valor da taxa para licenciamento ambiental.</returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.GnProcessoBLL.VerificaPessoaSiatu(System.String,System.String,System.Int32,System.String,System.Int32,System.String,System.Int32,System.Int32,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Decimal,System.Int32,System.String)">
+            <summary>
+            Vevifica se existe a pessoa cadastrada no SIATU caso contrário cadastra
+            </summary>
+            <param name="pInsercao"></param>
+            <param name="pIdPessoa"></param>
+            <param name="pCpf"></param>
+            <param name="pNome"></param>
+            <param name="pidLogradouro"></param>
+            <param name="pdescLogradouro"> PASSAR NULL</param> 
+            <param name="pNumero"></param>
+            <param name="pComplemento"></param>
+            <param name="pIdBairro"></param>
+            <param name="pIdEstado"></param> 
+            <param name="pIdMunicipio"></param>
+            <param name="pTelefone"></param>
+            <param name="pEmail"></param>
+            <param name="pCep"></param>
+            <param name="pDataNasc"></param>
+            <param name="pRg"></param>
+            <param name="pNomeMae"></param>
+            <param name="pDescBairro"> PASSAR NULL </param>
+            <param name="pInscEstadual"></param>
+            <param name="pDataAbertura"></param>
+            <param name="PareaUtilizada"></param>
+            <param name="pIdContador"></param>
+            <param name="pRetorno"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BLL.Faema.FmFiscNumNotifFiscalBLL.GetNumeracaoFiscal(System.String)">
+            <summary>
+            Retorno o número da proxima notificação e caso necessário, inclui novo intervalo de numeração para o fiscal
+            </summary>
+            <param name="idUsuFiscal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FEESC.Model.BancoDados.GetDataTable(System.String)">
+            <summary>
+            Retorna data table de um select
+            </summary>
+            <param name="sql"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

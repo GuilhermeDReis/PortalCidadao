@@ -1,0 +1,76 @@
+﻿<dataController name="DES" conflictDetection="overwriteChanges" label="des"
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.DES, FEESC.Web.App"
+                actionHandlerType="FEESC.Web.App.DES, FEESC.Web.App">
+  
+  <commands>    
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT ID_PESSOA,      
+       ID_IF_DES_DIF,
+       ID_IF_DES_DIF_ATIV_CNAE,
+       CODIGO_GRUPO_SERVICO,
+       DESCRICAO_SERVICO_GRUPO,
+       ALIQUOTA_SERVICO,       
+       VALOR_IMPOSTO
+  FROM SIATUBLU.VI_PESSOA_PRODAM_ATIV_SERV
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>        
+    <field name="ID_PESSOA" label="IdentificaçãoPessoa" type="Int32" isPrimaryKey="true" readOnly="true"/>
+    <field name="ID_IF_DES_DIF" label="Identificação DES DIF" type="Int32" readOnly="true"/>
+    <field name="ID_IF_DES_DIF_ATIV_CNAE" label="Identificação DES CNAE" type="Int32" readOnly="true"/>
+    <field name="CODIGO_GRUPO_SERVICO" label="Cód. Serviço" type="Int32" readOnly="true"/>
+    <field name="DESCRICAO_SERVICO_GRUPO" label="Serviço" type="String" readOnly="true"/>
+    <field name="ALIQUOTA_SERVICO" label="Alíquota Serviço" type="Double" readOnly="true"/> 
+    <field name="VALOR_IMPOSTO" label="Valor Imposto" type="Double" readOnly="true"/>    
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista">
+      <headerText><![CDATA[Essa é a lista de empresas]]></headerText>
+      <dataFields>        
+        <dataField fieldName="ID_PESSOA"  hidden="true" />
+        <dataField fieldName="ID_IF_DES_DIF"  hidden="true" />
+        <dataField fieldName="CODIGO_GRUPO_SERVICO" />
+        <dataField fieldName="DESCRICAO_SERVICO_GRUPO" />        
+        <dataField fieldName="ALIQUOTA_SERVICO" />        
+        <dataField fieldName="VALOR_IMPOSTO" />               
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário">
+      <headerText><![CDATA[Esse é o cadastro de Empresas]]></headerText>
+      <categories>
+        <category headerText="">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PESSOA"  hidden="true" />
+            <dataField fieldName="ID_IF_DES_DIF"  hidden="true" />
+            <dataField fieldName="CODIGO_GRUPO_SERVICO" />
+            <dataField fieldName="DESCRICAO_SERVICO_GRUPO" />
+            <dataField fieldName="ALIQUOTA_SERVICO" />
+            <dataField fieldName="VALOR_IMPOSTO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="ActionBar" headerText="Novo">
+      <action commandName="New" headerText="Novo" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />      
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Insert" headerText="Salvar" whenLastCommandName="New" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="New" />
+      <action commandName="Edit"   headerText="Editar" whenLastCommandName="Select" />
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+      <action commandName="Update" headerText="Salvar" whenLastCommandName="Edit" />
+      <action commandName="Cancel" headerText="Cancelar" whenLastCommandName="Edit" />
+    </actionGroup>
+  </actions>
+</dataController>

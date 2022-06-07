@@ -1,0 +1,19 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.NotaBlu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="ViGrupoEmissaoGuiaCDL" table="notablu.vi_notas_emitidas_grup_serv" lazy="false" mutable="false">
+    <id name="Id" column="ID">
+      <generator class="assigned"/>
+    </id>
+    <property name="CodGrupo" column="COD_GRUPO" />
+    <property name="Grupo" column="GRUPO" />
+    <property name="Ano" column="ANO" />
+    <property name="Mes" column="MES" />
+    <property name="Total_Contribuinte" column="TOTAL_CONTRIBUINTE" />
+    <property name="Total_Guia" column="TOTAL_GUIA"/>
+    <property name="CodStatus" column="COD_STATUS"/>
+    <property name="Status" column="STATUS"/>
+    <property name="Total_Issqn_Gerado" column="TOTAL_ISSQN_GERADO"/>
+    <property name="Total_Receita_Bruta" column="TOTAL_RECEITA_BRUTA_SERVICO"/>
+    <property name="Total_Issqn_Recolhido" column="TOTAL_ISSQN_RECOLHIDO"/>
+    <property name="Total_Issqn_Pendente" column="TOTAL_ISSQN_PENDENTE"/>
+  </class>
+</hibernate-mapping>

@@ -1,0 +1,28 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Visa" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="VsFilaErroAndamentoErpCDL" table="FEESC.VS_FILA_ERRO_ANDAMENTO_ERP" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_VS_FILA_ERRO_ANDAMENTO_ERP</param>
+      </generator>
+    </id>
+    <property name="Exercicio" column="EXERCICIO" type="System.Int32" />
+    <property name="Numero" column="NUMERO" type="System.Int32" />
+    <property name="GrupoProtocolo" column="GRUPO_PROTOCOLO" type="System.Int32" />
+    <property name="DeptoOrigem" column="DEPTO_ORIGEM" type="System.Int32" />
+    <property name="DeptoDestino" column="DEPTO_DESTINO" type="System.Int32" />
+    <property name="DeptoFuturo" column="DEPTO_FUTURO" type="System.Int32" />
+    <property name="PrazoFuturo" column="PRAZO_FUTURO" type="System.Int32" />
+    <property name="NumeroFluxo" column="NUMERO_FLUXO" type="System.Int32" />
+    <property name="DataEncerramento" column="DATA_ENCERRAMENTO" type="System.DateTime" />
+    <property name="Situacao" column="SITUACAO" type="System.String" />
+    <property name="Prazo" column="PRAZO" type="System.Int32" />
+    <property name="TerminoPrazo" column="TERMINO_PRAZO" type="System.DateTime" />
+    <property name="Despacho" column="DESPACHO" type="System.String" />
+    <property name="DataPercurso" column="DATA_PERCURSO" type="System.DateTime" />
+    <property name="Responsavel" column="RESPONSAVEL" type="System.Int32" />
+    <property name="DataRegistro" column="DATA_REGISTRO" type="System.DateTime" />
+    <property name="Tentativas" column="TENTATIVAS" type="System.Int32" />
+    <property name="UltimaTentativa" column="ULTIMA_TENTATIVA" type="System.DateTime" />
+    <property name="Concluido" column="CONCLUIDO" type="FEESC.Framework.DAL.NHibernateType.OneOrZeroType, FEESC.Framework.DAL" />
+  </class>
+</hibernate-mapping>

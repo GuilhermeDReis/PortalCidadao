@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="ConsultaDebitoPessoa">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="cmc" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ConsultaDebitoPessoaResponse">
+        <s:complexType />
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ConsultaDebitoPessoaSoapIn">
+    <wsdl:part name="parameters" element="tns:ConsultaDebitoPessoa" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaDebitoPessoaSoapOut">
+    <wsdl:part name="parameters" element="tns:ConsultaDebitoPessoaResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ConsultaDebitoSoap">
+    <wsdl:operation name="ConsultaDebitoPessoa">
+      <wsdl:input message="tns:ConsultaDebitoPessoaSoapIn" />
+      <wsdl:output message="tns:ConsultaDebitoPessoaSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ConsultaDebitoSoap" type="tns:ConsultaDebitoSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ConsultaDebitoPessoa">
+      <soap:operation soapAction="http://tempuri.org/ConsultaDebitoPessoa" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ConsultaDebitoSoap12" type="tns:ConsultaDebitoSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ConsultaDebitoPessoa">
+      <soap12:operation soapAction="http://tempuri.org/ConsultaDebitoPessoa" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ConsultaDebito">
+    <wsdl:port name="ConsultaDebitoSoap" binding="tns:ConsultaDebitoSoap">
+      <soap:address location="http://www.blumenau.sc.gov.br/wsife/ConsultaDebito.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ConsultaDebitoSoap12" binding="tns:ConsultaDebitoSoap12">
+      <soap12:address location="http://www.blumenau.sc.gov.br/wsife/ConsultaDebito.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

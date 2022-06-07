@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscMetaCDL" table="FEESC.BSC_META" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_META</param>
+      </generator>
+    </id>
+    <property name="Valor" column="VALOR" type="System.Double" />
+    <property name="IdMetrica" column="ID_METRICA" type="System.Int32" />
+    <property name="IdUnidade" column="ID_UNIDADE" type="System.Int32" />
+  </class>
+</hibernate-mapping>

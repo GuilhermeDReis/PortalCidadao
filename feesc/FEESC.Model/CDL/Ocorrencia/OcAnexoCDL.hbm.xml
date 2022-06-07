@@ -1,0 +1,13 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Ocorrencia" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="OcAnexoCDL" table="OC_ANEXO" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_OC_ANEXO</param>
+      </generator>
+    </id>
+    <many-to-one class="OcOcorrenciaCDL" name="Ocorrencia" column="ID_OCORRENCIA" />
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="CaminhoArquivo" column="CAMINHO_ARQUIVO" type="System.String" />
+    <property name="DataEnvio" column="DATA_ENVIO" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

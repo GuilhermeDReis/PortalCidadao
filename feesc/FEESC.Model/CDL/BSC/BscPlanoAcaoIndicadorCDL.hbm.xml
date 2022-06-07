@@ -1,0 +1,19 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.BSC" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="BscPlanoAcaoIndicadorCDL" table="FEESC.BSC_PLANO_ACAO_INDICADOR" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_BSC_PLANO_ACAO_INDICADOR</param>
+      </generator>
+    </id>
+    <property name="IdIndicador" column="ID_INDICADOR" type="System.Int32" />
+    <property name="OQue" column="O_QUE" type="System.String" />
+    <property name="Quem" column="QUEM" type="System.String" />
+    <property name="Quando" column="QUANDO" type="System.String" />
+    <property name="Porque" column="PORQUE" type="System.String" />
+    <property name="Onde" column="ONDE" type="System.String" />
+    <property name="Como" column="COMO" type="System.String" />
+    <property name="QtoCusta" column="QTO_CUSTA" type="System.Int32" />
+    <property name="Obs" column="OBS" type="System.String" />
+    <property name="Data" column="DATA" type="System.DateTime" />
+  </class>
+</hibernate-mapping>

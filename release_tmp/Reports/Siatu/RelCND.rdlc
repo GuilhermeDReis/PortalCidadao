@@ -1,0 +1,938 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <Body>
+    <ReportItems>
+      <Textbox Name="tbTextoCertidao">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=Fields!TextoCND.Value</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <Top>3.25cm</Top>
+        <Left>0.5cm</Left>
+        <Height>15cm</Height>
+        <Width>19cm</Width>
+        <Style>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Rectangle Name="rectangle1">
+        <ReportItems>
+          <Textbox Name="textbox3">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Label_Nome.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>textbox3</rd:DefaultName>
+            <Top>0.25cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3cm</Width>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="tbNumeroCadastro">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Nome.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                      <Format>=Parameters!Nome.Value</Format>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>0.25cm</Top>
+            <Left>3.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>15.5cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox14">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Label_Doc_NumCadastro.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>0.85582cm</Top>
+            <Left>0.24736cm</Left>
+            <Height>0.5cm</Height>
+            <Width>3.00264cm</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox13">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Doc_NumCadastro.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                      <Format>=Parameters!Doc_NumCadastro.Value</Format>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>0.85582cm</Top>
+            <Left>3.25cm</Left>
+            <Height>0.5cm</Height>
+            <Width>8cm</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox16">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Label_CMC_InscrMunicipal.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.5cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3cm</Width>
+            <ZIndex>4</ZIndex>
+            <Visibility>
+              <Hidden>=IIf(Parameters!Label_Doc_NumCadastro.Value="",True,False)</Hidden>
+            </Visibility>
+            <DataElementOutput>NoOutput</DataElementOutput>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox15">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!CMC_InscrMunicipal.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.97354cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3cm</Width>
+            <ZIndex>5</ZIndex>
+            <Visibility>
+              <Hidden>=IIf(Parameters!Doc_NumCadastro.Value="",True,False)</Hidden>
+            </Visibility>
+            <DataElementOutput>NoOutput</DataElementOutput>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox22">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Endereço:</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.5cm</Top>
+            <Left>3.25cm</Left>
+            <Height>0.52645cm</Height>
+            <Width>2.75264cm</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox21">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!Endereco.Value</Value>
+                    <Style>
+                      <FontSize>8pt</FontSize>
+                      <Format>=Parameters!Doc_NumCadastro.Value</Format>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.97354cm</Top>
+            <Left>3.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>15.5cm</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <DataElementOutput>ContentsOnly</DataElementOutput>
+        <Top>0.25cm</Top>
+        <Left>0.5cm</Left>
+        <Height>2.75cm</Height>
+        <Width>18.99471cm</Width>
+        <ZIndex>1</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Rectangle>
+      <Rectangle Name="rectangle2">
+        <ReportItems>
+          <Textbox Name="textbox6">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Left(Fields!AssinaturaDigital.Value,10)</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <Top>1cm</Top>
+            <Left>3.75cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>4.75cm</Width>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox7">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Assinatura Digital:</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>1cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3.5cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox5">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Fields!NumeroCND.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <Top>0.25cm</Top>
+            <Left>3.75cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3.25cm</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox4">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Número da Certidão:</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>0.25cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3.5cm</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox8">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Data/Hora Emissão:</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>textbox8</rd:DefaultName>
+            <Top>1.75cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3.5cm</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox9">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!HoraEmissao.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.75cm</Top>
+            <Left>6.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>2.3cm</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox11">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Data Validade:</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <Top>2.5cm</Top>
+            <Left>0.25cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>3.5cm</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox12">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Format(Fields!DataValidade.Value, "dd/MM/yyyy")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <Top>2.5cm</Top>
+            <Left>3.75cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>2.5cm</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="textbox20">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Format(Fields!DataEmissao.Value, "dd/MM/yyyy")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <Top>1.75cm</Top>
+            <Left>3.75cm</Left>
+            <Height>0.63492cm</Height>
+            <Width>2.3cm</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <DataElementOutput>ContentsOnly</DataElementOutput>
+        <Top>18.75cm</Top>
+        <Left>0.5cm</Left>
+        <Height>3.25cm</Height>
+        <Width>19cm</Width>
+        <ZIndex>2</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Rectangle>
+    </ReportItems>
+    <Height>22cm</Height>
+    <Style />
+  </Body>
+  <Width>20cm</Width>
+  <Page>
+    <PageHeader>
+      <Height>4.71167cm</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Rectangle Name="rectangle3">
+          <ReportItems>
+            <Textbox Name="textbox10">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Parameters!TipoCertidao.Value</Value>
+                      <Style>
+                        <FontSize>16pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <Format>=Parameters!TipoCertidao.Value</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>textbox10</rd:DefaultName>
+              <Top>0.25cm</Top>
+              <Left>0.25cm</Left>
+              <Height>0.75cm</Height>
+              <Width>18.5cm</Width>
+              <Style>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+          </ReportItems>
+          <DataElementOutput>ContentsOnly</DataElementOutput>
+          <Top>3cm</Top>
+          <Left>0.5cm</Left>
+          <Height>1.25cm</Height>
+          <Width>19cm</Width>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Rectangle>
+        <Image Name="image1">
+          <Source>Embedded</Source>
+          <Value>brasao</Value>
+          <MIMEType>image/bmp</MIMEType>
+          <Sizing>Fit</Sizing>
+          <Top>0.25cm</Top>
+          <Left>0.5cm</Left>
+          <Height>2.25cm</Height>
+          <Width>2.5cm</Width>
+          <ZIndex>1</ZIndex>
+          <Style />
+        </Image>
+        <Textbox Name="textbox17">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>PREFEITURA MUNICIPAL DE BLUMENAU</Value>
+                  <Style>
+                    <FontSize>16pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>textbox17</rd:DefaultName>
+          <Top>0.25cm</Top>
+          <Left>4cm</Left>
+          <Height>0.75cm</Height>
+          <Width>14.75cm</Width>
+          <ZIndex>2</ZIndex>
+          <Style>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="textbox18">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>SECRETARIA DE GESTÃO FINANCEIRA</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>textbox18</rd:DefaultName>
+          <Top>1.02354cm</Top>
+          <Left>4cm</Left>
+          <Height>0.63492cm</Height>
+          <Width>14.75cm</Width>
+          <ZIndex>3</ZIndex>
+          <Style>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="textbox19">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>GERÊNCIA DE COBRANÇA</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>textbox19</rd:DefaultName>
+          <Top>1.75cm</Top>
+          <Left>4cm</Left>
+          <Height>0.63492cm</Height>
+          <Width>14.75cm</Width>
+          <ZIndex>4</ZIndex>
+          <Style>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+      </ReportItems>
+      <Style />
+    </PageHeader>
+    <PageFooter>
+      <Height>1.5cm</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Textbox Name="textbox1">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>A autenticidade desta certidão deverá ser confirmada no endereço http://www.blumenau.sc.gov.br/cidadao</Value>
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>textbox1</rd:DefaultName>
+          <Top>0.75cm</Top>
+          <Left>2cm</Left>
+          <Height>0.55cm</Height>
+          <Width>17.75cm</Width>
+          <Style>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="textbox2">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Atenção: Qualquer rasura ou emenda invalidará este documento</Value>
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>textbox2</rd:DefaultName>
+          <Top>0.21164cm</Top>
+          <Left>0.5cm</Left>
+          <Height>0.55cm</Height>
+          <Width>10.5cm</Width>
+          <ZIndex>1</ZIndex>
+          <Style>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+      </ReportItems>
+      <Style />
+    </PageFooter>
+    <PageHeight>29.7cm</PageHeight>
+    <PageWidth>21cm</PageWidth>
+    <LeftMargin>0.5cm</LeftMargin>
+    <TopMargin>0.5cm</TopMargin>
+    <BottomMargin>0.5cm</BottomMargin>
+    <ColumnSpacing>1cm</ColumnSpacing>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DummyDataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:DataSourceID>cbf4e7ae-7a5d-46bc-8e85-a7c70f2f1470</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="WebCNDCDL">
+      <Query>
+        <DataSourceName>DummyDataSource</DataSourceName>
+        <CommandText />
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+      </Query>
+      <Fields>
+        <Field Name="IdPessoa">
+          <DataField>IdPessoa</DataField>
+          <rd:TypeName>System.Nullable`1[System.Int32]</rd:TypeName>
+        </Field>
+        <Field Name="IdImovel">
+          <DataField>IdImovel</DataField>
+          <rd:TypeName>System.Nullable`1[System.Int32]</rd:TypeName>
+        </Field>
+        <Field Name="DataEmissao">
+          <DataField>DataEmissao</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="DataValidade">
+          <DataField>DataValidade</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="NumeroCND">
+          <DataField>NumeroCND</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="AssinaturaDigital">
+          <DataField>AssinaturaDigital</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TextoCND">
+          <DataField>TextoCND</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TipoWebCND">
+          <DataField>TipoWebCND</DataField>
+          <rd:TypeName>FEESC.Model.CDL.Siatu.TipoWebCNDCDL</rd:TypeName>
+        </Field>
+        <Field Name="Id">
+          <DataField>Id</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceSelectMethod>SelectByFilter</rd:ObjectDataSourceSelectMethod>
+        <rd:ObjectDataSourceSelectMethodSignature>FEESC.Framework.List.IPersistentList`1[FEESC.Model.CDL.Siatu.WebCNDCDL] SelectByFilter(FEESC.Model.CDL.Siatu.WebCNDCDL, NHibernate.Expression.Order[])</rd:ObjectDataSourceSelectMethodSignature>
+        <rd:ObjectDataSourceType>FEESC.Model.BLL.Siatu.WebCNDBLL, FEESC.Model.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <ReportParameters>
+    <ReportParameter Name="TipoCertidao">
+      <DataType>String</DataType>
+      <Prompt>Report_Parameter_0</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Label_Nome">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_7</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Nome">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Label_Doc_NumCadastro">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_3</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Doc_NumCadastro">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_2</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Label_CMC_InscrMunicipal">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_4</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="CMC_InscrMunicipal">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_5</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="HoraEmissao">
+      <DataType>String</DataType>
+      <Prompt>Report_Parameter_6</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Endereco">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_8</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <EmbeddedImages>
+    <EmbeddedImage Name="brasao">
+      <MIMEType>image/bmp</MIMEType>
+      <ImageData>Qk2qiwAAAAAAADYAAAAoAAAAcQAAAGkAAAABABgAAAAAAHSLAACJCwAAiQsAAAAAAAAAAAAA/////////////////////////////////////////v7+/////v7+/////////////////////////////v7+/////////////////////////////////////////////////////////v7+/////////////////////////v7+/////////////////////////////////////////////////////////////v7+/////////////////////////v7+/////////////////////////v7+/////////////v7+/////////////////////////////////////////////////v7+/////v7+/////v7+////3d3di4uLYmJiWFhYbW1trq6u/////////////////v7+/////////////////v7+////////AP////////////////////////////7+/v///////////4iIiF9fX2JiYnd3d5WVldzc3P////////7+/v////////////////////////////////////////////7+/v////7+/v////////////////////////////////7+/v////////////////////////////////////////////b29tnZ2by8vMvLy/Pz8/////////////////////////////////////////////////////////////////////////////////////////7+/v////////////////////////////////7+/v////////7+/tLS0jY2NhkZGTAwMEFBQTo6OkFBQf////n5+dXV1aurq4KCgmdnZ1VVVUpKSldXV5mZmf///////wD////7+/vMzMyampqGhoav
+r6/f39/////////////+/v5QUFBNTU1FRUUvLy8zMzM8PDzU1NT////////////////+/v7////////////////+/v7////////+/v7////////////////+/v7////////////////////////////////+/v7///////////////////////////////////9HR0dqampycnJtbW0/Pz/5+fn////////////////////////////////////////////////////////////////////////+/v7////////////////////////+/v7////////////+/v7////+/v7///////+ioqJRUVExMTEWFhYXFxcdHR04ODhUVFRMTExQUFBOTk5GRkY8PDw2NjYbGxs+Pj5SUlLBwcH///8A////wcHBPT09MTExQEBAS0tLRERES0tLWlpabW1ti4uLPDw8GRkZFhYWFhYWIyMjTExMmZmZ/////////v7+/////////////////////////////////////////v7+/////////////////v7+/////////////v7+/////v7+////////////////////////xMTE6urq////////3NzcOTk5UFBQVFRUVlZWPj4+6enp/v7+////zMzMjY2N9fX1/v7+/////v7+/////////////v7+/////////////////v7+/////////////////////v7+/////v7+/////////v7+/////v7+/////////////v7+jIyMUlJSUVFRUlJSUlJSUVFRUVFRUVFRUlJSUVFRODg4KioqICAgJiYmSUlJUlJSUVFRd3d3////AP///4+Pj1FRUUtLSyoqKh4eHjAwMDk5OVNTU1BQUFFRUVFRUVFRUVJSUlJSUlFRUVJSUp2dnf////////////////////////////////7+/v//////
+//////////////////////////7+/v////7+/v////7+/v////7+/v///////////////////+np6WxsbHFxcV5eXqGhoV5eXl1dXXNzc35+fn19fYCAgHZ2dmRkZGNjY4yMjFxcXHt7e19fX9XV1f7+/v////////////////////////////////////////7+/v////////7+/vr6+sPDw4qKind3d2tra2FhYVtbW1lZWVpaWltbW1tbW11dXVtbWz4+PjMzMzg4ODk5OTc3NzExMSoqKisrKykpKTg4OEdHR09PT1FRUVFRUVFRUVBQUFFRUWZmZv///wD///9ra2tRUVFQUFBRUVFSUlJNTU1CQkI6Ojo1NTUzMzMvLy8xMTE2NjY1NTU2NjY3Nzc/Pz9XV1ddXV1kZGRpaWlvb290dHR7e3uDg4OQkJCcnJy9vb3o6Oj////////////////////////////////////////+/v7////+/v7////////////a2tpZWVl9fX1nZ2dGRkZ1dXVoaGhJSUlBQUFKSkpLS0tDQ0NAQEBERERsbGx5eXlQUFBcXFx/f39iYmLOzs7////////////////////////////////+/v7////////////b29twcHA9PT1JSUlMTExQUFBSUlJRUVFRUVFQUFBRUVFQUFBSUlJRUVFRUVFQUFBRUVFRUVFTU1NRUVFSUlJRUVFRUVFSUlJQUFBRUVFSUlJSUlJSUlJSUlJTU1NRUVFhYWH///8A////WVlZUVFRUVFRUlJSUVFRUVFRUFBQUVFRUFBQUFBQUlJSUlJSUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUlJSUlJSUVFRUVFRUlJST09PTU1NTExMTU1NUVFRfn5+3t7e/////////////////////v7+/////////v7+/////////////v7+cnJycHBwU1NTYmJicXFxQkJC
+VVVVeXl5f39/gICAf39/f39/f39/fHx8X19fSUlJZ2dnbW1tQ0NDUlJS09PT/////////////v7+/////////////v7+////////////0NDQPz8/Ojo6UFBQUlJSUVFRT09PUVFRUlJSUVFRUVFRUFBQUlJSUVFRUVFRUVFRUlJSUFBQUlJST09PUlJSUVFRUFBQUVFRUVFRUVFRUVFRTU1NT09PTExMUFBQUVFRUVFRYGBg////AP///1NTU1BQUFFRUVFRUVFRUVJSUlBQUFNTU1BQUFFRUVBQUFBQUFJSUlFRUVFRUVFRUVJSUlFRUVBQUFBQUFFRUVBQUFNTU1JSUkpKSk1NTU5OTklJSUdHR01NTUNDQ0BAQKWlpf7+/v////////7+/v////////////7+/v////////////////Pz80VFRWdnZ2BgYE5OTnt7e3d3d05OTkRERH5+fn9/f3x8fExMTFNTU3d3d39/f2FhYVRUVHNzc2NjY/////////7+/v////////////////////////7+/v///////7a2tkNDQywsLEZGRkxMTExMTE5OTk5OTk9PT1BQUFBQUFJSUlFRUVFRUVBQUFFRUVFRUVFRUVFRUVFRUVJSUlJSUk5OTk1NTU5OTlBQUE1NTUNDQzg4OExMTFNTU1NTU1FRUVlZWf///wD///9MTExRUVFSUlJQUFBAQEA0NDQjIyMeHh44ODhAQEBLS0tRUVFRUVFRUVFQUFBRUVFRUVFRUVFRUVFRUVFRUVFRUVFMTExLS0tJSUlLS0tQUFBQUFBGRkZERERKSkovLy9WVlb////////////////////////////////////////////////JyclhYWFhYWFcXFx+fn5wcHBlZWXd3d2hoaFvb29/f39mZma+vr7u7u5ycnJoaGh/f390dHRVVVVubm6kpKT////6+vr////////////////////+/v7/
+///+/v7///+jo6NTU1NPT09AQEAgICApKSk/Pz9HR0dKSkpKSkpPT09SUlJSUlJRUVFRUVFSUlJQUFBMTExLS0tLS0tLS0tRUVFSUlJRUVFRUVFCQkIsLCxRUVE7OztMTExOTk5SUlJRUVFQUFD///8A////SEhIUFBQU1NTUVFRTExMLy8vUVFRRkZGRERETk5OUFBQT09PSUlJRkZGSEhISUlJTU1NUVFRUVFRU1NTUlJSUFBQT09PUFBQTk5OREREQ0NDQ0NDNjY2JiYmRkZGUFBQU1NT/////v7+/////v7+/////v7+////////////7Ozsa2trw8PDVVVVcHBwT09Pf39/f39/f39/VFRU////19fXWlpaf39/U1NT7+/v/f39VVVVfn5+eXl5enp6ZWVlYmJiXl5efX19SkpK19fX/////////////////////v7+////////kZGRUlJSUVFRU1NTUlJST09PTU1NTU1NTk5OTk5OUFBQUFBQTk5OTU1NT09PUVFRU1NTUlJSUVFRUVFRUFBQU1NTSkpKLi4uPz8/UFBQUlJSUVFRPDw8SUlJTk5OUlJSUlJSTk5O7u7uAP///0lJSVJSUlJSUlFRUVBQUC4uLlFRUVFRUVJSUklJSSkpKTo6OktLS1FRUVJSUlFRUVFRUVBQUE5OTktLS0lJSUdHR0ZGRkNDQ0REREVFRUpKSktLS09PT1BQUFFRUVFRUVlZWf////////////////7+/v///////////////5eXl3d3d0hISHFxcURERHx8fGJiYmlpaX9/f2BgYLOzs////09PT39/f1VVVf///5+fn2tra3Z2dk5OTk9PT39/f0VFRXx8fE1NTXp6enx8fP///////////////////////////////39/f1FRUVJSUlFRUVJSUlFRUVJSUlFRUVJSUlBQUFJSUlBQUFFRUVBQUFFRUVBQUFBQUFNTU05OTkFBQSkp
+KTU1NUxMTFJSUlFRUVFRUVFRUVFRUUJCQlBQUFJSUk9PT1FRUVBQUMzMzAD4+PhLS0tRUVFSUlJISEhMTEw+Pj5RUVFRUVFSUlJQUFBSUlJPT09DQ0MmJiYqKipGRkZOTk5SUlJTU1NRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFSUlJRUVFPT09ISEhMTExfX1/+/v7////////////////////+/v7+/v7///9WVlZtbW02NjZZWVk6OjpQUFBCQkJJSUlGRkZKSkpKSkpjY2NISEhOTk5NTU1tbW1CQkJHR0c0NDR6enpQUFBMTExHR0dKSko8PDxpaWlJSUn4+Pj///////////////////////////9ycnJGRkY8PDxERERFRUVJSUlMTExPT09QUFBRUVFRUVFQUFBPT09MTExDQ0M2NjYlJSU6OjpKSkpRUVFSUlJSUlJSUlJRUVFRUVFRUVFRUVFSUlJAQEBOTk5OTk5OTk5SUlJSUlKpqakA5+fnT09PUVFRUVFRTk5ORUVFPz8/UVFRUVFRUVFRUVFRUVFRVVVVXV1dUVFRUlJSTExMQEBAMTExISEhNTU1QUFBRUVFSUlJTExMS0tLSUlJRUVFPj4+LCwsFxcXFhYWFxcXUlJSzc3NuLi4pKSkiIiIdXV1Z2dnXV1dVlZWUlJST09PUVFRUlJSUlJSUVFRUVFRUVFRUFBQUVFRUFBQUVFRUVFRUFBQUlJSUVFRUFBQUlJSUlJSUlJST09PUlJSUlJSUlJSUVFRUVFRUlJSUFBQU1NTVlZWWVlZW1tbX19fZGRkaGhobm5uUlJSPj4+MjIyLCwsJiYmJCQkKioqLS0tNDQ0NDQ0Ojo6QUFBSkpKTU1NUVFRUVFRUlJSUVFRUlJSUVFRUVFRUVFRUFBQUFBQUVFRUlJSUVFRUFBQQ0NDTk5OUFBQUVFRUlJSUlJSioqKAMfHx1JSUlJSUk9PT0xMTEZGRkFBQVFRUVFR
+UVFRUVFRUVFRUVFRUdTU1Hl5eWJiYmZmZlFRUVFRUVFRUVJSUlFRUVBQUE5OTkxMTExMTEpKSkhISEpKSkxMTE1NTVBQUFBQUFFRUVJSUlJSUlFRUVFRUVBQUFJSUlFRUVFRUVBQUFFRUVFRUVBQUFJSUlFRUVBQUFFRUVJSUlFRUVFRUVFRUVFRUVFRUVFRUVFRUVJSUlFRUVFRUVBQUFFRUVFRUVFRUVBQUFNTU1BQUFFRUVFRUVJSUlBQUFFRUVJSUlFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVBQUFJSUlFRUVBQUFJSUlBQUFFRUVFRUVBQUFJSUl9fX2VlZa6urmRkZFFRUVJSUlBQUFFRUVBQUFJSUkZGRk5OTlJSUlFRUVJSUlJSUo2NjQCgoKBRUVFRUVFQUFBNTU1HR0dCQkJRUVFRUVFRUVFRUVFSUlJYWFjr6+toaGjk5OTf39++vr5bW1t8fHxRUVFSUlJRUVFRUVFQUFBQUFBRUVFRUVFRUVFRUVFRUVFQUFBRUVFRUVFRUVFRUVFSUlJPT09TU1NPT09QUFBRUVFRUVFRUVFPT09RUVFQUFBRUVFVVVVWVlZeXl5bW1tnZ2d9fX12dnZ2dnaAgIBpaWleXl5hYWFTU1NQUFBRUVFQUFBSUlJRUVFQUFBRUVFRUVFPT09PT09RUVFSUlJRUVFQUFBRUVFQUFBRUVFRUVFQUFBQUFBRUVFRUVFRUVFQUFBRUVFRUVFQUFBQUFBTU1NTU1NXV1eDg4Nzc3Nra2uHh4fCwsKVlZXw8PBra2tSUlJRUVFQUFBSUlJRUVFRUVFCQkJNTU1LS0tLS0tRUVFOTk7j4+MAkJCQUlJSUlJSSEhITk5OSkpKPz8/UFBQUFBQUVFRUVFRUVFRY2Nj7e3tnZ2d29vbu7u77OzsoqKi9/f3j4+PUVFRUVFRcHBwmJiYYmJicXFxXV1dcHBwXl5eXV1dXV1d
+UlJSYGBgXFxcZmZmYWFhcHBwfHx8cXFxUlJSUFBQWlpalZWVYWFhq6urh4eHurq63Nzc7e3tbW1tzs7O6enp2tra2NjYz8/P5OTk2NjYwcHBx8fHy8vLzc3N0NDQzc3Nubm5qampg4ODioqKUVFRYGBgb29va2traGhoZ2dnUlJSUVFRVFRUaWlpZmZmUFBQbGxsgoKCb29vgICAiYmJpqamb29v4+PjbGxs5OTk4+Pjtra29fX1urq6oKCg2traiIiI9fX19vb2b29vUVFRUFBQUlJSUFBQUVFRUFBQQUFBSUlJSkpKSkpKWVlZ3Nzc////APj4+G9vb0dHR1FRUU1NTUtLS0FBQVFRUVFRUVBQUFFRUVFRUW9vb/j4+M/Pz+jo6M7Ozt/f39/f38TExOvr61NTU1FRUbi4uPDw8NLS0tra2o2NjdfX19bW1snJyfT09FlZWfLy8pCQkHh4eNjY2OHh4czMzNzc3HJyclJSUpeXl/Hx8djY2Nvb29jY2Onp6Zubm93d3Wtra+rq6tfX162tre/v7/Pz87a2turq6tjY2LKysuvr67u7u+Dg4P39/b29vevr6+np6cXFxVFRUYKCgvLy8tra2mNjY9nZ2WBgYFBQUFlZWeTk5O3t7XFxce7u7tnZ2eLi4t3d3aurq+3t7dDQ0NTU1ODg4MbGxsLCwqamptvb21dXV3t7e+vr61paWvPz8+vr63R0dFFRUVFRUVFRUVJSUlFRUVFRUTc3N0RERHJycsjIyP///////////wD////////a2tqGhoZcXFxKSko+Pj5RUVFSUlJRUVFRUVFQUFCBgYHo6Ojp6enw8PD////ExMTp6emhoaHq6upRUVFQUFDn5+eoqKjo6Ojs7Ozq6urT09Pr6+vm5ubt7e3Kysq6urrr6+t6enrq6uqmpqbz8/P29vZdXV1SUlK+vr7BwcHMzMzIyMj09PTr6+uQkJDh4eFoaGjq6urk5OSrq6vz8/Pt
+7e2Pj4/r6+vm5uajo6Pp6em9vb3r6+v39/eQkJDz8/P4+Ph3d3dRUVGGhobl5eVnZ2deXl7p6elgYGBRUVFbW1vp6emzs7PKysro6OiWlpbe3t68vLz19fXx8fHc3Ny5ubnq6uqwsLDOzs6Ghobl5eVSUlJnZ2fq6upZWVnW1tb29vZ7e3tQUFBRUVFQUFBRUVFRUVFSUlJJSUn29vb///////////////////8A/////v7+/////////////Pz8RUVFUVFRUVFRUFBQUVFRUVFRqKio8PDw4+Pj7e3ttra2xMTE6OjohYWF5OTkUlJSUVFRbW1t0NDQnZ2d8fHx6+vrrq6u6urq8/Pz7+/v0NDQrKysxMTEeHh46urqhISE7u7u6+vrVFRUUVFRurq6xMTEUVFRl5eX7e3t3d3djIyM4uLiZWVl8vLy9/f3tra25+fn8PDwfHx88fHx9/f3lZWV6enpw8PD9vb29PT0goKC7+/v6+vrY2NjUlJSh4eH6enpkZGRX19f6enpX19fUVFRWFhY6+vr4eHhpqam5eXlurq6ysrKi4uL6urq6urqhYWF2NjYv7+/nJyc2tradHR06+vrUlJSWlpa6enpZmZmgoKC9fX1hYWFUlJSUVFRUVFRUVFRUFBQUVFRVFRU////////////////////////AP7+/v///////////////////1ZWVlFRUVJSUlBQUFFRUVFRUXt7e+jo6MjIyO/v7/f397y8vOrq6qqqquDg4FBQUFFRUcLCwtnZ2X19fdXV1fPz84ODg+3t7fLy8u3t7dLS0qurq1FRUXV1derq6m9vb/Hx8efn51JSUlFRUbS0tMjIyFFRUXR0dPf398nJyYaGhuXl5WRkZOvr69TU1La2ttbW1vX19W9vb+rq6tDQ0La2turq6srKyvn5+e7u7nV1de3t7e3t7VRUVFFRUY+Pj/n5+c/Pz19fX+jo6GBgYFBQUFlZWfDw8Pj4
++JycnOTk5Orq6tbW1m5ubvLy8t/f356enu7u7qenp4qKiuTk5GdnZ+np6VpaWlJSUurq6nt7e1FRUe3t7X19fVFRUVFRUVFRUVFRUVJSUlFRUXBwcP///////////////////////wD////////+/v7////+/v7///9ubm5SUlJRUVFRUVFRUVFRUVFSUlJRUVFcXFyWlpbJyclRUVG/v7/w8PC/v79RUVFTU1Pq6uq/v7/T09O6urr5+flvb2/q6urw8PDq6urQ0NDHx8fi4uJ3d3fr6+thYWH29vbX19dRUVFQUFCqqqrX19fr6+tsbGzy8vK5ubna2trz8/Pc3Nzo6OjY2NjNzc2zs7P7+/tqamru7u7x8fGdnZ3s7OzR0dHi4uLs7Oxra2vx8fHq6upRUVFRUVGOjo7g4OBVVVVnZ2f19fV2dnZRUVFbW1vp6enFxcW6urrj4+OLi4vq6upcXFz19fXW1tawsLDJycnu7u6Hh4fq6upfX1/p6ellZWVRUVHS0tJ2dnZaWlp0dHRRUVFRUVFRUVFQUFBSUlJRUVFQUFDb29v///////////////////////8A/////////////v7+////////2traSEhIU1NTUFBQUFBQUlJSUFBQUVFRUVFRUFBQUlJSUVFRbGxsioqKUVFRUVFRUVFRu7u78fHxjIyMl5eX/Pz8ZGRk9fX11dXV6urqtra24uLi39/f+vr6/v7++fn5+Pj419fXUVFRUVFRgYGB7u7ukJCQVFRU9PT0pKSk2dnZ2dnZ1dXVmpqanZ2dmJiYampqp6enYGBgl5eXjIyMampqs7Ozzs7O1dXVyMjIZmZm8/Pz4eHhUVFRUlJSlJSU6urq0tLS8PDw8vLy8fHxVFRUWlpa7Ozs9fX1hoaG4uLi9fX11dXVUlJS+Pj41NTUaGho19fXj4+PdnZ2sLCwVFRUjIyMaGhoUlJSVVVVVVVVUFBQUFBQUVFRUFBQU1NT
+SkpKR0dHiIiI9fX1/////////v7+////////////////AP////////////////////7+/v////X19aqqqmdnZ05OTlFRUVJSUlFRUVBQUFBQUFFRUVFRUVFRUVFRUVBQUFJSUlFRUVBQUHx8fFdXV2dnZ7q6ulhYWKioqJycnJiYmFJSUru7u2FhYdjY2Kenp4uLi7CwsG1tbVJSUlFRUVJSUm5ublFRUVFRUVNTU09PT1FRUVJSUlFRUU9PT1FRUVFRUVFRUVFRUVFRUVFRUVFRUVBQUFFRUVJSUlJSUlhYWFtbW319fXZ2dlBQUFFRUWtra4+Pj5KSkpiYmJ2dnZiYmFNTU1hYWJmZmY+Pj1FRUYmJibq6ulFRUVFRUYKCgnp6elBQUFZWVlFRUVFRUVFRUVBQUFJSUlFRUVFRUVFRUVFRUVJSUlFRUUtLSzs7O3x8fNTU1P7+/v////7+/v////7+/v///////////////////wD////////////////+/v7////////+/v7////////09PSqqqo1NTVAQEBKSkpQUFBRUVFRUVFQUFBRUVFQUFBPT09RUVFRUVFRUVFRUVFRUVFRUVFQUFBRUVFRUVFRUVFRUVFSUlJRUVFRUVFRUVFRUVFRUVFRUVFRUVFSUlJRUVFSUlJRUVFSUlJSUlJSUlJSUlJSUlJQUFBRUVFSUlJRUVFTU1NTU1NUVFRTU1NUVFRVVVVVVVVSUlJSUlJRUVFSUlJSUlJRUVFSUlJSUlJRUVFQUFBRUVFRUVFRUVFRUVFRUVFQUFBQUFBRUVFQUFBRUVFRUVFRUVFQUFBRUVFRUVFSUlJQUFBQUFBRUVFRUVFSUlJRUVFSUlJQUFBGRkY2NjYaGhoXFxc1NTWnp6eqqqqdnZ3////////////////////////+/v7///////////8A/////////////////////v7+////////////////////////
+hoaGFxcXHx8fGxsbFhYWHR0dNTU1Pz8/RkZGSkpKTExMT09PUFBQUVFRUlJSUlJSUlJSUVFRU1NTUVFRU1NTT09PT09PTExMUFBQU1NTWVlZX19fampqeXl5iYmJmZmZq6urvb29urq6QkJCdXV1TExMbGxscXFxSkpKUlJSbW1teHh4fn5+d3d3bW1tWVlZVVVVbm5uYGBgR0dHXl5ebm5umpqajIyMf39/cnJyZWVlXV1dVVVVTk5OSkpKRkZGRERERUVFSEhISkpKTExMTk5OT09PTk5OTU1NS0tLSUlJR0dHTExMVlZWaGhoPDw8FxcXFxcXFhYWFhYWGBgYFRUVW1tbxsbGjo6OS0tLWFhY////////////////////////////////////////AP////////////////////////////////////////////////39/X19fRgYGBcXFxYWFhYWFhcXFxcXFx4eHuHh4cTExBgYGBYWFhcXFxcXFxYWFhcXFxcXFxYWFhYWFmRkZNvb2/Hx8f////////////////////////////////////////////f393R0dGBgYH9/f0pKSk1NTXBwcHx8fGZmZlxcXFpaWmRkZHFxcX19fWlpaUJCQmVlZX9/f2tra4SEhP////////////////////////////////////////n5+erq6tra2mtraxcXFxcXFxYWFhYWFhYWFhYWFhYWFhcXF8jIyP///////3JychYWFhYWFhYWFhYWFhYWFhYWFpqamv///////2hoaBwcHI6OjszMzN3d3e7u7v///////////////////////wD////////////////////////////////////////////////////+/v6ioqIWFhYXFxcWFhYWFhYVFRUjIyP///////8jIyMXFxcWFhYWFhYVFRUWFhYWFhZDQ0OysrL////+/v7/////
+///+/v7////////////////////////+/v7///////////////+oqKhSUlJWVlb5+fm0tLRkZGRISEhQUFBSUlJJSUlPT09zc3OwsLCFhYVeXl5QUFCSkpL+/v7////////////////////////////////////////////////////7+/uqqqpQUFAZGRkXFxcgICAgICAVFRUWFhba2tr///////+CgoIWFhYYGBgaGhoXFxciIiJcXFza2tr///////8wMDAWFhZ7e3u9vb3Hx8fJycmoqKifn5/////////+/v7///8A/////////////////////////////////////////////v7+////////yMjIISEhGBgYHh4eHBwcFhYWLCws/////v7+IyMjFhYWFhYWFxcXFxcXFxcXWFhY+vr6/////v7+/////////////////////////////////v7+/////////////////////////////Pz86urq////////sbGxYmJif39/gICAfHx8jo6O////////8PDwnZ2d8fHx/////////////////v7+/////////////////////////////////v7+/////////////v7+ysrKMjIyGhoaGRkZFxcXFxcX4uLi/v7+////k5OTFhYWFhYWFhYWFxcXYmJigYGB7e3t0tLS5+fnGBgYFxcX39/f/////////v7+tLS03Nzc////////////////AP////////////////////////////////////////7+/v///////////+rq6iYmJhkZGRwcHBgYGBcXFzExMf7+/vz8/BYWFhcXFxYWFhgYGCAgIBkZGYKCgv////////////////////7+/v////////////////////////7+/v////////////////////////////Ly8s/Pz6urq2NjYzAwMD4+Pjs7O0FBQVdX
+V8DAwOvr6/////////////////////7+/v////////7+/v///////////////////////////////////////////////////2NjYxwcHCgoKBgYGBYWFs/Pz/////7+/qOjoxYWFhcXFxcXFxYWFnd3d46OjmpqapmZmWJiYnx8fD09Pf///////////////5CQkP////////7+/v///////wD////////////////////////////////////////////////////+/v7///8zMzM0NDQcHBw0NDQhISE4ODj////q6uoWFhYnJycYGBgWFhYgICAaGhqoqKj+/v7////////+/v7////////////+/v7////////////////////////9/f3////////c3NyMjIxtbW1+fn6Xl5eamppXV1dWVlZycnJaWlrGxsa/v7+np6eKioptbW18fHy/v7/9/f3///////////////////////////////////////////////////////////////////////9TU1MeHh4kJCQYGBgXFxe/v7////////+hoaEWFhYWFhYgICAWFhZra2v8/PyFhYX+/v58fHxnZ2eYmJjY2Nj///////////+RkZH///////////////////8A////////////////////////////////////////////////////////////IiIiQkJCGRkZPz8/LCwsPT09////3d3dFhYWMzMzKCgoFxcXPz8/NDQ00dHR/////////////////////////v7+/////////v7+/v7+/////////v7++/v7mZmZQUFBKCgoLS0tLS0tLy8vKioqS0tLVFRUYmJicXFxWVlZxsbGxsbGxsbGx8fHx8fHxsbGqqqqcHBwiYmJ7u7u/v7+/////////////v7+/////v7+/////v7+////////////////////////
+////REREIiIiIiIiFhYWGBgYra2t/////v7+kpKSFhYWFhYWHBwcFxcXYGBg1tbWp6en////VVVVn5+fYWFhQUFBnZ2d////3d3duLi4////////////////////AP////////////////////////////////////////////////////7+/vT09BsbGzMzMx0dHUhISB8fH0NDQ////8/PzxgYGCgoKEZGRhgYGEpKSi4uLu7u7v////7+/v////////////////////7+/v///////////////////7i4uD09PS8vLzAwMDExMTExMTAwMC8vL0ZGRllZWVlZWVpaWkFBQVBQUMbGxsbGxsfHx8bGxsfHx8bGxsfHx8fHx7S0tGdnZ46OjvLy8v7+/v////////////////7+/v///////////////////////////////zU1NSIiIisrKxcXFxUVFZubm////////4KCghcXFxYWFiEhIRcXF1RUVK2trc/Pz/7+/kpKSv///////729vVFRUV5eXoeHh/T09P///////////////////wD////////////////////////////////////////////////////////l5eUdHR02NjYlJSVJSUkhISFKSkr///+8vLwXFxcjIyNGRkYfHx9CQkIvLy/19fX+/v7////////////////////+/v7////////////////e3t53d3dvb29tbW1tbW1ubm5tbW1sbGxYWFhNTU1YWFhkZGRvb29KSkpaWlpWVlbIyMjHx8fCwsKLi4tsbGy4uLjFxcXGxsZFRUVOTk5HR0dFRUXKysr+/v7////////+/v7////////+/v7///////////////////////8lJSUeHh4mJiYVFRUXFxeLi4v////+/v53d3cWFhYYGBgbGxsXFxdISEiIiIj09PTn5+dubm7////////////////A
+wMCJiYn///////////////////////8A/////////////////////////////////////v7+////////////////rq6uHBwcLS0tIiIiQUFBKioqTk5O////n5+fFhYWKSkpREREGxsbSEhIJiYm/f39////////////////////////////////////////v7+/W1tbk5OTlJSUlZWVlJSUlZWVlZWViIiIVVVVWlpab29vWlpaPT09YGBgaGhoWVlZx8fHxsbGVlZWUFBQU1NTTU1NpaWlxcXFhYWFWlpaT09PUVFRd3d3mJiY/v7+////////////////////////////////////////9/f3GBgYIiIiKSkpFhYWFxcXfHx8////////aWlpFxcXFxcXHh4eHR0dPDw8eHh4////tra2q6ur////////////////////////////////////////////////AP///////////////////////////////////////////////////////3x8fCQkJCwsLB8fH0NDQyMjI1VVVf///4SEhBYWFiUlJT4+PhkZGUZGRjY2Nv////////////////////7+/v///////////////5GRkS4uLi4uLi4uLi4uLiwsLC4uLi0tLSsrK1BQUFhYWFFRUW1tbTw8PFlZWVdXVy0tLVBQUMXFxcjIyKysrGdnZ2BgYE9PT0lJSVJSUrGxscjIyIaGhlRUVEtLS6Ojo3Fxcff39/////////////////////////////7+/v///+Li4hcXFycnJyoqKhYWFhcXF2xsbP///////11dXRYWFhcXFxgYGBsbGy4uLnZ2dv///46Ojuvr6////////////////////////////////////////////////wD///////////////////////////////////////////////////////9OTk44
+ODgwMDAfHx9GRkYaGhpaWlr///9sbGwWFhY6OjpBQUEZGRlWVlY1NTX////////////////////////////+/v7///96enonJycsLCwsLCwrKysrKyssLCwrKysqKipQUFBeXl5nZ2ddXV1DQ0NcXFxkZGRPT08qKipPT0/GxsbGxsbGxsbGxsbHx8ehoaFSUlJQUFA/Pz9VVVU/Pz9QUFBPT0++vr62trZpaWny8vL////////////////////////////////Pz88WFhYgICAjIyMYGBgWFhZfX1/+/v7///9RUVEWFhYWFhYbGxsjIyMfHx+AgID///+EhIT////////+/v7///////////////////////////////////////8A////////////////////////////////////////////////////+fn5IyMjODg4Ly8vHR0dQ0NDFxcXYGBg////VFRUISEhTU1NQ0NDHR0dQ0NDLS0t////////////////////////////////k5OTmJiYr6+vrq6ura2trq6urq6urq6ufn5+VlZWX19fREREb29vRUVFYmJicnJylJSUpqamra2tXFxcsbGxtbW1xsbGx8fHx8fHxsbGZWVlUFBQU1NTQkJCUlJSUVFRTExMxsbGxsbGv7+/cnJy/Pz8/v7+/////////////////v7+////vb29FxcXHx8fHR0dFRUVFxcXUVFR////////Q0NDFxcXFxcXGBgYHR0dGBgYoKCg////i4uL////////////////////////////////////////////////////AP///////////////////////////////////////////////////8rKyhcXFzo6OjQ0NBoaGkVFRRYWFmZmZv///z09PS4uLkRERDMzMxgYGEhISDQ0NP7+/v///////////////////////7m5uTQ0NERE
+REREREZGRkRERENDQ0ZGRkhISFZWVl5eXm5ubmhoaC0tLVhYWCAgIDo6OkVFRUNDQ0RERFJSUkFBQUxMTKampr+/v8fHx8bGxrq6uktLS05OTjExMUpKSlFRUU9PT8fHx8bGxsfHx6urq4CAgP///////////////////////////6urqxUVFSIiIigoKBYWFhYWFkJCQv///////zY2NhYWFhcXFxYWFh8fHxUVFcnJyfb29pycnP///////////////////////////////////////////////////wD////////////////////////////////////////////////+/v6mpqYVFRUqKiohISEhISFDQ0MYGBhra2v///8iIiIXFxdISEhCQkIYGBhEREQ5OTn////////////////////////e3t4xMTEwMDAwMDAxMTEwMDAwMDAwMDAtLS1UVFRiYmJDQ0NkZGQ5OTlcXFxvb28sLCwxMTEvLy8xMTEwMDA6OjpLS0tSUlJNTU1LS0tUVFRERERvb29eXl5VVVVBQUFQUFBRUVFOTk6GhobGxsbGxsbJycmMjIy9vb3///////////////////////+ampoWFhYhISEqKioWFhYXFxc0NDT///////8mJiYXFxcWFhYWFhYfHx8ZGRnx8fHLy8vDw8P///////////////////////////////////////////////////8A/////////////////////////////////v7+/////v7+////////j4+PFhYWIiIiFxcXJiYmTk5OISEhcXFx5+fnFhYWFhYWSUlJQUFBGxsbQkJCOzs7////////////////////////ZWVlgYGBgYGBgoKCgYGBgYGBgYGBVFRUV1dXXFxccHBwZWVlNTU1WlpaYWFhY2Njenp6gICAgoKCgICAgICAU1NTdnZ2ZmZmU1NTUFBQU1NT
+UlJSUVFRQUFBJiYmQ0NDT09PUVFRS0tLR0dHT09Po6OjxsbGx8fHc3Nz7u7u////////////////////jIyMFxcXJSUlJiYmFRUVFxcXIyMj////+/v7GRkZFhYWFRUVFhYWHh4eNTU1/v7+n5+f7u7u/////v7+////////////////////////////////////////////AP///////////////////////////////////////////////////3p6ehgYGBoaGhYWFiwsLEVFRRkZGXV1dcfHxxcXFxYWFjQ0NDQ0NBkZGUJCQjs7O/////////////7+/v///7W1tV9fX3l5eXl5eXl5eXt7e3l5eXBwcFhYWGRkZFZWVmFhYUdHR1BQUDs7O3l5eXp6enl5eXp6enl5eXp6enl5eVhYWMfHx8bGxsbGxpqamklJSVFRUVFRUVJSUkdHR1JSUlBQUGhoaLq6ure3t0ZGRkBAQLGxscbGxr6+voaGhv///////////////////5WVlRYWFiMjIysrKxcXFxYWFhYWFvT09Orq6hcXFxYWFhYWFhgYGCEhIVZWVv///4ODg////////////////////////////////////////////////////////wD///////////////////////////////////////////////////9mZmYXFxcXFxcXFxcsLCxEREQXFxdwcHCqqqoWFhYWFhYfHx89PT0WFhZCQkI5OTn////////////////9/f0+Pj4xMTEwMDAwMDAxMTEwMDAuLi5WVlZaWlpmZmZpaWkoKChiYmIzMzMxMTEwMDAwMDAvLy8wMDAwMDAwMDAwMDBOTk7FxcXIyMjHx8fHx8dqampSUlIwMDBRUVFSUlI/Pz+IiIjGxsbGxsbGxsa7u7syMjKXl5fGxsbHx8d2dnbi4uL///////////////+hoaEXFxcfHx8j
+IyMWFhYWFhYWFhbj4+PY2NgXFxcXFxcWFhYaGhogICB2dnb///98fHz///////////////////////////////////////////////////////8A/////////////////////////////////////v7+/////////v7+VVVVFhYWGBgYFxcXJSUlPT09FxcXbGxslJSUFxcXFhYWFxcXHBwcHx8fR0dHOjo6/////////v7+/v7+q6urREREQkJCQkJCQkJCQEBALy8vV1dXaGhoUFBQXV1dTU1NU1NTampqS0tLQkJCQkJCQUFBQ0NDRUVFREREREREREREU1NTyMjIxcXFi4uLaGhoTExMPDw8UVFRUVFRRkZGT09PkZGRyMjIx8fHwsLCWVlZQkJCu7u7xsbGxcXFvb29f39/////////////////r6+vFhYWIyMjKioqFxcXFhYWFhYW1NTU1tbWFhYWFhYWFxcXGBgYISEhmZmZ/v7+hISE/////////////////v7+////////////////////////////////////AP////////////////////////////////////////////7+/v///0FBQRgYGBYWFhcXFysrKz4+PhcXF2hoaIiIiBcXFxYWFhUVFRgYGBkZGUhISDc3N////////////////2hoaLm5ubi4uLm5ube3t2ZmZlZWVlxcXHBwcGRkZENDQ2FhYZubm4+Pj6Ojo7m5ubm5ubm5ubm5uaKiomxsbFtbW1xcXFtbW2ZmZn5+flpaWlBQUE5OTqWlpXV1dVJSUlFRUUJCQkNDQ7e3t8fHx2RkZEhISIeHh3t7e1tbW8bGxsfHx3R0dPPz8////////////7i4uBcXFx4eHhwcHBYWFhYWFhYWFtzc3OXl5RcXFxYWFhcXFxcXFyYmJsHBweDg4J+fn/////////////7+/v//////////////////////
+/////////////////wD///////////////////////////////////////////////////8rKysWFhYWFhYWFhYsLCwpKSkWFhZiYmJ8fHwXFxcXFxcYGBgWFhYXFxc/Pz8zMzP////////////d3d0sLCwxMTEyMjIyMjI9PT1VVVVqamplZWVbW1tFRUVCQkIoKCguLi4wMDAyMjIxMTEyMjIxMTE4ODhhYWGHh4d5eXl9fX1xcXGHh4dzc3NhYWE1NTVmZmbFxcW1tbU0NDRNTU1SUlJLS0t+fn7FxcVYWFhSUlJSUlJRUVFOTk5NTU2wsLC3t7efn5/////////+/v6rq6sXFxcbGxseHh4YGBgVFRUXFxfo6Oj09PQWFhYXFxcWFhYXFxcfHx/q6uqvr6/Gxsb///////////////////////////////////////////////////////8A////////////////////////////////////////////////9vb2GBgYFxcXFhYWFRUVIiIiFxcXFhYWX19fcHBwFxcXFhYWFhYWFhYWFhYWHR0dNTU1/v7+/////v7+kZGRLS0tMDAwLi4uNDQ0VFRUX19fWlpaYWFhU1NTbm5uQ0NDLi4uLy8vLy8vLy8vLi4uLi4uMzMzhoaGcHBwf39/fHx8g4ODg4ODcXFxcnJyfn5+bGxsWVlZxcXFkpKSQUFBU1NTU1NTS0tLrq6uyMjItra2XFxcTU1NTU1NPz8/YmJiVVVVxsbGdHR0////////////hoaGFRUVFhYWGBgYFxcXFxcXGBgYvb29oqKiMDAwREREFxcXQ0NDMjIy////hISEmJiY/////v7+/////////v7+////////////////////////////////////AP////////////////////////////////////////7+/u3t7X9/fxYWFhYWFhcXFxcXFxcXFxcX
+FxYWFlpaWmZmZhYWFhYWFhcXFxcXFxUVFRYWFjU1Nf///////////2hoaJubm5eXl1NTU1NTU21tbVtbW1ZWVkxMTD4+Pl5eXl9fX5mZmZmZmZmZmZycnJubm05OTnt7e4ODg3Nzc3p6enBwcHFxcYWFhXBwcHJycn5+foODg319fW1tbaWlpVFRUUhISExMTD8/P7m5ucfHx8bGxsXFxYKCgru7u729vWdnZ1tbW8fHx3R0dPHx8f////7+/mNjY15eXmFhYXFxcba2tmZmZj4+PoaGhoaGhqurq3Jycn5+fv39/WxsbP///3l5eYyMjP////////7+/v///////////////////////////////////////////wD///////////////////////////////////////////+0tLQVFRUwMDBEREQwMDAXFxcYGBgWFhYuLi42NjY1NTUXFxcmJiYpKSkpKSkwMDA4ODgtLS1BQUHR0dHx8fFRUVF3d3ddXV1SUlJhYWFra2tZWVlMTExUVFRmZmZxcXF3d3d5eXl4eHh5eXl5eXljY2Nra2t8fHxwcHB4eHh7e3t5eXlwcHB7e3txcXF6enp/f393d3dzc3NwcHCpqamDg4M3Nzc9PT2lpaXGxsbGxsbIyMjGxsbFxcXHx8fHx8eOjo61tbXHx8eUlJTBwcH////m5uaTk5O7u7u/v7////////////+7u7uSkpKoqKi0tLT09PT////y8vKCgoL///9/f3/d3d3////+/v7///////////////////////////////////////////////8A/////////////////////////////////////v7+////kJCQFxcXKysrMDAwJSUlGhoaKCgoGxsbRkZGSkpKIyMjNjY2SEhITk5OT09PUFBQUFBQSkpKTU1NvLy809PTgoKCZGRkUlJSbm5uaWlpVVVVRkZGWlpanp6euLi4
+ubm5ubm5ubm5ubm5ubm5ubm5U1NTaGhobGxsdnZ2fHx8bm5ugoKCampqaGhocXFxcXFxampqb29vcHBwa2trZGRklpaWZWVlaWlprKysxcXFyMjIxsbGx8fHx8fHxsbGx8fHx8fHx8fHx8fHurq6kJCQ////8fHxk5OT////////////////2NjY8/Pzurq6j4+P////////////yMjIrKys7u7uj4+P0NDQ////////////////////////////////////////////////////////AP///////////////////////////////////////////4WFhRcXFxcXFxYWFhYWFi4uLhYWFiwsLEtLS1FRURoaGjU1NVZWVk1NTVdXV1JSUlNTU0tLSzw8PMjIyLW1tUpKSk9PT09PT05OTk9PT05OTk5OTk5OTk5OTk9PT09PT09PT09PT09PT05OTkxMTE5OTqysrJ6ennZ2dqampqampnd3d5+fn62trXp6epubm7Kysnh4eJGRkbW1tUxMTE9PT09PT09PT09PT05OTk9PT09PT05OTktLS01NTVBQUE5OTk9PT05OTk9PT3BwcP////n5+YqKiv////////7+/v///+Dg4KKiouHh4YuLi////////////52dndvb28DAwLW1tbu7u////////////////////////////////////////////////////////wD///////////////////////////////////////////+CgoIXFxcYGBgWFhYXFxc6OjodHR05OTk1NTVEREQWFhY3NzdMTExPT09UVFRJSUlVVVVAQEAbGxvd3d2YmJhTU1NRUVFQUFBRUVFPT09SUlJQUFB1dXVubm5QUFBRUVFQUFBRUVFRUVFSUlJSUlJ+fn7Hx8fGxsbHx8fGxsbGxsbGxsbGxsbHx8fGxsbGxsbFxcXHx8fHx8fIyMh0dHRRUVFR
+UVFRUVFSUlJQUFBYWFhlZWVmZmZXV1dTU1NRUVFQUFBSUlJQUFBSUlJlZWX+/v7///+CgoL////////////////+/v7r6+urq6uBgYH///////////9/f3////+YmJje3t6lpaX4+Pj////////////+/v7///////////////////////////////////8A/////////////////////////////////v7+////////hISEFxcXFhYWFxcXGBgYQkJCSEhIKysrOjo6R0dHFhYWOTk5Tk5OUlJSUVFRTExMTExMPT09FhYW9PT0hoaGUlJSUVFRUVFRUVFRUlJSUFBQUlJSgICAb29vUVFRUVFRUlJSUFBQUVFRUFBQUlJSXFxcampqcnJyh4eHaGhob29viYmJcHBwbGxshYWFb29vZWVle3t7cnJyZWVlUlJSUlJSUFBQW1tbmJiYsLCwY2NjUVFRl5eXiIiIUVFRUVFRUlJSVlZWW1tbUFBQXl5e////////e3t7////////////////////////2NjYfX19/////////v7+enp6////f39//f39paWl4eHh/v7+////////////////////////////////////////////////AP///////////////////////////////////////////3R0dBcXFxcXFxcXFxgYGDY2NhkZGS8vL1dXV01NTR0dHUxMTFNTU0tLS1RUVE9PT1BQUC0tLSIiIv///4aGhlJSUlFRUVFRUVFRUVFRUVNTU3Nzc5SUlIODg3Nzc1BQUFFRUVFRUVFRUVFRUVJSUnZ2dnd3d29vb29vb4yMjIODg3Z2dnFxcXBwcIiIiIKCgnh4eG9vb3R0dHt7e29vb1FRUVFRUYSEhMXFxZeXl1RUVFJSUlJSUlFRUVNTU1JSUl9fX8LCwl9fX1FRUV1dXf///////3d3d/7+/v////////////////7+
+/uzs7IiIiP///////////4ODg////3h4eP///7W1tcnJyf////////////7+/v///////////////////////////////////wD///////////////////////////////////////////9nZ2cXFxcWFhYeHh4tLS0XFxcWFhZAQEBLS0tTU1MbGxtCQkJRUVFXV1dVVVVQUFBGRkYaGho3Nzf///+GhoZRUVFRUVFRUVFTU1NiYmJUVFTMzMykpKSrq6vLy8tQUFBnZ2dSUlJSUlJQUFBSUlJpaWmHh4d3d3dxcXFwcHBzc3NxcXFwcHCHh4d1dXVxcXF+fn51dXWJiYmCgoJkZGRRUVFSUlKPj49LS0tra2udnZ1VVVVRUVFRUVFRUVFwcHCoqKiysrJubm5TU1NeXl7///////9wcHD////////////+/v7////////19fWTk5P////////p6emlpaX///99fX3+/v7ExMS2trb///////////////////////////////////////////////////8A////////////////////////////////////////6+vrSkpKQkJCUFBQfHx8IyMjFxcXHh4eQ0NDSkpKPT09GRkZT09PT09PVFRUT09PTk5OOzs7FxcXRUVF////hoaGUlJSUVFRUVFRUVFRzMzMqqqqXV1df39/ZWVlYWFhoaGhz8/PUVFRUVFRUVFRUlJSZ2dneHh4d3d3cnJyiYmJcnJyi4uLcXFxfX19dnZ2gICAfn5+cXFxe3t7dnZ2Y2NjUVFRUlJSa2trUlJSUVFRWVlZqampWlpaTk5OgoKCW1tbXFxcTU1NUlJSUVFRX19f////////bGxs/////v7+////////////////9/f3n5+f////////r6+v3t7e/f39ioqK////1NTUq6ur////////////////////////////////////////////////
+////AP///////////////////////////////////////4aGhnx8fHx8fJeXl2JiYkpKShkZGT4+PkxMTD4+PhYWFh8fH1RUVDQ0NE1NTU5OTktLSz8/PxcXF1dXV////4WFhVFRUVFRUVFRUVFRUZ+fn8PDw9XV1aenp5qampSUlK+vr7e3t1JSUlJSUlFRUVJSUmdnZ3h4eH5+fnBwcHR0dHFxcXJycnFxcX9/f3FxcXt7e3FxcXBwcIGBgXNzc2JiYlFRUVdXV3Nzc05OTlJSUlBQUFBQUKSkpGRkZFBQUFFRUVBQUFFRUVJSUlBQUFxcXP////7+/mdnZ/////////7+/v///////////9/f37Kysv///////4aGhv///9/f36qqqv///+Pj46Kiov7+/v///////////////////////////////////////////////wD////////////////////////////////////u7u5+fn6rq6uqqqqIiIiOjo4bGxs5OTlOTk5MTExEREQWFhYlJSVPT085OTlPT09PT09SUlI6OjoWFhZnZ2f///+GhoZSUlJQUFBRUVFRUVGTk5N6enqMjIyvr6+pqamHh4exsbGTk5NRUVFQUFBRUVFRUVFXV1diYmJ0dHRjY2N3d3diYmJlZWVhYWFzc3NhYWFhYWFkZGRiYmJ0dHRjY2NTU1NSUlJMTEyGhoZSUlJRUVFSUlJYWFhZWVmPj490dHRTU1NTU1NWVlZRUVFRUVFdXV3///////9kZGT////////////////////////IyMjQ0ND///////9+fn7///+7u7vT09P+/v729vaZmZn///////////////////////////////////////////////////8A////////////////////////////////////qampl5eXq6urqampq6urVVVVGhoaVFRUOjo6RUVFUlJSHR0dISEh
+RkZGJSUlUlJSUFBQUFBQR0dHFxcXdnZ2////hoaGUlJSUVFRUVFRUVFRenp6k5OTbm5uU1NTSUlJeHh4jY2NdXV1UVFRUFBQUVFRUlJST09PUlJSUVFRUlJSUlJSU1NTUVFRUlJSUlJSU1NTVFRUUlJSUlJSUVFRUlJSTU1NUVFRUlJSOjo6WVlZTU1NeHh4hISEUlJSU1NTc3NzkJCQeHh4VlZWUVFRUVFRXl5e////////YGBg/////////////////v7+////r6+v7u7u////7+/vkJCQ////l5eX9/f3////////lpaW/////v7+////////////////////////////////////////////AP////////////////////7+/v///////1ZWVisrK3l5eaSkpKqqqoaGhicnJzg4ODk5OTg4OFNTU0lJSTIyMisrKz4+Pi0tLU1NTVBQUEhISFJSUh4eHnd3d////4SEhFJSUlBQUFFRUVhYWKSkpJiYmFJSUlJSUlFRUVJSUqenp5eXl1ZWVlBQUFFRUVJSUlFRUVFRUVBQUFFRUVJSUlFRUVFRUVFRUVFRUWFhYaqqqldXV1FRUVJSUlBQUE9PT1JSUlFRUWhoaEtLS66urnl5eVJSUlFRUVFRUVNTU4KCgq+vr25ublFRUVFRUV1dXf////7+/l1dXf////7+/v///////////////6Wlpf////7+/ra2tsXFxf///4SEhP7+/v///////5WVlf///////////////////////////////////////////////////wD+/v7////////////////////////h4eEZGRkXFxc0NDQyMjJCQkIdHR0YGBgrKysWFhZQUFBOTk5VVVU4ODgmJiYsLCwxMTFOTk5TU1NPT09ISEgeHh5+fn7+/v6Hh4dRUVFSUlJcXFzR0dGgoKCRkZFSUlJSUlJQUFBQUFChoaFzc3Otra1Z
+WVlRUVFSUlJRUVFRUVFRUVFaWlpwcHBTU1NRUVFRUVFSUlJTU1NeXl5TU1NRUVFRUVFQUFBPT09RUVFOTk5XV1dSUlJTU1NTU1NRUVFRUVFSUlJSUlJYWFh2dnZ2dnZPT09RUVFeXl7///////9aWlr+/v7////+/v7///////////+Dg4P+/v7///+BgYH39/f+/v5+fn7///////////+VlZX////+/v7+/v7///////////////////////////////////////8A////////////////////////////lJSUFhYWFxcXQ0NDT09PRkZGFhYWFRUVGBgYISEhU1NTSkpKR0dHHR0dKioqNjY2RUVFTExMUFBQTk5OVFRUIyMjioqK////hYWFUlJSYmJiy8vLs7Ozg4ODmpqaZmZmS0tLUlJSampqkpKSwsLCurq6xMTEXV1dUlJSUFBQUlJSUVFRXFxcjo6OVFRUUVFRUVFRU1NTZGRkUVFRUVFRUVFRUFBQUlJSTk5OUFBQZWVlSUlJTExMSEhIYmJiUVFRVlZWWFhYU1NTUVFRUlJSUlJSUVFRUlJSXV1d////////Wlpa/////////////////v7+7e3tY2Nj////////cnJy/////f39hYWF////////////lpaW/////////v7+////////////////////////////////////////AP///////////////////////////2ZmZhYWFh0dHUNDQ0lJSUVFRRYWFhYWFi4uLkhISFJSUk5OTkhISBYWFjU1NS4uLklJSVFRUVFRUVBQUEtLSyYmJpqamv///4eHh1BQUGNjY3Z2douLi5mZmZOTk4+Pj6KioqCgoIuLi6SkpKOjo4yMjHh4eF5eXlJSUlFRUVFRUVFRUVBQUFRUVFBQUFFRUVJSUldXV25ublFRUVFRUVJSUlBQUFBQUE9PT1BQUFJSUmhoaGVlZWNj
+Y0hISJOTk5qamp2dnYGBgVNTU1BQUFFRUVFRUVFRUV1dXf///////2JiYvj4+P///////////////5WVlXJycv7+/oGBgU1NTYSEhNzc3KGhof////////7+/piYmP7+/v///////////////////////////////////////////////wD///////////////////////////8+Pj4WFhYpKSlOTk5QUFAtLS0XFxcWFhZDQ0NPT09NTU0/Pz8dHR0XFxcmJiZSUlJUVFRLS0tVVVVNTU1JSUlGRkarq6v+/v6FhYVSUlJRUVFSUlJSUlJQUFBQUFC3t7eioqJwcHCcnJxRUVFRUVFQUFBQUFBRUVFSUlJRUVFQUFBRUVFRUVFQUFBSUlJRUVFRUVFRUVFbW1tbW1tSUlJQUFBSUlJQUFBPT09SUlJQUFBSUlJQUFBQUFBiYmKXl5c6Ojo7OzuhoaFYWFhRUVFRUVFPT09RUVFdXV3///////9vb2/r6+v////+/v7////////AwMCGhoZPT09fX19ZWVlcXFytra3MzMz///////////+fn5/////////////+/v7///////////////////////////////////8A/////v7+/////////v7+////8PDwGhoaFxcXLS0tUFBQTExMISEhFxcXGxsbRkZGNTU1JSUlNDQ0REREFxcXNjY2UFBQUlJSTk5OS0tLTU1NUlJSNzc3u7u7////hoaGUVFRUFBQUVFRUFBQUlJSUVFRbGxs0tLSl5eXYWFhUVFRUVFRUVFRUFBQUFBQUlJSUVFRUVFRUVFRUVFRVFRUWlpaVFRUUlJSUlJSeXl5enp6UVFRUlJSUFBQUVFRT09PUVFRUlJSUVFRUVFRUVFRTExMhoaGPz8/KysroKCgWlpaUVFRUFBQUFBQUVFRXl5e////////fHx82NjY/////////////v7+tLS0aWlpbm5uenp6
+dHR0eHh4YGBg8vLy////////////nZ2d////////////////////////////////////////////////////AP////////////////////7+/sPDwxYWFhcXFyAgIEBAQEhISB4eHhcXFxYWFkhISENDQ1BQUE5OTlBQUBcXFzs7O1RUVElJSU5OTkxMTE9PT0hISBsbG83Nzf///4aGhlFRUVJSUlFRUVBQUFFRUVFRUVFRUcPDw6Ojo1FRUVFRUVFRUVFRUVBQUFFRUVJSUlJSUlFRUVFRUVFRUVZWVqysrFhYWFBQUFFRUVRUVFNTU1JSUlFRUVFRUVFRUU9PT1FRUVFRUVFRUVFRUVFRUVtbW6KiooGBgYqKipiYmFNTU1FRUVFRUVFRUVBQUFxcXP////7+/ouLi7m5uf////////7+/v///6GhoWdnZ4iIiIeHh3h4eJaWlnJyco6Ojvv7+////////5mZmf7+/v///////////////////////////////////////////////wD///////////////////////+Tk5MXFxcXFxc1NTVLS0tFRUUWFhYWFhYXFxc+Pj5SUlJOTk5PT09FRUUYGBgxMTFMTExPT09QUFBKSkpUVFQzMzMXFxfd3d3///+FhYVSUlJRUVFRUVFRUVFRUVFQUFBRUVFwcHBpaWlRUVFRUVFRUVFRUVFRUVFQUFBSUlJSUlJPT09SUlJRUVFRUVFXV1dRUVFRUVFRUVFPT09QUFBQUFBQUFBRUVFRUVFPT09RUVFQUFBRUVFPT09SUlJTU1NSUlJ7e3tYWFhSUlJSUlJRUVFRUVFRUVFSUlJeXl7+/v7///+cnJyXl5f///////////////+2traIiIiHh4ecnJykpKSrq6uqqqqdnZ1zc3Pc3Nz///+VlZX////////////////////////+/v7///////////////////////8A////////
+/////////v7+////ampqFhYWGRkZRUVFTExMQUFBFhYWFhYWFhYWFhYWODg4Tk5OS0tLT09PFxcXMjIyS0tLTk5OVFRUUVFRQEBAFxcXFRUV7u7u////h4eHS0tLTU1NTU1NS0tLTU1NTk5OTU1NTU1NTU1NTk5OTU1NTU1NTU1NTExMTU1NS0tLSUlJTk5OTExMTU1NTU1NTU1NTU1NR0dHU1NTVFRUVFRUVFRUVFRUVFRUVFRUUFBQWlpaWVlZWVlZW1tbVFRUWlpaWlpaV1dXWFhYWlpaWlpaW1tbW1tbWlpaW1tbYGBg/////v7+u7u7fHx8/v7+////////////z8/PxcXFcXFxlJSUqqqqqqqqqqqqqqqqq6urjY2NfX19iIiI/////////v7+////////////////////////////////////////AP////////////////////7+/kZGRhYWFh0dHU5OTk1NTS4uLhYWFhcXFxgYGBsbGxgYGCcnJxgYGCsrKxYWFjU1NUpKSlZWVk5OTk1NTTw8PBgYGB0dHf///////4WFhWFhYV9fX0ZGRkNDQ1RUVF9fX2RkZGNjY2BgYFJSUk9PT01NTVpaWmRkZGRkZGRkZGRkZGRkZGRkZFlZWV9fX2NjY1tbW1JSUsbGxsbGxsfHx8bGxsbGxsfHx8jIyMfHx8fHx8fHx8LCwoODgz09PcPDw8bGxsfHx8bGxsbGxsbGxsbGxsbGxsbGxsbGxnBwcP7+/v///9zc3F9fX////////////////+rq6tnZ2f39/ampqXh4eGxsbIeHh6ioqKqqqqurq6urq5mZmX9/f7e3t/////////////////////////7+/v///////////////wD///////////////////////9CQkIVFRUpKSlMTExOTk4oKCgYGBgXFxcWFhY6Ojo6OjoqKiosLCwWFhYXFxc6OjpOTk5ISEhSUlJK
+SkooKCgWFhYqKir////+/v6Hh4diYmJiYmJGRkaOjo6xsbFMTExhYWFkZGRgYGBKSkp9fX2goKBnZ2dOTk5hYWFlZWVkZGRjY2NkZGRiYmJUVFSjo6NfX19SUlLFxcXJycnFxcXIyMjGxsbHx8fHx8fGxsbGxsaIiIgvLy80NDRERERNTU2IiIivr6/GxsbHx8fGxsbGxsbHx8fHx8fHx8dxcXH////////6+vpDQ0Py8vLg4OCsrKz////////////////////////t7e2qqqpkZGSVlZWrq6usrKypqamrq6uioqJ8fHyqqqr7+/v////////////////+/v7///////////8A/////////////v7+////////RUVFFxcXMDAwTk5OSUlJGBgYFxcXFhYWFxcXOjo6TExMRkZGODg4FhYWFxcXOzs7IiIiUVFRSUlJHBwcGBgYFhYWIyMj/v7+zs7OMzMzY2NjZWVlZWVlX19fbW1ttra2YGBgXl5eZGRkY2NjYGBgWVlZaGhopaWlZ2dnUlJSXFxcZWVlZGRkZmZmXV1dlpaWXV1dUlJSxsbGxcXFyMjIxsbGxsbGx8fHxsbGx8fHeXl5PT09MDAwOTk5VlZWLS0tMTExOjo6x8fHwsLCwMDAxsbGx8fHx8fHxsbGbm5u/////////v7+Ojo6S0tLNjY2Nzc3UFBQaGhoaWlpcnJyUFBQUFBQREREWVlZdXV1MTExeXl5q6urq6urqampq6urqqqqmJiYVFRUzMzM/////////v7+////////////////AP7+/v///////////////////0xMTDExMUdHR0pKSkxMTBYWFhYWFhYWFhcXFzExMUJCQkdHR0lJSSwsLBUVFTU1NRwcHEpKSjQ0NDo6Oh4eHhYWFh0dHcbGxiUlJRgYGGFhYWVlZWVlZWVlZWFhYWlpabS0tIODg05OTllZWWNjY2VlZWJiYmJiYri4uKenp1pa
+WmRkZGRkZGNjY1RUVLS0tFlZWVNTU8bGxsbGxsfHx8jIyMfHx3l5eS4uLouLi6CgoFFRUXBwcDs7O0pKSkNDQ7y8vIODg8bGxnV1dTs7O2xsbMbGxsjIyMbGxlZWVoaGhpOTk8vLy1RUVF9fX2xsbBoaGlJSUmpqalVVVUVFRVpaWmlpaVFRUSQkJF9fX11dXTExMWdnZ6SkpKurq6qqqqqqqqurq3Jycnx8fP////////////////////7+/v///wD////////+/v7///////////9RUVEyMjJJSUlFRUVFRUUjIyMWFhYWFhYXFxcXFxcsLCxMTEw9PT0iIiIWFhYsLCwwMDBKSkpAQEBFRUUvLy8dHR0eHh4sLCwXFxcWFhZgYGBkZGRkZGRlZWVkZGRjY2NeXl6vr6+qqqpYWFhfX19lZWVlZWVaWlqfn5+kpKRPT09eXl5ZWVlQUFCWlpa3t7deXl5TU1PHx8fHx8fGxsbAwMCjo6NTU1MwMDBaWlrIyMjFxcV5eXlQUFA5OTlxcXHGxsbHx8e+vr5bW1s7OzsmJiaDg4PHx8fFxcVKSkpkZGTZ2dmZmZk/Pz+Tk5OwsLDFxcX39/ejo6P7+/t8fHz///////////97e3txcXH8/Pyrq6t/f380NDR0dHSPj49+fn5ra2u0tLS6urr+/v7////////////+/v7///////8A////////////////////////V1dXJycnFhYWRERESEhIIiIiFxcXFxcXFxcXFhYWLCwsTExMU1NTLS0tFxcXKSkpLi4uPz8/UFBQTU1NISEhNTU1KysrFhYWFhYWFxcXYmJiY2NjZmZmZGRkZmZmYGBgSUlJaWlpubm5t7e3U1NTXV1dY2NjVFRUSUlJOzs7GBgYV1dXcXFxp6enkpKSV1dXXV1dU1NTx8fHxsbGyMjIj4+PPT09TU1NMjIyRUVFV1dXpaWlZWVlTU1NLi4uT09PwMDAcHBw
+Y2NjQkJCPj4+UlJSOzs7wMDAx8fHYmJiq6urb29vr6+vMDAwvLy8////////6enpm5ub////g4OD////////////8/PzmJiY////+Pj4t7e3oqKio6OjuLi45OTk////4eHhZWVl9/f3////////////////////////AP///////////////////////1tbWxYWFiMjI0ZGRkhISENDQxYWFhYWFhcXFxcXF0BAQExMTExMTDo6OhoaGh4eHkFBQUJCQk5OTjs7OyIiIisrKxYWFhYWFhkZGRkZGWJiYmRkZGFhYUhISEJCQigoKJCQkLm5ubm5ubm5ubKyslJSUnR0dGtra11dXV5eXlRUVLq6urm5ubm5uV1dXWRkZGNjY1RUVMfHx8fHx7q6ujExMSwsLFVVVTQ0NEBAQDs7Oz8/P0FBQUlJSVVVVTo6OklJSUBAQDIyMjg4OElJSVpaWjU1NWRkZMfHx2FhYaurq5ycnLa2tk9PT////////////////////////4WFhf////////////7+/v////////7+/piYmEhISHNzc4mJiW5ubkdHR0BAQFhYWP///////////////////////////wD////////////////+/v7+/v5gYGAWFhYzMzNTU1NJSUlGRkYWFhYWFhYWFhYwMDBOTk5NTU1VVVVQUFAkJCQtLS1WVlZSUlJHR0cxMTEVFRUWFhYaGhoWFhYaGhoYGBhiYmJlZWVFRUWenp6GhoZxcXGhoaGZmZmPj4+fn5+tra2cnJy4uLi5ubm5ubmampp9fX25ubm5ubmwsLBbW1tlZWVmZmZTU1PFxcXHx8eLi4srKytNTU0zMzNCQkI2NjYrKytNTU0uLi5OTk5QUFAuLi5EREQ/Pz8uLi5JSUk1NTU/Pz84ODg4ODiwsLBiYmKqqqqsrKyRkZGHh4f///////////////////+Dg4N+fn7/////////////////
+//////////+jo6MxMTFDQ0NnZ2dubm7BwcHW1tZra2v+/v7///////////////////////8A/v7+/////v7+////////////ZWVlFhYWNjY2SkpKR0dHUVFRFhYWFRUVFxcXMjIyT09PTk5OV1dXOzs7Hh4eHh4eUlJSV1dXSUlJKSkpPT09FhYWLy8vFxcXFRUVFhYWYGBgZWVlPj4+rq6uubm5jIyMU1NTGxsbKCgoLS0tb29vubm5urq6uLi4ubm5ubm5ubm5ubm5tra2n5+fWVlZZWVlZGRkVFRUxsbGx8fHYGBgNzc3UFBQOjo6MjIyNTU1MzMzKioqTU1NV1dXV1dXTU1NPT09KysrNTU1LS0tREREOzs7MDAwJiYms7OzYGBgq6urm5ubnZ2dcHBw/////////v7+/v7+////+vr6eHh4////////////////////////////q6urfn5+0tLSlJSUgICAZmZmv7+/enp6/////v7+////////////////////AP///////////////////////2traxYWFhgYGBkZGTAwMEhISCwsLBUVFRcXFy8vL1FRUVZWVlZWViYmJh0dHRgYGDAwME9PT0dHRy8vLy0tLSgoKDQ0NBcXFxYWFhYWFmJiYmRkZD8/P6Wlpa6urn19fR0dHRcXFxcXFx0dHRoaGlVVVXBwcKurq6CgoJWVlYGBgWJiYlZWVlhYWHl5eWFhYWRkZFRUVMfHx7y8vDExMT4+PjMzM0ZGRjQ0NCsrKzIyMisrK0JCQlNTU1ZWVlVVVSYmJiMjIyYmJjExMTg4OENDQy0tLR8fH6mpqWFhYaqqqnFxcXJycnl5ef////7+/v///////////////3Nzc/////7+/v////7+/v///////////42NjcDAwP7+/v///////////83NzbW1tf////////////////7+/v///////wD////+/v7/////////////
+//91dXUWFhYYGBgWFhYkJCRGRkYmJiYXFxcWFhYwMDBUVFRISEggICAgICAjIyMiIiIXFxc3NzdFRUVQUFBLS0tKSkpCQkIXFxcfHx8YGBhhYWFlZWVxcXGysrJZWVlMTEwgICAxMTEiIiIfHx8iIiIZGRk2NjZYWFheXl5gYGBkZGReXl5WVlZhYWFycnJXV1dkZGRVVVXHx8e/v79BQUEwMDA1NTUvLy8uLi4kJCQiIiJHR0dBQUFYWFhXV1c3NzdbW1s1NTUjIyMnJycoKChBQUE4ODgzMzN9fX1iYmKlpaUvLy8zMzOMjIz///////////////////////9vb2/4+Pj////+/v7///////////+ZmZksLCzd3d3///////////////+fn5/09PT////////////////////+/v7///8A////////////////////////i4uLHBwcFhYWNzc3SkpKSUlJMzMzFhYWFhYWHR0dRkZGNDQ0FxcXPz8/MDAwMjIyLCwsJCQkSkpKTU1NVlZWUFBQPDw8GRkZMTExJCQkYWFhZWVlfX19lZWVYGBgYGBgGRkZZGRkYGBgNzc3JiYmU1NTY2NjZGRkZGRkZGRkZWVlXl5eaGhoY2NjaGhoV1dXY2NjVVVVyMjIxcXFgoKCOjo6PT09MDAwHx8fFxcXWVlZJiYmOzs7VlZWNzc3IyMjGBgYV1dXJiYmGRkZHR0dICAgQUFBQEBAenp6YmJienp6goKCfHx8nJyc////////////////////8vLyc3Nz8PDw////////////////////fn5+R0dH+fn5/v7+////////////lpaW/////////////////v7+////////////AP7+/v////////////////7+/qSkpBoaGhYWFkpKSk9PT09PTzw8PBcXFxYWFhcXFx8fHxYWFiQkJFRUVCkpKTQ0NERERBkZGUJCQk1NTU9PT05OTkVF
+RR0dHTMzMxgYGGJiYmJiYo+Pj3x8fGNjY2JiYnFxcYyMjJqamllZWUhISGRkZGRkZGVlZWVlZWVlZWRkZFxcXH19fWFhYX19fWJiYmBgYFZWVsbGxsfHx5mZmTk5OTU1NSkpKR4eHkdHRyMjIx4eHjc3N1NTUzY2NiUlJR8fHxsbG1xcXBYWFhcXFycnJzc3N0BAQMbGxmFhYVBQUOTk5O/v76urq/////7+/v////7+/v///35+fnx8fO3t7f////////////7+/v7+/pqamnx8fP7+/v////7+/v///////6enp/////7+/v////////////7+/v///////wD////+/v7///////////////+8vLwbGxsWFhY8PDxNTU1BQUEkJCQVFRUXFxcWFhYXFxcnJydOTk5GRkY9PT09PT1NTU1EREQdHR1LS0tOTk5ISEhGRkYhISFCQkIWFhZhYWFWVla2traAgIBgYGBiYmKTk5OZmZmXl5eTk5NdXV1lZWVkZGRiYmJkZGRhYWFWVlZtbW13d3dhYWFhYWFhYWFkZGRWVlbGxsaxsbE7Ozs6OjoxMTEdHR1DQ0N6eno2NjY5OTktLS1VVVVDQ0MhISE0NDRJSUlnZ2dQUFAXFxcnJydCQkI1NTWMjIxHR0dDQ0O/v7+fn5++vr7///////////////////////+SkpLm5ub////////////////////GxsbOzs7z8/P////////////v7++7u7v///////////////////////////////8A////////////////////////2dnZFxcXFxcXQ0NDTU1NSkpKHBwcFxcXGBgYFhYWHh4eSEhITU1NNzc3X19fX19fT09PTU1NPDw8MjIyTk5OUVFRRkZGGhoaOzs7JSUlYGBgUFBQl5eXhISEXFxcYmJibGxst7e3ubm5cHBwYWFhZGRkXFxcWFhYV1dXZWVlk5OTWFhYZWVlZWVl
+ZGRkY2NjZWVlVVVVxsbGXFxcMzMzPT09IyMjGBgYKioqR0dHOzs7ZmZmeHh4RUVFT09PcXFxl5eXPDw8PDw8Ojo6GBgYHh4eJycnLCwsmJiYQ0NDkZGRyMjInp6e0tLS////////////////////////vLy8xsbG////////////////////ubm5tLS0////////////////s7Oz5eXl/v7+////////////////////////////AP////////////////////////z8/CwsLBkZGTIyMj09PT4+PhcXFxgYGBUVFRgYGENDQ1BQUElJSWpqanJycpCQkEtLS05OTk1NTTY2Njw8PEtLS0dHRyIiIicnJ0FBQWFhYV1dXUxMTFtbW2JiYmNjY0BAQE9PT1lZWTs7O2VlZWRkZGBgYGJiYoyMjFtbW2JiYlRUVGBgYFpaWmJiYlNTU15eXlNTU6qqqicnJzY2NjQ0NBwcHBgYGB0dHR8fHz09PYeHhyoqKlBQUFdXVzAwML6+vjk5OTw8PCIiIhcXFxsbGzMzMzExMUtLS0RERKCgoLOzs5CQkOjo6P////////////////7+/v///6GhoVpaWv///////////////////8DAwKioqP7+/v////7+/v///4aGhv7+/v////7+/v///////////////////////wD////////+/v7///////////////9hYWEXFxcWFhYWFhYkJCQbGxsXFxcWFhYXFxdFRUVPT081NTXV1dV5eXm1tbU/Pz9PT087OzscHBwnJydJSUlMTEwmJiYkJCR5eXlhYWFkZGRlZWVlZWVkZGRkZGRlZWVkZGRkZGRlZWVkZGRjY2NkZGRUVFRhYWFlZWVaWlpkZGSAgIBiYmJRUVFkZGRZWVlRUVF1dXUdHR0rKysxMTE3NzceHh4fHx8+Pj5ycnLFxcVXV1clJSUwMDBOTk7Hx8eCgoJDQ0MsLCwqKioo
+KCg0NDQxMTFCQkJbW1uUlJScnJxxcXH8/Pz///////////////////+rq6s+Pj5JSUmbm5v////+/v7////////w8PCqqqr////////////+/v53d3f////+/v7///////////////////////////8A////////////////////////////nJycFxcXFhYWGBgYFxcXFhYWFhYWFxcXHBwcOTk5QEBAYGBg////goKCzc3NKysrUFBQOjo6KCgoFRUVISEhSkpKJSUlh4eHeHh4Xl5eVVVVUVFRW1tbYWFhYGBgYWFhYWFhYWFhYWFhYmJiY2NjY2NjZWVlZWVlZGRkX19fVVVVWVlZUlJSX19fXFxcY2NjT09Pvr6+wsLCxcXFwMDAu7u7vLy8w8PDxsbGyMjIxcXFs7OzUVFRTExMo6OjxsbGxsbGxsbGx8fHu7u7pqamWVlZY2NjdHR0VVVVj4+PhYWFnp6e/v7+/////v7+////////ra2tmpqabm5uc3Nzp6ennZ2d////////////////srKy6enp/////v7+8fHxgoKC/////////////v7+////////////////////AP////7+/v////7+/v///////////+Hh4RgYGBUVFRgYGBYWFhYWFhYWFigoKCYmJhkZGRcXF6ioqPDw8JCQkOXl5R4eHk9PT09PTy4uLhYWFhYWFicnJ2RkZO3t7UNDQx4eHn5+fm1tbVdXVzY2NlVVVU1NTRwcHCYmJi0tLR4eHikpKSUlJSoqKjIyMiQkJCYmJi0tLS4uLjExMTk5OUFBQUpKSkxMTEdHRz4+Pjc3NzAwMDIyMjg4ODIyMjQ0NDs7O0JCQkBAQENDQ0BAQDw8PDs7OzIyMkNDQ0xMTDk5OUhISFlZWYCAgD4+Po2NjZCQkIWFhdTU1P///////////////7Ozs6ysrOvr635+fp6enqioqNjY2Ht7e8zMzP////////z8
+/Jubm/Pz8////7W1tbq6uv////////////////////7+/v///////////wD///////////////////////////////9dXV0YGBgVFRUWFhYWFhYXFxcZGRkVFRUWFhYWFhYcHBxkZGRxcXGioqIbGxsxMTFKSkobGxsXFxcjIyOOjo78/Pz9/f1wcHBKSkpZWVlRUVE7Ozs/Pz+Ojo65ubmoqKhvb28sLCw6OjpDQ0NOTk5HR0cxMTFJSUlOTk4/Pz9CQkJKSkpOTk5PT09SUlJSUlJVVVVWVlZaWlpWVlZKSko6OjpERERMTExAQEA6OjpSUlJNTU09PT0yMjJYWFiSkpK3t7eVlZVFRUVNTU1hYWFZWVlfX1+AgIDp6emqqqrW1tb///////////////+np6fQ0NCHh4elpaWrq6t3d3f19fXBwcHFxcXo6Oj////////7+/vW1tbw8PBra2v6+vr////////////////+/v7///////////////8A/v7+/////////v7+/////////v7+////////19fXe3t7Ly8vFxcXFxcXFhYWFxcXFxcXKCgoFRUVGRkZGRkZFxcXFhYWFRUVFxcXFxcXXl5e3t7e/////////////////v7+8PDwyMjIhYWFuLi4dnZ2W1tbcXFxkJCQZWVlsLCwjY2Na2trT09PQUFBSUlJVFRUYWFhYWFhW1tbU1NTSkpKRUVFS0tLS0tLS0tLTk5OU1NTX19fYWFhV1dXR0dHSkpKU1NTWVlZd3d3mpqaVVVVn5+fbW1tZ2dnlJSUubm5ra2tsbGx/////////v7+////9fX1d3d309PT/////v7+enp6mZmZ09PTbm5uqqqqq6uroKCghoaGsrKynJycfHx88PDw////////0dHRenp64+Pj/////////////////////////////v7+////////AP////////////////////////////7+/v//
+//7+/v////j4+KysrFlZWTAwMBcXFxcXF8DAwGNjY5mZmZGRkXBwcCwsLBYWFjMzM66urv////7+/v///////////////////////9ra2kJCQmpqamBgYLCwsLq6up2dnXZ2dnFxcYiIiK6urrm5uba2tpqamnZ2dj8/P1RUVFFRUU5OTkhISEREREVFRUhISEpKSk5OTlNTU1BQUD4+PmxsbI2NjaysrLm5ube3t5qamnV1dWVlZYKCgrGxsbm5ubi4uI6OjlFRUbS0tP////7+/v////////////b29o+Pj3R0dNzc3HFxcf///39/f52dnZKSkqqqqqurq3JyctPT0////7Kysr+/v9LS0np6erOzs////////////////////////////////////////////////wD////////////////////////////////////+/v7///////////////+EhIQdHR0XFxdYWFh9fX1MTEwtLS0bGxsgICB5eXnw8PD////////////+/v7////////////////////Ozs5VVVVQUFBSUlJbW1t5eXmqqqq6urq5ubmurq6GhoZubm5iYmJ2dnaNjY1aWlqjo6Orq6uzs7O5ubm3t7dtbW2xsbG5ubm5ubm2traurq5jY2ONjY16enpra2tycnJ/f3+goKC5ubm5ubm5ubmmpqZ2dnZqampdXV17e3vv7+/////////////+/v7////+/v7////p6elwcHBOTk7///9ra2urq6upqamqqqqsrKykpKRycnL////AwMA/Pz99fX3y8vL///////////////////////////////////////////////////8A////////////////////////////////////////////////////////////3d3dTExMLy8vFRUVQkJCh4eHVFRUZGRk/////////////////////////v7+////////
+/v7+////cHBwOjo6GhoaFxcXR0dHg4ODVVVVb29veXl5lpaWsrKyubm5Xl5et7e3qKiol5eXhoaGcnJyOjo6YWFhY2NjYGBgZGRkXV1dPj4+bW1tgICAk5OTpqamt7e3YmJiubm5ubm5oqKigYGBcnJyXFxcd3d3hISEIyMjTExMT09PkJCQ/////////////////v7+////////////////uLi4goKCWFhYkZGRpKSkqqqqqqqqq6ura2tr0NDQcHBwzs7O////////////////////////////////////////////////////////////AP///////////////////////////////////////////////////////////////1BQUB0dHUVFRYCAgEZGRo+Pj3l5ef////////////////////////////////////7+/urq6mNjYzAwMBcXFxcXF0dHR2dnZ5aWlrq6urm5uZycnHd3d11dXTw8PHJycoeHh5ycnLCwsLq6umtra7m5ubm5ubm5ubm5ubi4uHp6erm5ubm5ubS0tKOjo42NjUtLS1lZWWdnZ4eHh6ysrLq6uoeHh5eXl2dnZyEhIRkZGVxcXGlpaf39/f////////////////7+/v////7+/v///////6GhoXFxcYmJiXFxcXNzc6enp6mpqVlZWa2trf39/f///////////////////////////////////////////////////////////////wD////////////////////////////////////////////+/v7////////////f398fHx8YGBh4eHiGhoZ1dXV+fn53d3f////+/v7////+/v7////+/v7///////////////+Ojo5QUFAwMDAWFhZMTExlZWWcnJxzc3NsbGyDg4Ojo6Ourq5fX19TU1Ourq5ubm53d3d1dXVubm5gYGBLS0ttbW1x
+cXF0dHRbW1tra2t0dHR5eXlVVVV/f3+hoaFVVVVdXV25ubmvr6+Ojo53d3d0dHSIiIhkZGRISEgWFhZaWlpPT0+wsLD////////////////////////////////+/v5zc3OioqKdnZ2rq6ukpKRjY2OPj4/X19f////////////////////////////////+/v7///////////////////////////////////8A////////////////////////////////////////////////////////+fn5W1tbSkpKcHBwk5OTbW1tiIiIgICAZmZm8vLy/////v7+/////////////v7+/////v7++fn5XV1dYmJiKCgoFhYWZGRkWlpanJycuLi4ubm5rKysfX19Pz8/UlJSR0dHc3NzX19fq6uruLi4uLi4urq6VFRULCwsKysrPDw8XV1durq6ubm5ubm5jIyMj4+Pf39/W1tbXFxcRUVFfHx8pKSkurq6ubm5oqKiXFxcYWFhFhYWQkJCYGBgd3d3/v7+/////////f39/////v7+/////v7+1tbWhoaGfn5+dXV1nZ2dqqqqo6OjNDQ03t7e/v7+/////////v7+/////////v7+////////////////////////////////////////////AP////////////////////////////////////7+/v///////////////5aWloKCgqWlpaurq6ysrJ6enoyMjF9fX6KiotLS0v////////////7+/v///////////////7GxsW5ublJSUk9PT1RUVF1dXXl5eWxsbF5eXmJiYoeHh2RkZKioqF9fX7Ozs1xcXJWVlX5+fm5ublpaWlxcXEVFRRgYGBUVFRcXF2ZmZllZWWNjY3FxcX9/f46OjltbW62trbm5uYmJiX5+fpSUlGxsbGFhYU9PT4qKimFhYT4+PmZmZkdHR1lZWdPT
+0/////////////7+/v///////////5CQkKampoaGhomJiaKioqysrKioqHx8fLu7u/////////////////////////////////7+/v///////////////////////////////////wD///////////////////////////////////////////////////////9/f3+NjY2rq6uqqqqSkpJ1dXV9fX1RUVFgYGCxsbH////////////+/v7////////5+fl9fX1XV1e0tLS5ubmnp6d1dXVaWlpDQ0Ovr6+4uLilpaUqKip9fX1ubm5SUlJvb29KSkqOjo6jo6Ozs7OSkpKUlJRKSkoWFhYXFxcXFxdnZ2eGhoadnZ23t7epqamQkJBcXFx2dnZsbGxubm5gYGB0dHS3t7e5ubmoqKhubm5SUlJycnKSkpK2tra6urpwcHCmpqb39/f////////////////+/v5ubm6bm5tvb29ra2unp6eqqqqqqqqmpqZlZWX////////+/v7///////////////////////////////////////////////////////////8A////////////////////////////////////////////////////////REREGRkZX19fU1NTSUlJTExMREREMzMzlpaWoKCg////////////////////////oaGhpaWlfn5+T09PaWlppqamubm5ubm5pKSkcHBwU1NTRUVFbW1tsbGxubm5ubm5sbGxhISEYGBgeXl5a2trY2NjYWFhMjIyFhYWFRUVFxcXZGRkampqbW1tcHBwe3t7MjIykpKSsLCwubm5urq6uLi4Xl5ehISEb29vdnZ2mZmZuLi4ubm5tbW1iYmJXFxccnJympqaoaGh/////////v7+////0dHRWlpanp6ejIyMq6urq6urq6urrKyspqamNDQ06urq/////////////////////v7+
+////////////////////////////////////////////AP///////////////////////////////////////////////////////1RUVBcXF52dnampqYODg3BwcKCgoI+Pj1lZWcDAwP////////////////////r6+l5eXlhYWIuLi7i4uKOjo2lpaVZWVnJycp6enri4uIODg4yMjJCQkG5ubl1dXXFxcX9/f5SUlFNTU6enp7S0tLm5ubm5uTk5OUBAQD09PTo6OnR0dLm5ubm5ubm5ubS0tGZmZp6eno+Pj4KCgnJycnR0dISEhEhISLCwsLm5ubW1tZOTk2xsbGFhYYyMjLW1tZubm21tbV1dXf///////////////8zMzEBAQG9vb4aGhp6enoODg5+fn6urq2hoaCwsLPPz8////////////////////////////////////////////////////////////////////wD///////////////////////////////////////////////////////9/f38WFhaKioqrq6uqqqqrq6uqqqqsrKx/f3/p6en///////////////////+zs7N+fn63t7eTk5NPT090dHSkpKS2trZSUlJpaWlISEg6Ojp+fn6np6e5ublxcXGxsbGzs7OZmZlmZmZlZWVra2tJSUlpaWleXl5ra2t4eHhwcHBXV1ddXV1UVFRnZ2dMTEx3d3eTk5Otra2MjIyTk5O5ubm5ubmJiYlISEhjY2NcXFxra2uysrKioqJubm5aWlqGhoa0tLSSkpK7u7v///////////////9WVlZSUlKhoaGNjY1hYWGKioqqqqpXV1cdHR3///////////////////////////////////////////////////////////////////////8A/////////////////////////////////////v7+////////
+/v7+////dXV1FxcXUVFRmJiYrKysqqqqq6urqampd3d3/////////////v7+////////////v7+/ZmZmdXV1c3NztLS0ioqKbW1tU1NToKCgubm5m5ubWlpaX19fTk5ONzc3bGxsg4ODmpqaqKiobGxsubm5bGxsurq6uLi4uLi4ubm5ubm5t7e3qqqqfHx8ubm5ZWVlubm5rKysl5eXeHh4TU1NYmJia2trR0dHpKSkubm5rKysUFBQampqgoKCl5eXdHR0np6ec3Nzm5ub7+/v/v7+/////v7++fn5eHh4qqqqqqqqqqqqqKioqKioqqqqQkJCFhYW6Ojo////////////////////////////////////////////////////////////////////AP///////////////////////////////////////////////////////9jY2C0tLRYWFhoaGkBAQFNTU1paWk5OTnFxcf////////7+/v////7+/v////7+/v///////9XV1YGBgWlpaYqKirCwsLa2tpGRkW1tbVJSUuDg4P7+/v////Hx8cjIyJ2dnUxMTGlpaWFhYWNjY1BQUF5eXlxcXFxcXGNjY2JiYmVlZWNjY1NTU2JiYlpaWkNDQ3p6eqSkpM/Pz/j4+P7+/v///4SEhGZmZmpqaoqKirKysrm5uaCgoHd3d3R0dMrKyv7+/v7+/v///////////////9ra2mZmZqqqqqurq6qqqqurq6qqqqqqqisrKxgYGNnZ2f///////////////////////////////////////////////////////////////////wD////////////////////////////////////////////////+/v7////////e3t5/f388PDwWFhYYGBgXFxdQUFDy8vL////////////////////+/v7+/v7////////+/v7////7+/vC
+wsJ8fHxjY2N/f3+rq6t8fHz////////+/v7///////////9lZWWUlJSrq6u5ubm7u7u4uLi5ubmwsLBnZ2e0tLS4uLi5ubm5ubm5ubmvr69xcXH7+/v////////////////////MzMyGhoa0tLSSkpJtbW1ycnKjo6Pv7+/+/v7////////////////////+/v7////MzMwXFxdISEhGRkY9PT1PT09VVVUyMjIXFxciIiL19fX///////////////////////////////////////////////////////////////////8A////////////////////////////////////////////////////////////////////////6enp9PT06Ojo/////////////////////////////////////v7+/////////v7+////////////////1dXVi4uLq6ur/v7+////////////////////aWlphISEdHR0aGhoUVFRb29vcHBwc3NzYWFhaGhoYWFhWFhYRUVFZGRkdHR0YWFh6enp/////v7+/////////v7+////Z2dndnZ2xcXF+vr6/////////v7+/////////////////v7+/////////v7+9PT0Ojo6FhYWFhYWFhYWHBwcFRUVGBgYGhoalZWV////////////////////////////////////////////////////////////////////////AP////////////////////////////////////////////////7+/v////////////////////////7+/v////////////////////////////////////////////////////////////////////////////7+/v////////7+/v////////7+/v///19fX3Nzc4WFhZycnGNjY6qqqrW1tbm5ubm5ubm5ubm5ubm5
+uWBgYKenp5qamnZ2dtnZ2f////////////////////////7+/v////////////7+/v////////////7+/v///////////////////////////+3t7YeHhzIyMiIiIiMjIxgYGFNTU8/Pz////////////////////////////////////////////////////////////////////////////wD////////////////////////////////////+/v7////////////////////////////////////////////////////////////////////////////////////////////////////////////+/v7+/v7////////////////////////////////////29vbW1ta1tbWgoKCWlpaNjY2KioqHh4eNjY2WlpaioqKrq6u4uLjDw8PR0dH6+vr////+/v7////////////////////////////+/v7////////+/v7////////////////+/v7////////////////////////////c3Ny3t7fZ2dn////////+/v7///////////////////////////////////////////////////////////////////////8A</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <Language>en-US</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>9866a58e-33c9-4569-b8a4-ae9eca4f2471</rd:ReportID>
+</Report>

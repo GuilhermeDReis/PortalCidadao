@@ -1,0 +1,68 @@
+<dataController name="HISTORICO_PROCESSO" conflictDetection="overwriteChanges" label="Processo - Histórico"
+                xmlns="urn:schemas-codeontime-com:data-aquarium"
+                handler="FEESC.Web.App.HISTORICO_PROCESSO, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.HISTORICO_PROCESSO, FEESC.Web.App">
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+  SELECT ID_PROCESSO, 
+         SEQUENCIA, 
+         DATA, 
+         NOME_DEPARTAMENTO_ORIGEM, 
+         NOME_DEPARTAMENTO_DESTINO,
+         SITUACAO,
+         DATA_RECEBIMENTO,
+         PRAZO,
+         FINAL_PRAZO,
+         DESPACHO, 
+         ENCERRAMENTO,
+         HORARIO, 
+         DATA_SUSPENSAO
+    FROM VI_VS_HISTORICO_PROCESSO
+ORDER BY SEQUENCIA desc
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PROCESSO" label="Id Processo" type="Int32" allowNulls="false"  />
+    <field name="SEQUENCIA" label="Sequência" type="Int32" readOnly="true" isPrimaryKey="true"/>
+    <field name="DATA" label="Data" type="Date" readOnly="true" dataFormatString="dd/MM/yyyy"/>
+    <field name="NOME_DEPARTAMENTO_ORIGEM" label="Departamento Origem" type="String" readOnly="true"/>
+    <field name="NOME_DEPARTAMENTO_DESTINO" label="Departamento Destino" type="String" readOnly="true"/>
+    <field name="SITUACAO" label="Situação" type="String" readOnly="true"/>
+    <field name="DATA_RECEBIMENTO" label="Data Recebimento" type="DateTime" readOnly="true"/>
+    <field name="PRAZO" label="Prazo" type="Int32" readOnly="true"/>
+    <field name="FINAL_PRAZO" label="Final do Prazo" type="Date" readOnly="true" dataFormatString="dd/MM/yyyy" />
+    <field name="DESPACHO" label="Despacho" type="String" readOnly="true"/>
+    <field name="ENCERRAMENTO" label="Encerramento" type="Date" readOnly="true" dataFormatString="dd/MM/yyyy"/>
+    <field name="HORARIO" label="Horário" type="String" readOnly="true"/>
+    <field name="DATA_SUSPENSAO" label="Data Suspensão" type="Date" readOnly="true" dataFormatString="dd/MM/yyyy"/>
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Histórico do Processo">
+      <headerText><![CDATA[ ]]></headerText>
+      <dataFields>
+        <dataField fieldName="ID_PROCESSO" hidden="true" />
+        <dataField fieldName="SEQUENCIA" />
+        <dataField fieldName="DATA" />
+        <dataField fieldName="NOME_DEPARTAMENTO_ORIGEM" />
+        <dataField fieldName="NOME_DEPARTAMENTO_DESTINO" />
+        <dataField fieldName="SITUACAO" />
+        <dataField fieldName="DATA_RECEBIMENTO" />
+        <dataField fieldName="PRAZO" />
+        <dataField fieldName="FINAL_PRAZO" />
+        <dataField fieldName="DESPACHO" />
+        <dataField fieldName="ENCERRAMENTO" />
+        <dataField fieldName="HORARIO" />
+        <dataField fieldName="DATA_SUSPENSAO" />
+      </dataFields>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+
+    </actionGroup>
+  </actions>
+</dataController>

@@ -1,0 +1,12 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.MicroFilmagem" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="MfCartaoPontoCDL" table="FEESC.MF_CARTAO_PONTO" lazy="false">
+    <id name="Id" column="ID_MF_CARTAO_PONTO" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">no_sequence</param>
+      </generator>
+    </id>
+    <property name="Nome" column="NOME" type="System.String" />
+    <property name="Fotograma" column="FOTOGRAMA" type="System.Int32" />
+    <property name="Filme" column="FILME" type="System.Int32" />
+  </class>
+</hibernate-mapping>

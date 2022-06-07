@@ -1,0 +1,16 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="AssinaturaDigitalCDL" table="SIATUBLU.ASSINATURA_DIGITAL" lazy="false">
+    <id name="Id" column="ID_ASSINATURA_DIGITAL">
+      <generator class="assigned"/>
+    </id>
+    <property name="AssinaturaDigital" column="ASSINATURA" type="System.String" />
+    <property name="IdUsuarioRequerente" column="ID_USUARIO_REQUERENTE" type="System.Int32" />
+    <property name="DataEmissao" column="DATA_EMISSAO" type="System.DateTime" />
+    <property name="Observacao" column="OBSERVACAO" type="System.String" />
+  </class>
+
+  <sql-query name="SQAssinaturaDigitalNextval">
+    <return-scalar column="ID_ASSINATURA_DIGITAL" type="Int32"/>
+    select siatublu.SQ_ASSINATURA_DIGITAL.nextval as ID_ASSINATURA_DIGITAL from dual
+  </sql-query>
+</hibernate-mapping>

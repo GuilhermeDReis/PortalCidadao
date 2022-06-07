@@ -1,0 +1,18 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfAtividadeCDL" table="FEESC.WF_ATIVIDADE" lazy="false">
+    <id name="Id" column="ID_ATIVIDADE">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WFATIV</param>
+      </generator>
+    </id>
+    <property name="Descricao" column="DESCRICAO" />
+    <property name="QtdeHora" column="QTDE_HORA" type="System.Double" />
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+    <many-to-one class="WfFuncionalidadeSubCDL" name="FuncionalidadeSub" column="ID_FUNCIONALIDADE_SUB" />
+    <many-to-one class="WfTiposCDL" name="Tipos" column="ID_TIPOS" />
+    <many-to-one class="WfProjetoCDL" name="Projeto" column="ID_PROJETO" />
+    <property name="DataExecucao" column="DATA_EXECUCAO"/>
+    <property name="Duracao" column="DURACAO" />
+    <property name="QtdeHoraTime" column="QTDE_HORA_TIME" type="System.String" />
+  </class>
+</hibernate-mapping>

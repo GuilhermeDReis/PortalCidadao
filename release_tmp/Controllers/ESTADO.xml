@@ -1,0 +1,51 @@
+<dataController name="ESTADO" conflictDetection="overwriteChanges" label="ESTADOS" xmlns="urn:schemas-codeontime-com:data-aquarium" >
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+            select
+             E.ID_ESTADO
+            , E.SIGLA
+            , E.DESCRICAO
+            from SIATUBLU.ESTADO E
+
+            order by E.SIGLA DESC
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_ESTADO" label="ID" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="SIGLA" label="SIGLA" type="String" allowNulls="false" />
+    <field name="DESCRICAO" label="DESCRIÇÃO" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Lista de ESTADOS">
+      <headerText><![CDATA[Essa é a lista de registros de ESTADOS]]></headerText>
+      <dataFields>
+        <dataField fieldName="SIGLA" />
+        <dataField fieldName="DESCRICAO" />
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Formulário de ESTADOS">
+      <headerText><![CDATA[Esse é o cadastro de ESTADOS]]></headerText>
+      <categories>
+        <category headerText="ESTADOS">
+          <description><![CDATA[Escreva aqui a ajuda para esse cadastro]]></description>
+          <dataFields>
+            <dataField fieldName="SIGLA" />
+            <dataField fieldName="DESCRICAO" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="form" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

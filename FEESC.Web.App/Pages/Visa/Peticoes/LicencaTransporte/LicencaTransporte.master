@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Page.Master" AutoEventWireup="true" CodeBehind="LicencaTransporte.master.cs" Inherits="FEESC.Web.App.Pages.Visa.Peticoes.LicencaTransporte.LicencaTransporte" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolderHeader" runat="server">
+    <style type="text/css">
+        #conteudo
+        {
+            padding-left: 220px;
+            font-size: 1.2em;
+            padding-right: 15px;
+        }
+        #comandos-navegacao li
+        {
+            float: left;
+            padding-right: 10px;
+        }
+        .titulo
+        {
+            font-family: Arial;
+            font-size: 18px;
+        }
+        #form li
+        {
+            padding-bottom: 15px;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="ContentPlaceHolderHeader" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentBody" runat="server">
+    <div id="conteudo">
+        <asp:ContentPlaceHolder ID="ContentBody" runat="server">
+        </asp:ContentPlaceHolder>
+    </div>
+</asp:Content>

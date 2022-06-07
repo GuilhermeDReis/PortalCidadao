@@ -1,0 +1,103 @@
+<menu>
+	<!-- Configura os menus que ficarao indisponiveis em um determinado periodo -->
+	<titulo nome="Visibilidade dos Menus" visible="false">
+	  <!-- PARA EXIBIR ESTES MENUS NOVAMENTE, BASTA COMENTAR A LINHA DO QUE SE DESEJA EXIBIR (DENTRO DESTA SESSÃO 'Visibilidade dos menus')-->
+	    <!-- <subtitulo nome="Guias OnLine" dataSaida="30/12/2020 20:00:01" dataVolta="08/01/2021 10:00:01"></subtitulo> -->
+		<subtitulo nome="Carnês/Guias" dataSaida="30/12/2020 20:00:01" dataVolta="13/01/2021 08:00:01"></subtitulo>		
+		<subtitulo nome="Renovar 2019" dataSaida="30/12/2020 20:00:01" dataVolta="13/01/5020 08:00:59"></subtitulo>
+		<subtitulo nome="Renovar 2020" dataSaida="30/12/2020 20:00:01" dataVolta="01/02/2021 08:00:59"></subtitulo>
+		<subtitulo nome="IPTU" dataSaida="01/01/2020 00:00:01" dataVolta="13/01/2020 07:00:01"></subtitulo>
+    <subtitulo nome="RENOVAR BLUMENAU 2021" dataSaida="30/01/2020 00:00:01" dataVolta="01/09/2021 00:00:01"></subtitulo>
+  </titulo>
+	
+	<!-- Menus do sistema -->
+	<titulo nome="IPTU" visible="false">
+		<subtitulo visible="false" url="~/Pages/iptu/2017/Consultarlancamentos.aspx">IPTU 20xx</subtitulo>
+		<subtitulo visible="true" url="http://www.blumenau.sc.gov.br/carneweb/default.aspx?t=ip">Emissão de Segunda Via</subtitulo>
+		<subtitulo visible="false" url="~/Pages/siatu/iptu_iss/Default.aspx">Segunda Via (NOVO)</subtitulo>
+	</titulo>
+	 <titulo nome="RENOVAR BLUMENAU 2021" visible="true">
+    <subtitulo visible="true" url="~/Pages/Siatu/Renovar/Renovar2021.aspx">Emissão Guias Renovar</subtitulo>
+  </titulo>
+  <titulo nome="Renovar 2019" visible="true">
+    <subtitulo visible="true" url="~/Pages/Siatu/Renovar/Renovar2019.aspx">Emissão de guias</subtitulo>
+  </titulo>
+	<titulo nome="Guias OnLine" visible="true">
+		<subtitulo visible="true" url="~/Pages/Siatu/EmissaoGuiasAtualizadas/GuiasAtualizadas.aspx">Emissão de guias</subtitulo>
+		<subtitulo visible="false" url="~/Pages/IssOnline/IssOnline.aspx">ISS Online (NOVO)</subtitulo>
+	</titulo>
+	
+	<titulo nome="Praça do empreendedor" visible="true">
+		<subtitulo visible="true" url="~/Pages/PracaEmpreendedor/PracaEmpreendedorConsulta.aspx">BICIM</subtitulo>
+		<subtitulo visible="true" url="~/Pages/PracaEmpreendedor/LiberacaoConsultaBicim.aspx">Liberação de consulta</subtitulo>
+	</titulo>
+	<titulo nome="Certidão Negativa Débito" visible="true">
+		<subtitulo visible="false" url="~/Pages/Siatu/CND/EmissaoCNDTeste.aspx?Especial=N">Emitir Certidão Normal (Teste)</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/CND/EmissaoCND.aspx?Especial=N">Emitir Certidão Normal</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/CND/EmissaoCNDImovel.aspx?Especial=N">Emitir Certidão Exclusiva de Imóvel</subtitulo>
+        <subtitulo visible="true" url="~/Pages/Siatu/CND/EmissaoCNDITBIRenovar.aspx">Emitir Certidão Renovar ITBI 2019</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/CND/AutenticidadeCND.aspx">Confirmar Certidão</subtitulo>
+		<subtitulo visible="false" url="~/Pages/siatu/relatorios/declaracaoquitacaoitbi.aspx">Declaração de Quitação ITBI</subtitulo>
+		<subtitulo visible="true" url="~/Pages/siatu/relatorios/VerificadorAssinaturaDigital.aspx">Verificar Assinatura Digital</subtitulo>
+	</titulo>
+	<titulo nome="Imobiliário" visible="true">
+		<subtitulo visible="true" url="~/Pages/Siatu/Imobiliario/ConsultaImovel/ConsultaImovel.aspx">Consultar Imóveis</subtitulo>
+		<subtitulo visible="false" url="~/Pages/Siatu/Imobiliario/Logradouro/ListagemRuasBlumenau.aspx">Listagem das Ruas Oficiais</subtitulo>
+    <subtitulo visible="true" url="~/Pages/siatu/relatorios/declaracaoquitacaoitbi.aspx">Declaração de Quitação ITBI</subtitulo>
+	</titulo>
+	<titulo nome="Meus Dados" visible="true">
+		<subtitulo visible="true" url="~/Pages/Visa/Cadastro/CadPessoa.aspx">Cadastro do Contribuinte</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/ConsultaEmpresa.aspx">Comprovante Cadastral</subtitulo>
+	</titulo>
+	<titulo nome="Vigilância Sanitária" visible="true">
+		<subtitulo visible="true" url="http://www.blumenau.sc.gov.br/visa">Processos de alvará</subtitulo>
+		<subtitulo visible="true" url="http://www.blumenau.sc.gov.br/visa/loginreceita.aspx">Receituários </subtitulo>
+		<subtitulo visible="false" url="~/Pages/Visa/Taxas/ImpressaoTaxas.aspx">Taxas</subtitulo>
+		<subtitulo visible="false" url="~/Help/Manual Portal do Cidadão - Vigilância Sanitária PDF.rar">Manuais</subtitulo>
+		<subtitulo visible="false" url="~/Pages/Visa/Publico/ResponsavelTecnico.aspx">Baixa de Responsável Técnico</subtitulo>
+		<subtitulo visible="false" url="~/Pages/Visa/Publico/InscricaoPalestraOnline.aspx">Inscrição para Palestras</subtitulo>
+		<subtitulo visible="false" url="~/Pages/Visa/Publico/AtoQuestionario.aspx">Questionários por Ato</subtitulo>
+	</titulo>
+	<titulo nome="Consultas de Viabilidade" visible="true">
+		<subtitulo visible="true" url="~/Pages/ConsultasWeb/MinhasConsultas.aspx">Minhas Consultas</subtitulo>
+	</titulo>
+	<titulo nome="Alvará" visible="true">
+		<subtitulo visible="false" url="http://www.blumenau.sc.gov.br/carneweb/default.aspx?t=is">Alvará Pessoa Física</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/Mobiliario/EmissaoAlvara.aspx">Alvará Pessoa Juridica</subtitulo>
+		<subtitulo visible="true" url="~/Pages/siatu/iptu_iss/Default.aspx?alvara=true">Alvará Pessoa Física</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/Mobiliario/ConfirmacaoAlvara/ConfirmaAlvara.aspx">Autenticação do Alvará</subtitulo>
+		<subtitulo visible="true" url="~/Pages/Siatu/Mobiliario/RevalidaAlvara.aspx">Renovação</subtitulo>
+	</titulo>
+	<titulo nome="IPTU" visible="false">
+		<subtitulo visible="false" url="http://www.blumenau.sc.gov.br/carneweb/default.aspx?t=ip">Emissão de Segunda Via</subtitulo>
+	</titulo>
+	<titulo nome="Meio Ambiente - FAEMA" visible="true">
+	<subtitulo visible="true" url="~/Pages/FAEMA/listaLicenciamentos.aspx">Meus licenciamentos</subtitulo>
+	<subtitulo visible="false" url="~/Pages/FAEMA/RecursosNaturais/SelecaoTipoProcesso.aspx">Recursos Naturais</subtitulo>
+	<subtitulo visible="false" url="~/Pages/FAEMA/LicenciamentoAmbiental/Consulta.aspx" tooltip="Clique aqui para abrir um processo de licenciamento ambiental">Licenciamento Ambiental</subtitulo>
+	<subtitulo visible="true" url="~/Pages/Faema/ImpressaoTaxasFaema.aspx">Taxas</subtitulo>
+	<subtitulo visible="true" url="~/Pages/Faema/RelacaoDocumentacaoProcesso.aspx">Relação de documentos</subtitulo>
+	<subtitulo visible="false" url="~/Manual/DownloadManualFAEMA.aspx">Download Manual</subtitulo>
+	</titulo>
+	<titulo nome="Alvará" visible="true">
+	<subtitulo visible="true" url="~/Pages/FAEMA/Projetos/ProjetoEstabelecer.aspx">Estabelecer</subtitulo>
+	<subtitulo visible="true" url="~/Pages/FAEMA/Projetos/ProjetoConstruir.aspx">Construir</subtitulo>
+	<subtitulo visible="true" url="~/Pages/FAEMA/listaLicenciamentos.aspx?tipo=FAEMA">Meus Licenciamentos</subtitulo>
+	</titulo>
+	<titulo nome="ITBI - Oficial de Registros de Imóveis" visible="true">
+	<subtitulo visible="true" url="~/Pages/ITBI/ProcessosITBI.aspx">Processos</subtitulo>
+	<subtitulo visible="true" url="~/Pages/ITBI/Documentos.aspx">Documentos</subtitulo>
+	</titulo>
+	<titulo nome="Arquivo Protesto" visible="true">
+	<subtitulo visible="true" url="~/Pages/Siatu/Mobiliario/CDAProtesto.aspx">Certidão de Dívida Ativa</subtitulo>
+	</titulo>
+	<titulo nome="Carnês/Guias" visible="true">
+	<subtitulo visible="true" url="~/Pages/Siatu/Dividas/Novo/DividasTributarias.aspx?login=novo">Emissão de Carnês/Guias</subtitulo>
+	</titulo>
+	<titulo nome="PROCON" visible="true">
+	<subtitulo visible="true" url="~/Pages/Procon/EmissaoTaxaProcon.aspx">Emissão de multa</subtitulo>
+	</titulo>
+	<titulo nome="ISS-FIXO" visible="true">
+	<subtitulo visible="true" url="~/Pages/Refixo/RefixoQuestionario.aspx">Recadastramento no Regime de Tributação Fixa</subtitulo>
+	</titulo>
+	</menu>	

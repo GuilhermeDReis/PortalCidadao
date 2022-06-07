@@ -1,0 +1,20 @@
+﻿<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Siatu" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="RenovarLancamentoCDL" table="SIATUBLU.RENOVAR_LANCAMENTO" lazy="false">
+    <id name="Id" column="ID_RENOVAR_LANCAMENTO" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SIATUBLU.SQ_RENOVAR_LANCAMENTO</param>
+      </generator>
+    </id>
+    <property name="IdLancamento" column="ID_LANCAMENTO" />
+    <property name="IdPessoaContador" column="ID_PESSOA_CONTADOR" />
+    <property name="IdPessoaLogada" column="ID_PESSOA_LOGADA" />
+    <property name="IdUsuarioSiatu" column="ID_USUARIO_SIATU" />
+    <property name="VlrSaldoLancamento" column="VLR_SALDO_LANCAMENTO" type="System.Double" />
+    <property name="VlrDescMulta" column="VLR_DESC_MULTA" type="System.Double" />
+    <property name="VlrDescJuros" column="VLR_DESC_JUROS" type="System.Double" />
+    <property name="VlrHonorarioAdv" column="VLR_HONORARIO_ADV" type="System.Double" />
+    <property name="Data" column="DATA" type="System.DateTime" />
+    <property name="Exercicio" column="EXERCICIO" type="System.Int32" />
+
+  </class>
+</hibernate-mapping>

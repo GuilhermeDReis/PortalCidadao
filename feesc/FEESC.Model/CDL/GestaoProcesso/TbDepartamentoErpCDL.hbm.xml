@@ -1,0 +1,16 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.GestaoProcesso" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="TbDepartamentoErpCDL" table="SIATUBLU.TB_DEPARTAMENTO_ERP" lazy="false">
+    <id name="Id" column="ID" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">SQ_TB_DEPARTAMENTO_ERP</param>
+      </generator>
+    </id>
+    <property name="CodigoDepartamento" column="CODIGO_DEPARTAMENTO" type="System.Int32" />
+    <property name="CodigoSuperior" column="CODIGO_SUPERIOR" type="System.Int32" />
+    <property name="Nivel" column="NIVEL" type="System.Int32" />
+    <property name="Ativo" column="ATIVO" type="System.String" />
+    <property name="Responsavel" column="RESPONSAVEL" type="System.String" />
+    <property name="NomeDepartamento" column="NOME_DEPARTAMENTO" type="System.String" />
+  </class>
+</hibernate-mapping>
+

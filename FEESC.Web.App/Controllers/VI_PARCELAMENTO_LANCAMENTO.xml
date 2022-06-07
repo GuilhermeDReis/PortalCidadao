@@ -1,0 +1,59 @@
+<dataController name="VI_PARCELAMENTO_LANCAMENTO" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium">
+
+
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   TIPO, DESC_TIPO, ID_LANCAMENTO, ID_PARCELAMENTO
+    FROM siatublu.VI_PARCELAMENTO_LANCAMENTO
+    order by DESC_TIPO
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_PARCELAMENTO" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true"  />
+    <field name="TIPO" label="Tipo" type="Int32" allowNulls="false" />
+    <field name="DESC_TIPO" label="Descrição" type="String" allowNulls="false" />
+    <field name="ID_LANCAMENTO" label="id lanc" type="Int32" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Guias/Parcelamentos">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_PARCELAMENTO" hidden="true" />
+        <dataField fieldName="TIPO" hidden="false" />
+        <dataField fieldName="DESC_TIPO" />
+        <dataField fieldName="ID_LANCAMENTO"  hidden="true"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Parcelamento">
+      <headerText><![CDATA[Parcelamentos]]></headerText>
+      <categories>
+        <category headerText="Parcelamentos">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_PARCELAMENTO" hidden="true" />
+            <dataField fieldName="TIPO" hidden="false" />
+            <dataField fieldName="DESC_TIPO" />
+            <dataField fieldName="ID_LANCAMENTO"  hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>

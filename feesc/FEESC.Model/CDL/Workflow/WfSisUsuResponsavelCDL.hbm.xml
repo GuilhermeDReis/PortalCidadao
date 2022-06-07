@@ -1,0 +1,10 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfSisUsuResponsavelCDL" table="FEESC.WF_SIS_USU_RESPONSAVEL" lazy="false">
+    <id name="Id" column="ID_SIS_USU_RESPONSAVEL" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WF_SIS_USU_RESPONSAVEL</param>
+      </generator>
+    </id>
+    <many-to-one class="WfUsuarioCDL" name="Usuario" column="ID_USUARIO" />
+  </class>
+</hibernate-mapping>

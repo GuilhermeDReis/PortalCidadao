@@ -1,0 +1,14 @@
+<hibernate-mapping assembly="FEESC.Model" namespace="FEESC.Model.CDL.Workflow" xmlns="urn:nhibernate-mapping-2.2">
+  <class name="WfContratoPeriodoCDL" table="FEESC.WF_CONTRATO_PERIODO" lazy="false">
+    <id name="Id" column="ID_CONTRATO_PERIODO" type="System.Int32">
+      <generator class="native">
+        <param name="sequence">FEESC.SQ_WF_CONTRATO_PERIODO</param>
+      </generator>
+    </id>
+    <many-to-one class="WfContratoCDL" name="Contrato" column="ID_CONTRATO" />
+    <property name="DataInicio" column="DATA_INICIO" type="System.DateTime" />
+    <property name="DataFim" column="DATA_FIM" type="System.DateTime" />
+    <property name="Fator" column="FATOR" type="System.Int32" />
+    <property name="IndTipo" column="IND_TIPO" type="System.String" />
+  </class>
+</hibernate-mapping>

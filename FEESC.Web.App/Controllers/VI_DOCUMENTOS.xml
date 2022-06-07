@@ -1,0 +1,70 @@
+<dataController name="VI_DOCUMENTOS" conflictDetection="overwriteChanges" label=""
+                xmlns="urn:schemas-codeontime-com:data-aquarium"                
+                handler="FEESC.Web.App.VI_DOCUMENTOS, FEESC.Web.App"
+              actionHandlerType="FEESC.Web.App.VI_DOCUMENTOS, FEESC.Web.App">
+
+  <commands>
+    <command id="select" type="Text">
+      <text>
+        <![CDATA[
+SELECT   ORIGEM,TIPO, DATA_DEFERIMENTO, PARECER_TECNICO, USUARIO_DEFERIMENTO,
+         ID_PROCESSO,ID_DOCUMENTO,PROCESSO,DOCUMENTO,ID_PESSOA
+    FROM siatublu.vi_documentacao
+    order by ORIGEM,id_processo,DOCUMENTO
+
+]]>
+      </text>
+    </command>
+  </commands>
+  <fields>
+    <field name="ID_DOCUMENTO" label="Id" type="Int32" allowNulls="false" isPrimaryKey="true" />
+    <field name="ID_PESSOA" label="ID_PESSOA" type="String" allowNulls="false" />
+    <field name="ID_PROCESSO" label="ID_PROCESSO" type="Int32" allowNulls="false" />
+    <field name="USUARIO_DEFERIMENTO" label="Técnico" type="String" allowNulls="false" />
+    <field name="PARECER_TECNICO" label="Parecer Técnico" type="String" allowNulls="false" />
+    <field name="DATA_DEFERIMENTO" label="Data" type="DateTime" allowNulls="false" />
+    <field name="PROCESSO" label="Processo" type="String" allowNulls="false" />
+    <field name="DOCUMENTO" label="Documento" type="String" allowNulls="false" />
+    <field name="ORIGEM" label="Origem" type="String" allowNulls="false" />
+    <field name="TIPO" label="Descrição" type="String" allowNulls="false" />
+  </fields>
+  <views>
+    <view id="grid" type="Grid" commandId="select" label="Documentos">
+      <headerText>
+        <![CDATA[]]>
+      </headerText>
+      <dataFields>
+        <dataField fieldName="ID_DOCUMENTO" hidden="true" />
+        <dataField fieldName="ORIGEM" />
+        <dataField fieldName="PROCESSO" />
+        <dataField fieldName="DOCUMENTO" />
+        <dataField fieldName="ID_PROCESSO"  hidden="true"/>
+        <dataField fieldName="ID_PESSOA"  hidden="true"/>
+      </dataFields>
+    </view>
+    <view id="form" type="Form" commandId="select" label="Documentos">
+      <headerText><![CDATA[Documentos]]></headerText>
+      <categories>
+        <category headerText="Lançamentos">
+          <description><![CDATA[]]></description>
+          <dataFields>
+            <dataField fieldName="ID_DOCUMENTO" hidden="true" />
+            <dataField fieldName="ORIGEM" />
+            <dataField fieldName="PROCESSO" />
+            <dataField fieldName="DOCUMENTO" />
+            <dataField fieldName="ID_PROCESSO"  hidden="true"/>
+            <dataField fieldName="ID_PESSOA"  hidden="true"/>
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup scope="Grid" headerText="Ações Grid">
+      <action commandName="Select" headerText="Selecionar" commandArgument="grid" />
+    </actionGroup>
+    <actionGroup scope="Form" headerText="Ações Grid">
+      <action commandName="Cancel" headerText="Voltar" whenLastCommandName="Select" />
+    </actionGroup>
+  </actions>
+</dataController>
