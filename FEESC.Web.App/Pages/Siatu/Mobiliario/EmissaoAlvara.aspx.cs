@@ -82,12 +82,22 @@ namespace FEESC.Web.App.Pages.Siatu.Mobiliario
                         var tributoIssTll = Singleton<TributoBLL>.Instance.SelectByKey(3);
                         if (pessoaPj.DataCadastro != null)
                         {
-                            for (int i = DateTime.Now.Year; i >= pessoaPj.DataCadastro.Value.Year; i--)
+                            // isenção para o MEI vem apenas a partir de 2016
+                            var anoCadastro = pessoaPj.DataCadastro.Value.Year;
+                            if (anoCadastro < 2016)
+                                anoCadastro = 2016;
+                            
+                            for (int i = DateTime.Now.Year; i >= anoCadastro; i--)
                                 AdicionarNovoLancamentoDeEmissao(null, i);
                         }
                         else
                         {
-                            for (int i = DateTime.Now.Year; i >= pessoaPj.DataAbertura.Year; i--)
+                            // isenção para o MEI vem apenas a partir de 2016
+                            var anoCadastro = pessoaPj.DataAbertura.Year;
+                            if (anoCadastro < 2016)
+                                anoCadastro = 2016;
+
+                            for (int i = DateTime.Now.Year; i >= anoCadastro; i--)
                                 AdicionarNovoLancamentoDeEmissao(null, i);
                         }
                     }

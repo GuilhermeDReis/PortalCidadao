@@ -25,6 +25,8 @@
     <IISExpressAnonymousAuthentication />
     <IISExpressWindowsAuthentication />
     <IISExpressUseClassicPipelineMode />
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -165,9 +167,9 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\releases_oficiais\FEESC.Framework.dll</HintPath>
     </Reference>
-    <Reference Include="FEESC.Framework.BLL, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+    <Reference Include="FEESC.Framework.BLL, Version=7.1.12.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\releases_oficiais\FEESC.Framework.BLL.dll</HintPath>
+      <HintPath>..\..\..\Users\edefi\Desktop\temp\nao7\FEESC.Framework.BLL.dll</HintPath>
     </Reference>
     <Reference Include="FEESC.Framework.BLL.XmlSerializers, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -315,6 +317,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AcessoContribuinteContador.aspx" />
+    <Content Include="App_Offline_Enxuta.html" />
     <Content Include="BemVindo.aspx" />
     <Content Include="Default.aspx" />
     <Content Include="AlterarSenha.aspx" />
@@ -707,8 +710,8 @@
       <DependentUpon>DividasTributarias.master</DependentUpon>
     </Compile>
     <Compile Include="Error.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Error.aspx.designer.cs">
       <DependentUpon>Error.aspx</DependentUpon>
@@ -1096,8 +1099,8 @@
       <DependentUpon>Terraplanagem.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\CaptchaJpegImage.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>CaptchaJpegImage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\FAEMA\AuA\AuA.aspx.cs">
       <DependentUpon>AuA.aspx</DependentUpon>
@@ -1464,8 +1467,8 @@
       <DependentUpon>AutenticidadeCND.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\CND\ConsultaCND.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>ConsultaCND.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\CND\ConsultaCND.aspx.designer.cs">
       <DependentUpon>ConsultaCND.aspx</DependentUpon>
@@ -1492,15 +1495,15 @@
       <DependentUpon>EmissaoCND.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\CND\EmissaoCNDImovel.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>EmissaoCNDImovel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\CND\EmissaoCNDImovel.aspx.designer.cs">
       <DependentUpon>EmissaoCNDImovel.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\CND\PreImpressaoCND.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>PreImpressaoCND.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\CND\PreImpressaoCND.aspx.designer.cs">
       <DependentUpon>PreImpressaoCND.aspx</DependentUpon>
@@ -1681,15 +1684,15 @@
       <DependentUpon>LancamentosDividaAtiva.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ConsultaImovel.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>ConsultaImovel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ConsultaImovel.aspx.designer.cs">
       <DependentUpon>ConsultaImovel.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\DadosImovel.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>DadosImovel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\DadosImovel.aspx.designer.cs">
       <DependentUpon>DadosImovel.aspx</DependentUpon>
@@ -1702,8 +1705,8 @@
       <DependentUpon>RelConsultaImovel.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ShowGoogleMap.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>ShowGoogleMap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Siatu\Imobiliario\ConsultaImovel\ShowGoogleMap.aspx.designer.cs">
       <DependentUpon>ShowGoogleMap.aspx</DependentUpon>
@@ -1793,8 +1796,8 @@
       <DependentUpon>SelecionaAtos.ascx</DependentUpon>
     </Compile>
     <Compile Include="Default.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
@@ -1965,8 +1968,8 @@
       <DependentUpon>MultImpressaoItens.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Visa\Peticoes\Alvara.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>Alvara.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Visa\Peticoes\Alvara.aspx.designer.cs">
       <DependentUpon>Alvara.aspx</DependentUpon>
@@ -2295,8 +2298,8 @@
     </Compile>
     <Compile Include="Pages\Visa\Relatorio\TimerEnviaEmail.cs" />
     <Compile Include="Pages\Visa\Taxas\ImpressaoTaxas.aspx.cs">
-      <SubType>ASPXCodeBehind</SubType>
       <DependentUpon>ImpressaoTaxas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Pages\Visa\Taxas\ImpressaoTaxas.aspx.designer.cs">
       <DependentUpon>ImpressaoTaxas.aspx</DependentUpon>
