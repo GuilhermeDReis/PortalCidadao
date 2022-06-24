@@ -3029,7 +3029,7 @@ V.MULTA_INFRACAO+V.MULTA
                                                 LEFT JOIN SIATUBLU.LANCAMENTO L2
                                                   ON L2.ID_LANCAMENTO = LD.ID_LANCAMENTO_ORIGEM
                                                WHERE L.ID_LANCAMENTO_SITUACAO = 1
-                                                AND T.EH_DIVIDA_ATIVA='S' and t.id_tributo not in (169,171,248,367))
+                                                AND T.EH_DIVIDA_ATIVA='S' and t.id_tributo not in (171,248,367))
 
                                             SELECT UNIQUE T.ID_LANCAMENTO,
                                                    T.DATA_ACEITE,
