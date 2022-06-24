@@ -30,6 +30,8 @@
 	<titulo nome="Praça do empreendedor" visible="true">
 		<subtitulo visible="true" url="~/Pages/PracaEmpreendedor/PracaEmpreendedorConsulta.aspx">BICIM</subtitulo>
 		<subtitulo visible="true" url="~/Pages/PracaEmpreendedor/LiberacaoConsultaBicim.aspx">Liberação de consulta</subtitulo>
+		<!--<subtitulo visible="true" url="~/App_Offline_Enxuta.html">BICIM</subtitulo>-->
+		<!--<subtitulo visible="true" url="~/App_Offline_Enxuta.html">Liberação de consulta</subtitulo>-->
 	</titulo>
 	<titulo nome="Certidão Negativa Débito" visible="true">
 		<subtitulo visible="false" url="~/Pages/Siatu/CND/EmissaoCNDTeste.aspx?Especial=N">Emitir Certidão Normal (Teste)</subtitulo>
