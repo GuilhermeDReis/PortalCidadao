@@ -40,6 +40,19 @@ namespace FEESC.Web.App.Pages.Siatu.EmissaoGuiasAtualizadas
                 pessoa = Singleton<ViPessoaTodasBLL>.Instance.SelectByKey(imovel.IdPessoaProprietFato);
 
             Session["PessoaSemCPFCNPJ"] = pessoa.CpfCnpj.Trim() == "";
+
+            if (pessoa != null)
+            {
+                // PJC = 4-Contribuinte Pessoa Jurídica
+                // PJ  = 2-Pessoa jurídica
+                // PFC = 3-Contribuinte Pessoa Física
+                // PF  = 1-Pessoa física
+                // tipoPessoa -> 1-Pessoa física  2-Pessoa jurídica  3-Contribuinte Pessoa Física  4-Contribuinte Pessoa Jurídica
+                if (pessoa.Tipo.Equals("PJC"))
+                    Session["TipoPessoa"] = 4;
+                else if (pessoa.Tipo.Equals("PJ"))
+                    Session["TipoPessoa"] = 2;
+            }
         }
 
         protected void cbBuscarLancamentos_Callback(object source, DevExpress.Web.CallbackEventArgs e)
@@ -86,6 +99,8 @@ namespace FEESC.Web.App.Pages.Siatu.EmissaoGuiasAtualizadas
                     pessoa = Singleton<PessoaBLL>.Instance.RetornaPessoaPorCPFCNPJ(parameters.First()).FirstOrDefault();
                     //pessoa = Singleton<PessoaBLL>.Instance.SelectByKey(720342);
                     if (pessoa == null) { break; }
+
+                    Session["TipoPessoa"] = pessoa.PessoaTipo;
                     lancamentos = LancamentoSiatuWrapper.CriarLista(Singleton<LancamentoSiatuBLL>.Instance.
                         GetLancamentosDividasTributariasPorPessoaImovel(idPessoa: pessoa.Id, idsTributo: tributos).ToList(), dataVencimento);
                     break;
